@@ -431,7 +431,7 @@ def main() -> None:
     app.add_handler(CallbackQueryHandler(start_chunk_callback, pattern=r"^start_chunk:"))
     app.add_handler(CallbackQueryHandler(stop_callback, pattern=r"^stop_quiz$"))
     app.add_handler(PollAnswerHandler(poll_answer_handler))
-    class HealthHandler(BaseHTTPRequestHandler):
+class HealthHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         self.send_response(200)
         self.send_header("Content-Type", "text/plain; charset=utf-8")
