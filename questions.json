@@ -1,0 +1,6544 @@
+[
+  {
+    "id": 1,
+    "section": 1,
+    "question": "Din so’zining lug’aviy ma’nosi?",
+    "options": [
+      "“Din” arabcha so’z bo’lib, o’zbek tilida \"ishonch\", \"ishonmoq\" ma’nosini anglatadi",
+      "“Din” arabcha so’z bo’lib, o’zbek tilida \"e’tiqod\" ma’nosini anglatadi",
+      "\"Din\" arabcha so’z bo’lib, o’zbek tilida \"to’g’ri yo’l\" ma’nosini anglatadi",
+      "\"Din\" arabcha so’z bo’lib, o’zbek tilida \"haqiqat\" ma’nosini anglatadi"
+    ],
+    "correct": "“Din” arabcha so’z bo’lib, o’zbek tilida \"ishonch\", \"ishonmoq\" ma’nosini anglatadi"
+  },
+  {
+    "id": 2,
+    "section": 1,
+    "question": "Dunyoviy ilmiy nuqtai nazar bo’yicha din nima?",
+    "options": [
+      "Ijtimoiy-tarixiy hodisa",
+      "Iqtisodiy-tarixiy hodisa",
+      "Ijtimoiy-iqtisodiy hodisa",
+      "Ijtimoiy-falsafiy hodisa"
+    ],
+    "correct": "Ijtimoiy-tarixiy hodisa"
+  },
+  {
+    "id": 3,
+    "section": 1,
+    "question": "Dinning qanday ijtimoiy vazifalari bor?",
+    "options": [
+      "kompensatorlik, integratorlik, regulyatorlik, legitimlovchilik",
+      "tarbiyaviy, kompensatorlik, ilmiy",
+      "integratorlik, boshqaruvlik",
+      "boshqaruvlik, tarbiyaviy"
+    ],
+    "correct": "kompensatorlik, integratorlik, regulyatorlik, legitimlovchilik"
+  },
+  {
+    "id": 4,
+    "section": 1,
+    "question": "Ibtidoiy mifologiya mazmunini izohlang.",
+    "options": [
+      "ibtidoiy odamlarning tasavvurlari va majmuasi",
+      "afsungarlik va shomonlik",
+      "totemlar yoki o’lib ketgan odamlar haqidagi tasavvurlar",
+      "ayol va erkak o’rtasidagi muhim aloqalar"
+    ],
+    "correct": "ibtidoiy odamlarning tasavvurlari va majmuasi"
+  },
+  {
+    "id": 5,
+    "section": 1,
+    "question": "Afsungarlikning rivojlanishi jarayonida qanday yangiliklar yuzaga keladi?",
+    "options": [
+      "fol, bashorat",
+      "ziyon yetkazish, ov qilish",
+      "marosimlar, ibodatxonalar",
+      "jon, ruhga sig’inish"
+    ],
+    "correct": "fol, bashorat"
+  },
+  {
+    "id": 6,
+    "section": 1,
+    "question": "Urug’-qabila, xususan, shu urug’ har bir a’zosining hayoti va farovonligi ayni shu urug’ning haqiqiy ajdodi hisoblangan o’simlik va hayvonga bog’liq deb, ishonish qaysi ibtidoiy diniy tasavvurga tegishli?",
+    "options": [
+      "Totemizm",
+      "Animizm",
+      "Fetishizm",
+      "Shomonizm"
+    ],
+    "correct": "Totemizm"
+  },
+  {
+    "id": 7,
+    "section": 1,
+    "question": "Qadimda \"Aql-idrokli odamlar\"ning dinga e’tiqod qilishi nimaga bog’liq bo’lgan?",
+    "options": [
+      "mashg’ulotlariga",
+      "tabiiy sharoitga",
+      "ijtimoiy ahvoliga",
+      "iqtisodiy holatiga"
+    ],
+    "correct": "mashg’ulotlariga"
+  },
+  {
+    "id": 8,
+    "section": 1,
+    "question": "Kishi ruhining, jonining borligiga ishonish qaysi ibtidoiy diniy tasavvurga xos?",
+    "options": [
+      "Animizm",
+      "Fetishizm",
+      "Totemizm",
+      "Shomonizm"
+    ],
+    "correct": "Animizm"
+  },
+  {
+    "id": 9,
+    "section": 1,
+    "question": "Ibtidoiy diniy tasavvurning eng yuksak shakli?",
+    "options": [
+      "Totemizm",
+      "Shomonizm",
+      "Animizm",
+      "Feteshizm"
+    ],
+    "correct": "Totemizm"
+  },
+  {
+    "id": 10,
+    "section": 1,
+    "question": "Jonsiz narsalar g’ayritabiiy xususiyatga ega deb, bilish va ularga sig’inish qaysi ibtidoiy diniy tasavvurga xos?",
+    "options": [
+      "Fetishizm",
+      "Animizm",
+      "Totemizm",
+      "Shomonizm"
+    ],
+    "correct": "Fetishizm"
+  },
+  {
+    "id": 11,
+    "section": 1,
+    "question": "Ibtidoiy davr ruhoniylarining alohida ilohiy qudratlariga ishonish qaysi diniy tasavvurga xos?",
+    "options": [
+      "Shomonizm",
+      "Fetishizm",
+      "Animizm",
+      "Magiya"
+    ],
+    "correct": "Shomonizm"
+  },
+  {
+    "id": 12,
+    "section": 1,
+    "question": "O’rta asrlarda dinning madaniyatga ta’siri qanday bo’lgan?",
+    "options": [
+      "Madaniyatning barcha turlarini (ilm-fan, falsafa, huquq, axloq, san’at va boshqa shunga o’xshashlarni) o’zida mujassamlashtirgan, ularga o’z ta’sirini o’tkazgan;",
+      "Arxitektura, adabiyot va falsafagagina kuchli ta’sir o’tkazgan;",
+      "Madaniyat va san’atgagina ta’sir o’tkazgan;",
+      "Ma’naviyatning bir turi va ma’naviy madaniyatning tarkibiy qismi bo’lgan;"
+    ],
+    "correct": "Madaniyatning barcha turlarini (ilm-fan, falsafa, huquq, axloq, san’at va boshqa shunga o’xshashlarni) o’zida mujassamlashtirgan, ularga o’z ta’sirini o’tkazgan;"
+  },
+  {
+    "id": 13,
+    "section": 1,
+    "question": "Din haqida tushuncha bering.?",
+    "options": [
+      "Diniy e’tiqod, dunyoviy ongning asosiy xususiyatlarini ifoda etib, insonning kechinmalari va xulq-atvorini belgilaydi;",
+      "Ijtimoiy hayotni, voqyelikni, uning hodisalarini o’zga tarzda in’ikos ettiruvchi ijtimoiy ong shakllaridan biri;",
+      "Din dunyoviy dunyoqarashni, marosimlarni, tuyg’uni o’z ichiga oladi;",
+      "Din ma’naviyat tushunchasi bir xil tushuncha;"
+    ],
+    "correct": "Diniy e’tiqod, dunyoviy ongning asosiy xususiyatlarini ifoda etib, insonning kechinmalari va xulq-atvorini belgilaydi;"
+  },
+  {
+    "id": 14,
+    "section": 1,
+    "question": "Diniy tashkilot ta’rifining aniqlang.",
+    "options": [
+      "ma’lum dinga ishonuvchilar va ularning jamoalarining uyushmasidir.",
+      "diniy aqidalarni va konsepsiyalarni fan-texnika va ijtimoiy hayotdagi o’zgarishlarga qarab rad etuvchi tashkilot",
+      "o’z maqsad yo’lida qar qanday keskin tadbir choralar ko’ruvchi tashkilot",
+      "o’z fikrini boshqalarga zo’ravonlik bilan o’tkazuvchi tashkilot"
+    ],
+    "correct": "ma’lum dinga ishonuvchilar va ularning jamoalarining uyushmasidir."
+  },
+  {
+    "id": 15,
+    "section": 1,
+    "question": "Respublikamizda nechta diniy konfessiya uyushmalari faoliyat yuritmoqda?",
+    "options": [
+      "16 ta",
+      "10 ta",
+      "17 ta",
+      "20 ta"
+    ],
+    "correct": "16 ta"
+  },
+  {
+    "id": 16,
+    "section": 1,
+    "question": "Fuqarolarning dinga e’tiqod qilish yoki e’tiqod qilmaslikni mustaqil hal qilishlari qanday ataladi?",
+    "options": [
+      "vijdon erkinligi",
+      "burch erkinligi",
+      "qadriyat erkinligi",
+      "fikr erkinligi"
+    ],
+    "correct": "vijdon erkinligi"
+  },
+  {
+    "id": 17,
+    "section": 1,
+    "question": "Dinning qanday ildizlari mavjud?",
+    "options": [
+      "gnoseologik,ijtimoiy, psixologik",
+      "tarixiy,sosial, ruhiy",
+      "emosional, garmonal, biologik",
+      "biologik, psixologik, antropologik"
+    ],
+    "correct": "gnoseologik,ijtimoiy, psixologik"
+  },
+  {
+    "id": 18,
+    "section": 1,
+    "question": "\"Monoteizm\" ning ma’nosi nima?",
+    "options": [
+      "yakkaxudolik",
+      "ko’pxudolik",
+      "diniy talimot",
+      "diniy mutaassiblik"
+    ],
+    "correct": "yakkaxudolik"
+  },
+  {
+    "id": 19,
+    "section": 1,
+    "question": "G’arbda, zamonaviy ma’nodagi tadqiqotlar kim tomonidan birinchi bo’lib boshlab berilgan?",
+    "options": [
+      "Maks Myuller",
+      "S.T. Tile",
+      "Shantepi de la Sosse",
+      "Mixayel Pay"
+    ],
+    "correct": "Maks Myuller"
+  },
+  {
+    "id": 20,
+    "section": 1,
+    "question": "G’arbda Maks Myuller o’zining qaysi asarida ilk bora “religious studies” (dinshunoslik) atamasini qo’llagan?",
+    "options": [
+      "“Sharqning muqaddas kitoblari tarjima silsilasi” asari",
+      "“Qiyosiy mifologiya” asari",
+      "“Dinlarning asosi va shakllanishiga oid dars baholari” asari",
+      "“Butlar kitobi” nomli asari"
+    ],
+    "correct": "“Sharqning muqaddas kitoblari tarjima silsilasi” asari"
+  },
+  {
+    "id": 21,
+    "section": 1,
+    "question": "Maks Myullerning “Qiyosiy mifologiya” asari qachon nashrdan chiqqan?",
+    "options": [
+      "1865 yil",
+      "1870 yil",
+      "1871 yil",
+      "1890 yil"
+    ],
+    "correct": "1865 yil"
+  },
+  {
+    "id": 22,
+    "section": 1,
+    "question": "Dinning ko’zga ko’rinuvchi, tashqarida aks etuvchi jihatlarini o’rganuvchi ilm sohasi nima deyiladi?",
+    "options": [
+      "Din fenomenologiyasi",
+      "Din sosiologiyasi",
+      "Din falsafasi",
+      "Din psixologiyasi"
+    ],
+    "correct": "Din fenomenologiyasi"
+  },
+  {
+    "id": 23,
+    "section": 1,
+    "question": "Dinlar tasnifiga ko’ra quyidagilarga bo’linadi?",
+    "options": [
+      "Urug’ – qabila, millat va jahon dinlari",
+      "Monoteistik va politeistik dinlar",
+      "Qit’alarda tarqalishiga ko’ra",
+      "Millat va jahon dinlari"
+    ],
+    "correct": "Urug’ – qabila, millat va jahon dinlari"
+  },
+  {
+    "id": 24,
+    "section": 1,
+    "question": "Dinlar ta’limotiga ko’ra quyidagilarga bo’linadi?",
+    "options": [
+      "Monoteistik va politeistik dinlar",
+      "Urug’ – qabila, millat va jahon dinlari",
+      "Qit’alarda tarqalishiga ko’ra",
+      "Millat va jahon dinlari"
+    ],
+    "correct": "Monoteistik va politeistik dinlar"
+  },
+  {
+    "id": 25,
+    "section": 1,
+    "question": "Jahon dinlarining xronologik jihatdan paydo bo’lishi quyidagi qaysi javobda to’g’ri ko’rsatilgan?",
+    "options": [
+      "Buddaviylik, xristianlik, islom",
+      "Xristianlik, buddaviylik, islom",
+      "Islom, xristianlik, buddaviylik",
+      "Buddaviylik, islom, xristianlik"
+    ],
+    "correct": "Buddaviylik, xristianlik, islom"
+  },
+  {
+    "id": 26,
+    "section": 1,
+    "question": "O’rta Osiyodagi qaysi davlatda budda dini asosiy (hukmron) din edi?",
+    "options": [
+      "Kushon",
+      "Qang’",
+      "Dovon",
+      "Xorazm"
+    ],
+    "correct": "Kushon"
+  },
+  {
+    "id": 27,
+    "section": 1,
+    "question": "Millat dinlari...",
+    "options": [
+      "Ya*hudiylik, konfusiylik, sintoizm",
+      "buddizm, xristianlik, islom",
+      "konfusiylik, zardushtiylik, buddizm",
+      "hinduizm, braxmanizm, xristianlik"
+    ],
+    "correct": "Ya*hudiylik, konfusiylik, sintoizm"
+  },
+  {
+    "id": 28,
+    "section": 1,
+    "question": "Jahonda e’tiqod qiluvchilar soni jihatidan eng katta milliy din...",
+    "options": [
+      "yahudiylik",
+      "sintoizm",
+      "konfusiylik",
+      "hinduizm"
+    ],
+    "correct": "yahudiylik"
+  },
+  {
+    "id": 29,
+    "section": 1,
+    "question": "Dinning kelib chiqishi tabiat hodisalarining insonga bergan dahshatidan kelib chiqqan va u “naturalizm” deyiladi- ushbu dinning kelib chiqishi haqidagi ta’rif kimga tegishli?",
+    "options": [
+      "Maks Myuller",
+      "Charlz Darvin",
+      "Zigmund Freyd",
+      "Gerbert Spenser"
+    ],
+    "correct": "Maks Myuller"
+  },
+  {
+    "id": 30,
+    "section": 1,
+    "question": "Dinlarning kelib chiqishi haqidagi “materialistik yondashuv” tarafdorlari, qaysi javobda to’g’ri ko’rsatilgan?",
+    "options": [
+      "Gerbert Spenser, Zigmund Freyd, Maks Myuller",
+      "Charlz Darvin, Gerbert Spenser, Zigmund Freyd",
+      "Ugo Biyenchi, Ninian Smart, M.Kitagava",
+      "Zigmund Freyd, Ugo Biyenchi, Ninian Smart"
+    ],
+    "correct": "Gerbert Spenser, Zigmund Freyd, Maks Myuller"
+  },
+  {
+    "id": 31,
+    "section": 1,
+    "question": "1871 yilda animizmni ilk diniy tasavvurlarning dastlabki bosqichi sifatida e’tirof etgan olim?",
+    "options": [
+      "E. Teylor",
+      "R. Maretti",
+      "Jon Long",
+      "Sharl de Bros"
+    ],
+    "correct": "E. Teylor"
+  },
+  {
+    "id": 32,
+    "section": 1,
+    "question": "Totemizm atamasini birinchi marta 1791 yilda “insonning hayvon va o’simliklar bilan qon-qarindoshligi haqidagi ishonch” ni anglatuvchi so’z sifatida qaysi olim qo’llagan?",
+    "options": [
+      "Jon Long",
+      "Charlz Darvin",
+      "Zigmund Freyd",
+      "Gerbert Spenser"
+    ],
+    "correct": "Jon Long"
+  },
+  {
+    "id": 33,
+    "section": 1,
+    "question": "1760 yilda yozilgan “Fetishizm haqida” asarining muallifi kim?",
+    "options": [
+      "Sharl de Bros",
+      "Jon Long",
+      "Charlz Darvin",
+      "Zigmund Freyd"
+    ],
+    "correct": "Sharl de Bros"
+  },
+  {
+    "id": 34,
+    "section": 1,
+    "question": "Fetishizm terminini ilk bor qo’llagan olim…",
+    "options": [
+      "V. Bosman",
+      "Sharl de Bros",
+      "Jon Long",
+      "R. Maretti"
+    ],
+    "correct": "V. Bosman"
+  },
+  {
+    "id": 35,
+    "section": 1,
+    "question": "1909 yilda nashr qilingan “Dinning ibtidosi” nomli asarining muallifi kim?",
+    "options": [
+      "R. Maretti",
+      "Sharl de Bros",
+      "Jon Long",
+      "Charlz Darvin"
+    ],
+    "correct": "R. Maretti"
+  },
+  {
+    "id": 36,
+    "section": 1,
+    "question": "Ilk afsungarlik kitoblari milodning I-II asrlarda qayerda vujudga kelgan?",
+    "options": [
+      "Aleksandriyada",
+      "Yunonistonda",
+      "Rimda",
+      "Markaziy Osiyoda"
+    ],
+    "correct": "Aleksandriyada"
+  },
+  {
+    "id": 37,
+    "section": 1,
+    "question": "Qadimgi Yunoniston aholisi ibtidoiy diniy tasavvurlarning qaysi biriga ko’proq e’tiqod qilganlar?",
+    "options": [
+      "totemizm",
+      "animizm",
+      "fetishizm",
+      "sehgarlik"
+    ],
+    "correct": "totemizm"
+  },
+  {
+    "id": 38,
+    "section": 1,
+    "question": "Davolash va muolaja qilish ishlarida sehrdan foydalanib, tabobat bilan bog’liq urf-odatlar uzoq saqlangan qadimgi xalqlar…",
+    "options": [
+      "yunonlar",
+      "misrliklar",
+      "rimliklar",
+      "mesopotamiyaliklar"
+    ],
+    "correct": "yunonlar"
+  },
+  {
+    "id": 39,
+    "section": 1,
+    "question": "Tasavvuf ilmining yirik namoyondasi bo’lgan Xoja Ahmad Yassaviy yili deb, qachon e’lon qilindi?",
+    "options": [
+      "1993 yil",
+      "1994 yil",
+      "1992 yil",
+      "1995 yil"
+    ],
+    "correct": "1993 yil"
+  },
+  {
+    "id": 40,
+    "section": 1,
+    "question": "O’zbekiston Respublikasi Prezidenti farmoni bilan Toshkent isloi universiteti qaysi yilda ochildi?",
+    "options": [
+      "1999 yil",
+      "1998 yil",
+      "2000 yil",
+      "1997 yil"
+    ],
+    "correct": "1999 yil"
+  },
+  {
+    "id": 41,
+    "section": 1,
+    "question": "Bilimdonlar qishlog’i qasri Orifonda qaysi buyuk mutasavvuf tavallud topgan?",
+    "options": [
+      "Xo’ja Baxouddin Naqshband",
+      "Abduxoliq G’ijduvoniy",
+      "Ahmad Yassaviy",
+      "Xo’ja Axror Valiy"
+    ],
+    "correct": "Xo’ja Baxouddin Naqshband"
+  },
+  {
+    "id": 42,
+    "section": 1,
+    "question": "O’zbekiston qachon Bibliya jamiyati BJUning a’zosi bo’lgan?",
+    "options": [
+      "1994 yili",
+      "1995 yili",
+      "1996 yili",
+      "1992 yili"
+    ],
+    "correct": "1994 yili"
+  },
+  {
+    "id": 43,
+    "section": 1,
+    "question": "Dinni o’rganishning ilmiy asoslarini ko’rsating?",
+    "options": [
+      "Obyektivlik, tarixiylik, mantiqiylik, dialetik uslubda",
+      "To’g’rilik, haqqoniylik, rostlik, tarixiylik uslubida",
+      "Bog’liklik, zamonaviylik, dialetik uslubda",
+      "Zamonaviylik, mantiqiylik, haqqoniylik uslubida"
+    ],
+    "correct": "Obyektivlik, tarixiylik, mantiqiylik, dialetik uslubda"
+  },
+  {
+    "id": 44,
+    "section": 1,
+    "question": "Dinga Abu Nasr Forobiyning bahosi bu...",
+    "options": [
+      "din voqyelikni tasvir va ramziy tasavvurlarda o’rganadi",
+      "din odamlarni to’g’ri yo’ldan borishga o’rgatadi",
+      "din axloqiy progressiv asoslashni o’rganadi",
+      "dinni inson tarixi sifatida olib o’rganadi"
+    ],
+    "correct": "din voqyelikni tasvir va ramziy tasavvurlarda o’rganadi"
+  },
+  {
+    "id": 45,
+    "section": 1,
+    "question": "Abu Rayhon Beruniyning fikricha...",
+    "options": [
+      "diniy bilim isbotsiz e’tiqodga asoslanadi",
+      "diniy bilim isbotli e’tiqodga suyanadi",
+      "diniy bilim iymon ilmiga bog’langan",
+      "diniy bilim ruhiy axloqqa asoslanadi"
+    ],
+    "correct": "diniy bilim isbotsiz e’tiqodga asoslanadi"
+  },
+  {
+    "id": 46,
+    "section": 1,
+    "question": "Diniy birlikning asosiy belgilarini ko’rsating?",
+    "options": [
+      "Diniy e’tiqod, diniy marosim, diniy mansublik, vazifalar birligi",
+      "Diniy kayfiyat, ezgu-niyat,ezgu so’z, tashkilotlar birligi",
+      "Diniy soflik, harakatlar, ibodatlar, mansublik birligi",
+      "Diniy qoida, diniy axloq, diniy fikr, harakat birligi"
+    ],
+    "correct": "Diniy e’tiqod, diniy marosim, diniy mansublik, vazifalar birligi"
+  },
+  {
+    "id": 47,
+    "section": 1,
+    "question": "Qaysi dinda taqvodorlikning belgisi sifatida “Chorvaga, oilaga ega bo’lish va don ekishdir” deyilgan?",
+    "options": [
+      "Zardushtiylikda",
+      "Nasroniylikda",
+      "Islomda",
+      "Buddaviylikda"
+    ],
+    "correct": "Zardushtiylikda"
+  },
+  {
+    "id": 48,
+    "section": 1,
+    "question": "Qaysi xalqlarda Tangri-Xudo sifatida(ko’kga) osmonga, yerga, oyga nisbatan qo’llanilgan?",
+    "options": [
+      "Turkiy xalqlarda",
+      "Yevropa xalqlarida",
+      "Hindlarda",
+      "Afrika xalqlarida"
+    ],
+    "correct": "Turkiy xalqlarda"
+  },
+  {
+    "id": 49,
+    "section": 1,
+    "question": "Ibtidoiy dinlar ko’rinishini aniqlang?",
+    "options": [
+      "Totemizm, fetishizm, shamanizm, animizm",
+      "Bobizm, kuminizm, lamanizm, jaynizm",
+      "Fetishizm, animizm, jaynizm, sintoizm",
+      "Hinduiylik, animizm, sikhizm"
+    ],
+    "correct": "Totemizm, fetishizm, shamanizm, animizm"
+  },
+  {
+    "id": 50,
+    "section": 1,
+    "question": "Turkiy xalqlarning bosh totemlarini aniqlang?",
+    "options": [
+      "It, bo’ri, kiyik, burgut",
+      "Eshak, tulki, bo’ri, qarg’a",
+      "Ayiq, ilon, bo’ri, toshbaqa",
+      "Baliq, savsar, chumchuq, kabutar"
+    ],
+    "correct": "It, bo’ri, kiyik, burgut"
+  },
+  {
+    "id": 51,
+    "section": 2,
+    "question": "Qaysi muqaddas kitobda tuproq, suv, havo, olov muqaddaslashtirilgan?",
+    "options": [
+      "Avesto",
+      "Qur’oni Karim",
+      "Injil",
+      "Tavrot"
+    ],
+    "correct": "Avesto"
+  },
+  {
+    "id": 52,
+    "section": 2,
+    "question": "“Tanalaringizga nisbatan qalbingiz haqida ko’proq qayg’uring”, - degan fikr kimga tegishli?",
+    "options": [
+      "Axura-Mazdaga",
+      "Muso alayhissalomga",
+      "Iso alayhissalomga",
+      "Muhammad (a.v.s.)ga"
+    ],
+    "correct": "Axura-Mazdaga"
+  },
+  {
+    "id": 53,
+    "section": 2,
+    "question": "“Mehrjon” va “Navro’z” bayramlari qaysi dinga tegishla?",
+    "options": [
+      "Zardushtiylik dini",
+      "Xristianlik dini",
+      "Islom dini",
+      "Buddaviylik dini"
+    ],
+    "correct": "Zardushtiylik dini"
+  },
+  {
+    "id": 54,
+    "section": 2,
+    "question": "Dinshunoslikda sinkretizm bu...",
+    "options": [
+      "Biror narsa, hodisaning dastlabki, bir-biridan ajralmagan holati",
+      "Voqyelikni anglashda afsonaviylikni birinchi o’ringa qo’yish",
+      "Devlar va farishtalar orasida abadiy kurash",
+      "Manbalarning umumiyligi, asosligi, qadimiyligi"
+    ],
+    "correct": "Biror narsa, hodisaning dastlabki, bir-biridan ajralmagan holati"
+  },
+  {
+    "id": 55,
+    "section": 2,
+    "question": "Sharq dinlariga xos xususiyatlarni aniqlang?",
+    "options": [
+      "Davlat rahbarlarini ulug’lab, xudo darajasiga ko’tarish",
+      "Haqiqatni noziklik bilan aholiga tushuntirish",
+      "Birlashtiruvchilik va turg’unlik holatini himoya qilish",
+      "Savdo-sotiq ishlarini diniy qoidalarga kiritish"
+    ],
+    "correct": "Davlat rahbarlarini ulug’lab, xudo darajasiga ko’tarish"
+  },
+  {
+    "id": 56,
+    "section": 2,
+    "question": "Imom al-Buxoriy (810-870) to’plagan sahiyh hadislarining soni nechta?",
+    "options": [
+      "7275 ta",
+      "7200 ta",
+      "7280 ta",
+      "7285 ta"
+    ],
+    "correct": "7275 ta"
+  },
+  {
+    "id": 57,
+    "section": 2,
+    "question": "Diniy bag’rikenglik bu…",
+    "options": [
+      "Barcha dinlarga sabr-toqat, hurmat bilan munosabatda bo’lish",
+      "Diniy hamkorlik barcha muammoni yechadi",
+      "Hamma diniy qoidalar asosli degani",
+      "Dunyoviy haqiqatlarga amal qilish"
+    ],
+    "correct": "Barcha dinlarga sabr-toqat, hurmat bilan munosabatda bo’lish"
+  },
+  {
+    "id": 58,
+    "section": 2,
+    "question": "O’zbekiston Respublikasi Prezidentining 1991 yil 20 iyunda qaysi farmoni e’lon qilindi?",
+    "options": [
+      "Diniy bayram - Qurbon hayitini dam olish kuni deb, e’lon qilish to’g’risida",
+      "Ro’za hayitini dam olish kuni deb, e’lon qilish to’g’risida",
+      "Navro’z bayramini ommaviy ravishda nishonlash to’g’risida",
+      "To’ylarni tartibga solish to’g’risida"
+    ],
+    "correct": "Diniy bayram - Qurbon hayitini dam olish kuni deb, e’lon qilish to’g’risida"
+  },
+  {
+    "id": 59,
+    "section": 2,
+    "question": "O’zbekiston Respublikasi Prezidentining 1992 yil 27 martda qaysi farmoni e’lon qilindi?",
+    "options": [
+      "Ro’za hayitini dam olish kuni deb, e’lon qilish to’g’risida",
+      "Navro’z bayramini ommaviy ravishda nishonlash to’g’risida",
+      "To’ylarni tartibga solish to’g’risida",
+      "Diniy bayram - Qurbon hayitini dam olish kuni deb, e’lon qilish to’g’risida"
+    ],
+    "correct": "Ro’za hayitini dam olish kuni deb, e’lon qilish to’g’risida"
+  },
+  {
+    "id": 60,
+    "section": 2,
+    "question": "O’zbekiston Respublikasi Konstitusiyasining nechanchi moddasida “Vijdon erkinligi” kafolatlanadi?",
+    "options": [
+      "31 - moddasida",
+      "30 - moddasida",
+      "28 - moddasida",
+      "33 - moddasida"
+    ],
+    "correct": "31 - moddasida"
+  },
+  {
+    "id": 61,
+    "section": 2,
+    "question": "Konstitusiyamizning nechanchi moddasida milliy va diniy ruhdagi siyosiy partiyalar hamda jamoat birlashmalarini tuzilishi va faoliyati ta’qiqlangan?",
+    "options": [
+      "57 - moddasida",
+      "51 - moddasida",
+      "50 - moddasida",
+      "58 - moddasida"
+    ],
+    "correct": "57 - moddasida"
+  },
+  {
+    "id": 62,
+    "section": 2,
+    "question": "“Vijdon erkinligi va diniy tashkilotlar to’g’risida”gi qonunining (yangi tahriri) qachon qabul qilindi?",
+    "options": [
+      "1998 yil 1 may",
+      "1997 yil 10 sentyabr",
+      "1996 yil 8 mart",
+      "1999 yil 9 aprel"
+    ],
+    "correct": "1998 yil 1 may"
+  },
+  {
+    "id": 63,
+    "section": 2,
+    "question": "Diniy tashkilotlarning markaziy boshqaruv organlarini qaysi vazirlik tomonidan ro’yxatga olinadi?",
+    "options": [
+      "O’zbekiston Respublikasi Adliya Vazirligi",
+      "O’zbekiston Respublikasi Oliy va O’rta ta’lim Vazirligi",
+      "O’zbekiston Respublikasi Vazirlar mahkamasi",
+      "O’zbekiston Respublikasi Bosh Prokuraturasi"
+    ],
+    "correct": "O’zbekiston Respublikasi Adliya Vazirligi"
+  },
+  {
+    "id": 64,
+    "section": 2,
+    "question": "Xususiy tartibda diniy ta’lim berish…",
+    "options": [
+      "man etiladi",
+      "qonunda bor",
+      "mumkin",
+      "ruxsat bilan amalga oshiriladi"
+    ],
+    "correct": "man etiladi"
+  },
+  {
+    "id": 65,
+    "section": 2,
+    "question": "Diniy tashkilotlar xayriya va mehr-muruvvat faoliyatini amalga oshirishga…",
+    "options": [
+      "haqlidir",
+      "ba’zan mumkin",
+      "ayrim hollarda haqlidir",
+      "ijozat berilmaydi"
+    ],
+    "correct": "haqlidir"
+  },
+  {
+    "id": 66,
+    "section": 2,
+    "question": "O’zbekiston Respublikasi Jinoyat Kodeksining qaysi moddasida “Vijdon erkinligi”ni buzganlik uchun jazo belgilangan?",
+    "options": [
+      "145 -moddasi",
+      "144- moddasi",
+      "143 -moddasi",
+      "146 -moddasi"
+    ],
+    "correct": "145 -moddasi"
+  },
+  {
+    "id": 67,
+    "section": 2,
+    "question": "Butunjahon “Inson huquqlari Deklarasiyasi”ning qaysi moddasida: “Har bir inson…vijdon va din erkinligi huquqiga egadar” – deb yozilgan?",
+    "options": [
+      "18 -moddasida",
+      "31- moddasida",
+      "15 -moddasida",
+      "52 –moddasida"
+    ],
+    "correct": "18 -moddasida"
+  },
+  {
+    "id": 68,
+    "section": 2,
+    "question": "Quyidagi qadimgi davlatlarning qaysi birida vafot etgan podshohlar mumiyolangan va ular to hozirgi kunga qadar saqlanib kelinmoqda?",
+    "options": [
+      "Qadimgi Misrda",
+      "Qadimgi Yunonistonda",
+      "Qadimgi Xitoyda",
+      "Qadimgi Rimda"
+    ],
+    "correct": "Qadimgi Misrda"
+  },
+  {
+    "id": 69,
+    "section": 2,
+    "question": "Xudolarga atab mustahkam tosh devorlarga tayangan va sirlangan taxtachalarga qoplangan “zikkurat” (shumercha – ko’p qavatli, rasadxona ko’rinishidagi tosh minoralar)ni qadimgi qaysi xalqlar qurdirgan?",
+    "options": [
+      "bobilliklar",
+      "misrliklar",
+      "yunonlar",
+      "hindlar"
+    ],
+    "correct": "bobilliklar"
+  },
+  {
+    "id": 70,
+    "section": 2,
+    "question": "2-Milliy dinlar. Zardushtiylik",
+    "options": [
+      "Yahudiylik dinining qadimiy oqimlari.",
+      "Saduqiylar, Farziylar, Yesseylar",
+      "Saduqiylar, Massonizm, Sinoizm.",
+      "Yesseylar, Braxmanlar, Kshatrilar"
+    ],
+    "correct": "Saduqiylar, Farziylar, Yesseylar"
+  },
+  {
+    "id": 71,
+    "section": 2,
+    "question": "Xorijiylar, Ismoiliylar, Saduqiylar, Farziylar",
+    "options": [
+      "Yaxudiylarning poklanish bayramini aniqlang.",
+      "pasxa",
+      "shu bu ot",
+      "rash-ashona"
+    ],
+    "correct": "pasxa"
+  },
+  {
+    "id": 72,
+    "section": 2,
+    "question": "purim",
+    "options": [
+      "Butun olamni suv bosishi (to’fon) haqidagi afsonaning vatani...",
+      "Mesopotamiya",
+      "Eron",
+      "Gresiya"
+    ],
+    "correct": "Mesopotamiya"
+  },
+  {
+    "id": 73,
+    "section": 2,
+    "question": "Hindiston",
+    "options": [
+      "Quyidagi dinlardan qaysi biri dastlabki paytlarda \"xudosizlar din\" bo’lgan?",
+      "buddizm",
+      "zardushtiylik",
+      "iudaizm"
+    ],
+    "correct": "buddizm"
+  },
+  {
+    "id": 74,
+    "section": 2,
+    "question": "braxmanizm",
+    "options": [
+      "O’rta Osiyodagi qaysi davlatda budda dini asosiy (hukmron) din edi?",
+      "Kushon",
+      "Qang’",
+      "Dovon"
+    ],
+    "correct": "Kushon"
+  },
+  {
+    "id": 75,
+    "section": 2,
+    "question": "Xorazm",
+    "options": [
+      "O’rta Osiyoda qaysi din haykaltaroshlik san’atining rivojiga ta’sir qildi?",
+      "Budda dini",
+      "Otashparastlik dini",
+      "Moniy dini"
+    ],
+    "correct": "Budda dini"
+  },
+  {
+    "id": 76,
+    "section": 2,
+    "question": "Ibtidoiy dinlar",
+    "options": [
+      "Hinduiylik ta’limotiga ko’ra nechta kastaga bo’linadi?",
+      "4 ta",
+      "5 ta",
+      "3 ta"
+    ],
+    "correct": "4 ta"
+  },
+  {
+    "id": 77,
+    "section": 2,
+    "question": "2 ta",
+    "options": [
+      "Hinduiylik ta’limotiga ko’ra savdogarlar, hunarmandlar, dehqonlar qaysi kastaga kirgan?",
+      "Vayshiylar",
+      "Shudriylar",
+      "Kashtariylar"
+    ],
+    "correct": "Vayshiylar"
+  },
+  {
+    "id": 78,
+    "section": 2,
+    "question": "Braxmanlar",
+    "options": [
+      "Hinduiylik ta’limotiga ko’ra odamlarning xayotda nechta maqsadi bo’ladi?",
+      "4 ta",
+      "7 ta",
+      "3 ta"
+    ],
+    "correct": "4 ta"
+  },
+  {
+    "id": 79,
+    "section": 2,
+    "question": "9 ta",
+    "options": [
+      "Hinduiylik ta’limotiga ko’ra moddiy boyliklar topish va undan to’gri foydalanish nima deb ataladi?",
+      "artxa",
+      "draxma",
+      "kama"
+    ],
+    "correct": "artxa"
+  },
+  {
+    "id": 80,
+    "section": 2,
+    "question": "maksha",
+    "options": [
+      "Kishilarni harakatsizlikka, faoliyatsizlikka da’vat etuvchi diniy ta’limot?",
+      "daosizm",
+      "sikxizm",
+      "sintoizm"
+    ],
+    "correct": "daosizm"
+  },
+  {
+    "id": 81,
+    "section": 2,
+    "question": "iudaizm",
+    "options": [
+      "Daosizm dinidagi xudolar panteonini ko’rsating?",
+      "Shan-Di, Lao-Tszi, Pan-Gu",
+      "Braxma, Shiva, Vishnu, Indra",
+      "Axuramazda, Axriman"
+    ],
+    "correct": "Shan-Di, Lao-Tszi, Pan-Gu"
+  },
+  {
+    "id": 82,
+    "section": 2,
+    "question": "Digambar, Shvetambar",
+    "options": [
+      "Zardushtiylik dinining muqaddas kitobi qaysi?",
+      "Avesto",
+      "Qur’oni Karim",
+      "Hadis"
+    ],
+    "correct": "Avesto"
+  },
+  {
+    "id": 83,
+    "section": 2,
+    "question": "Injil",
+    "options": [
+      "Zardushtiylik ta’limotida yaxshilik xudosi nima deb atalgan?",
+      "Axuramazda",
+      "Axriman",
+      "Mitra"
+    ],
+    "correct": "Axuramazda"
+  },
+  {
+    "id": 84,
+    "section": 2,
+    "question": "Anaxita",
+    "options": [
+      "Kun-Tszi qachon va qayerda yashagan?",
+      "mil.avv. 551-479 yillar Xitoyda",
+      "mil.avv. 331-279 yillar Hindistonda",
+      "mil.avv. 551-479 yillar Yaponiyada"
+    ],
+    "correct": "mil.avv. 551-479 yillar Xitoyda"
+  },
+  {
+    "id": 85,
+    "section": 2,
+    "question": "mil.avv. 331-279 yillar Koreyada",
+    "options": [
+      "Konfusiy insonlar orasidagi munosabatni necha xilga ajratdi?",
+      "5",
+      "4",
+      "2"
+    ],
+    "correct": "5"
+  },
+  {
+    "id": 86,
+    "section": 2,
+    "question": "6",
+    "options": [
+      "Konfusiychilikning manbai qaysi kitob bo’lgan?",
+      "“Lung-Yuy”",
+      "“Beda”",
+      "“Rigvedr”"
+    ],
+    "correct": "“Lung-Yuy”"
+  },
+  {
+    "id": 87,
+    "section": 2,
+    "question": "“Dao-Detszin”",
+    "options": [
+      "Konfusiychilik dini aqidasiga jamiyatda qaysi qonun amal qiladi?",
+      "“Jeng” (Insonparvarlik)",
+      "“De” (faoliyatsizlik)",
+      "“Dao-Detszin”"
+    ],
+    "correct": "“Jeng” (Insonparvarlik)"
+  },
+  {
+    "id": 88,
+    "section": 2,
+    "question": "“Vedovdot”",
+    "options": [
+      "Konfusiychilikning bosh xudosi nima?",
+      "Osmon xudosi",
+      "Yer xudosi",
+      "Momoqaldiroq xudosi"
+    ],
+    "correct": "Osmon xudosi"
+  },
+  {
+    "id": 89,
+    "section": 2,
+    "question": "Suv xudosi",
+    "options": [
+      "Daosizm qachon paydo bo’lidi?",
+      "mil.avv. IV-III asrlarda",
+      "mil.avv. II-III asrlarda",
+      "mil.avv. I-II asrlarda"
+    ],
+    "correct": "mil.avv. IV-III asrlarda"
+  },
+  {
+    "id": 90,
+    "section": 2,
+    "question": "eram.avv. VI asrda",
+    "options": [
+      "Hinduiylikda braxmanlikning qaysi xudolari tan olinadi?",
+      "Braxma, Vishna, Shiva",
+      "Braxma, Indra, Mitra",
+      "Adita, Krishna"
+    ],
+    "correct": "Braxma, Vishna, Shiva"
+  },
+  {
+    "id": 91,
+    "section": 2,
+    "question": "Varuna, Adita, Agnyu",
+    "options": [
+      "Sikxizm dinining asoschisi kim?",
+      "Nanak",
+      "Vishnu",
+      "Shiva"
+    ],
+    "correct": "Nanak"
+  },
+  {
+    "id": 92,
+    "section": 2,
+    "question": "Braxma",
+    "options": [
+      "Iudaizmda ibodatxona nima deb nomalanadi?",
+      "sinagoga",
+      "monastr",
+      "cherkov"
+    ],
+    "correct": "sinagoga"
+  },
+  {
+    "id": 93,
+    "section": 2,
+    "question": "masjid",
+    "options": [
+      "Millat dinlari...",
+      "yahudiylik, konfusiylik, sintoizm",
+      "buddizm, xristianlik, islom",
+      "konfusiylik, zardo’shtiylik, buddizm"
+    ],
+    "correct": "yahudiylik, konfusiylik, sintoizm"
+  },
+  {
+    "id": 94,
+    "section": 2,
+    "question": "hinduizm, braxmanizm, xristianlik",
+    "options": [
+      "Yaponiya davlatining qadimiy milliy dini…",
+      "sintoizm",
+      "buddizm",
+      "daosizm"
+    ],
+    "correct": "sintoizm"
+  },
+  {
+    "id": 95,
+    "section": 2,
+    "question": "lamaizm",
+    "options": [
+      "Bibliyaning yahudiylar muqaddas deb e’tirof etgan qismi qaysi?",
+      "“Eski Axd”",
+      "“Yangi Axd”",
+      "Talmud"
+    ],
+    "correct": "“Eski Axd”"
+  },
+  {
+    "id": 96,
+    "section": 2,
+    "question": "Tripitaka",
+    "options": [
+      "Zardushtiylik dinining vatani qaysi hududlar kiradi?",
+      "Markaziy Osiyo va Eron",
+      "Afrika va Lotin Amerikasi",
+      "Hindiston va Xitoy"
+    ],
+    "correct": "Markaziy Osiyo va Eron"
+  },
+  {
+    "id": 97,
+    "section": 2,
+    "question": "Misr va Vizantiya",
+    "options": [
+      "Daosizm dinining vatani",
+      "qadimgi Xitoy",
+      "qadimgi Misr",
+      "qadimgi Hindiston"
+    ],
+    "correct": "qadimgi Xitoy"
+  },
+  {
+    "id": 98,
+    "section": 2,
+    "question": "qadimgi Yunoniston",
+    "options": [
+      "“Avesto” ning 12000 qoramol terisiga yozilgan haqidagi manba kimning qalamiga mansub?",
+      "Abu Rayhon Beruniy “O’tmish xalqlardan qolgan yodgorliklar”",
+      "Ibn Sino “Donishnoma”",
+      "Abu Nasr Farobiy “Fozil odamlar shahri”"
+    ],
+    "correct": "Abu Rayhon Beruniy “O’tmish xalqlardan qolgan yodgorliklar”"
+  },
+  {
+    "id": 99,
+    "section": 2,
+    "question": "Burhoniddin Marg’inoniy “Hidoya”",
+    "options": [
+      "“Avesto”ni ilk tarjima qilgan yevropalik olim kim?",
+      "Fransuz olimi Anketil Dyuyuperon",
+      "Rus olimi G.S. Sablukov",
+      "Ingliz olimi Dje. Buger"
+    ],
+    "correct": "Fransuz olimi Anketil Dyuyuperon"
+  },
+  {
+    "id": 100,
+    "section": 2,
+    "question": "Nemis faylasufi Nitshe",
+    "options": [
+      "Jahonda e’tiqod qiluvchilar soni jihatidan eng katta milliy din qaysi?",
+      "yahudiylik",
+      "sintoizm",
+      "konfusiylik"
+    ],
+    "correct": "yahudiylik"
+  },
+  {
+    "id": 101,
+    "section": 3,
+    "question": "hinduizm",
+    "options": [
+      "Tavrot va talmud qaysi dinning muqaddas kitobi bo’lib hisoblanadi?",
+      "Yahudiylik",
+      "Hinduiylik",
+      "Jaynizm"
+    ],
+    "correct": "Yahudiylik"
+  },
+  {
+    "id": 102,
+    "section": 3,
+    "question": "Sintoizm",
+    "options": [
+      "“Pesax” qaysi dinning eng e’tiborli bayrami?",
+      "yahudiylik",
+      "nasroniylik",
+      "konfusiylik"
+    ],
+    "correct": "yahudiylik"
+  },
+  {
+    "id": 103,
+    "section": 3,
+    "question": "braxmanlik",
+    "options": [
+      "Yahudiylarning birinchi mahallalari qachon va qayerda tashkil topgan?",
+      "1843 yil, Samarqand",
+      "1953 yil, Buxoro",
+      "1753 yil, Samarqand"
+    ],
+    "correct": "1843 yil, Samarqand"
+  },
+  {
+    "id": 104,
+    "section": 3,
+    "question": "1843 yil, Quddus",
+    "options": [
+      "Pesax…",
+      "yahudiylarning Misrdan ozod bo’lib chiqishlari bilan bog’liq bayram",
+      "Iso Masihning qayta tirilishi bilan bog’liq bayram",
+      "Musoga berilgan o’nta amr bilan bog’liq bayram"
+    ],
+    "correct": "yahudiylarning Misrdan ozod bo’lib chiqishlari bilan bog’liq bayram"
+  },
+  {
+    "id": 105,
+    "section": 3,
+    "question": "xristianlarning asosiy bayrami",
+    "options": [
+      "Shialikda hadislar nima deb ataladi?",
+      "axbor",
+      "kalom",
+      "fiqh"
+    ],
+    "correct": "axbor"
+  },
+  {
+    "id": 106,
+    "section": 3,
+    "question": "ashuro kun lari",
+    "options": [
+      "Muso payg’ambarga Yaxve tomonidan nechta lavha tushirilgan?",
+      "12 ta",
+      "5 ta",
+      "10 ta"
+    ],
+    "correct": "12 ta"
+  },
+  {
+    "id": 107,
+    "section": 3,
+    "question": "15 ta",
+    "options": [
+      "Musulmonlar e’tiqodicha, xudo tomonidan Dovud payg’ambarga yuborilgan muqaddas kitob?",
+      "Zabur",
+      "Tavrot",
+      "Talmud"
+    ],
+    "correct": "Zabur"
+  },
+  {
+    "id": 108,
+    "section": 3,
+    "question": "Qur’oni Karim",
+    "options": [
+      "Hozirgi kunda Zardushtiylikning madaniy markazi qayerda faoliyat olib bormoqda?",
+      "Eron",
+      "Mumbay",
+      "Pokiston"
+    ],
+    "correct": "Eron"
+  },
+  {
+    "id": 109,
+    "section": 3,
+    "question": "Iroq",
+    "options": [
+      "“Behdin” “ya’ni eng yaxshi din” deb ulug’langan din va uning ilohi kim?",
+      "Zardushtiylik Axura-Mazda",
+      "“Avesto” Axriman",
+      "Xristianlik - Iso"
+    ],
+    "correct": "Zardushtiylik Axura-Mazda"
+  },
+  {
+    "id": 110,
+    "section": 3,
+    "question": "Buddizm, Gautama",
+    "options": [
+      "Manixeizm (Moniylik) dinining asoschisi kim?",
+      "Surayk Patik",
+      "Goraynatx",
+      "Bon-po"
+    ],
+    "correct": "Surayk Patik"
+  },
+  {
+    "id": 111,
+    "section": 3,
+    "question": "Doro",
+    "options": [
+      "Buddizm qaysi davrda O’rta Osiyo xalqlari e’tiqodiga o’z ta’sirini o’tkazgan?",
+      "Kushon podsholigi davrida",
+      "Somoniylar davrida",
+      "Saljuqiylar davrida"
+    ],
+    "correct": "Kushon podsholigi davrida"
+  },
+  {
+    "id": 112,
+    "section": 3,
+    "question": "Qoraxoniylar davrida",
+    "options": [
+      "“Avesto”ning bizgacha yetib kelgan birinchi kitobi qanday nomlanadi?",
+      "Vendidat",
+      "Yasna",
+      "Vispered"
+    ],
+    "correct": "Vendidat"
+  },
+  {
+    "id": 113,
+    "section": 3,
+    "question": "Yasht",
+    "options": [
+      "“Avesto”ning ikkinchi kitobi qanday nomlanadi?",
+      "Visparad",
+      "Yasna",
+      "Vendidat"
+    ],
+    "correct": "Visparad"
+  },
+  {
+    "id": 114,
+    "section": 3,
+    "question": "Yasht",
+    "options": [
+      "“Avesto”ning uchinchi kitobi qanday nomlanadi?",
+      "Yasna",
+      "Yasht",
+      "Vispered"
+    ],
+    "correct": "Yasna"
+  },
+  {
+    "id": 115,
+    "section": 3,
+    "question": "Videvdat",
+    "options": [
+      "Islomga qadar Markaziy Osiyoda hukm surgan din?",
+      "zardushtiylik",
+      "buddaviylik",
+      "konfusiychilik"
+    ],
+    "correct": "zardushtiylik"
+  },
+  {
+    "id": 116,
+    "section": 3,
+    "question": "braxmanchilik",
+    "options": [
+      "Braxmanizm dinining vatani",
+      "Hindiston",
+      "Xitoy",
+      "Yaponiya"
+    ],
+    "correct": "Hindiston"
+  },
+  {
+    "id": 117,
+    "section": 3,
+    "question": "Eron",
+    "options": [
+      "Ilohiyot haqidagi ta’limotning nomi",
+      "teologiya",
+      "mifologiya",
+      "esxotologiya"
+    ],
+    "correct": "teologiya"
+  },
+  {
+    "id": 118,
+    "section": 3,
+    "question": "mifologiya va esxotologiya",
+    "options": [
+      "Yahudiylik dinining muqaddas kitobi bo’lgan Talmud (Og’zaki Tora)da jami man qilingan va ruxsat etilgan qoidalar soni qancha?",
+      "613 ta qoida",
+      "365 ta qoida",
+      "248 ta qoida"
+    ],
+    "correct": "613 ta qoida"
+  },
+  {
+    "id": 119,
+    "section": 3,
+    "question": "722 ta qoida",
+    "options": [
+      "O’rta Osiyoga yahudiylar qachon kirib kelgan?",
+      "mil.avv. II asrda",
+      "mil.avv. IV asrda",
+      "mil.avv. III asrda"
+    ],
+    "correct": "mil.avv. II asrda"
+  },
+  {
+    "id": 120,
+    "section": 3,
+    "question": "mil.avv. V asrda",
+    "options": [
+      "Hozir respublikamizda qancha yahudiylar jamoasi faoliyat yuritmoqda?",
+      "8 ta",
+      "9 ta",
+      "7 ta"
+    ],
+    "correct": "8 ta"
+  },
+  {
+    "id": 121,
+    "section": 3,
+    "question": "6 ta",
+    "options": [
+      "Hinduiylik ta’limotiga ko’ra olam, hayotning barcha shaklini qaysi xudo yaratgan?",
+      "Braxma",
+      "Shiva",
+      "Vishnu"
+    ],
+    "correct": "Braxma"
+  },
+  {
+    "id": 122,
+    "section": 3,
+    "question": "Adita",
+    "options": [
+      "Hinduiylik ko’p xudolik dini bo’lib, braxmanlikning asosan qaysi xudolarini tan oladi?",
+      "Braxma, Vishnu, Shiva",
+      "Shiva, Mitra, Braxma",
+      "Indra, Varuna, Mitra"
+    ],
+    "correct": "Braxma, Vishnu, Shiva"
+  },
+  {
+    "id": 123,
+    "section": 3,
+    "question": "Vishnu, Indra, Krishna",
+    "options": [
+      "Hinduiylik dini qadimgi Hindistonda qachon vujudga kelgan?",
+      "mil. avv. VI asrda",
+      "mil. avv.V asrda",
+      "mil. avv. IV asrda"
+    ],
+    "correct": "mil. avv. VI asrda"
+  },
+  {
+    "id": 124,
+    "section": 3,
+    "question": "mil. avv. III asrda",
+    "options": [
+      "Daosizmning falsafiy prinsiplari qaysi kitobda bayon qilingan?",
+      "“Dao-Deszin” kitobi",
+      "“Lung-Yuy” kitobi",
+      "“Eski Ahd” kitobi"
+    ],
+    "correct": "“Dao-Deszin” kitobi"
+  },
+  {
+    "id": 125,
+    "section": 3,
+    "question": "Talmud kitobi",
+    "options": [
+      "Zardushtiylik dinida har bir insonning bu dunyoda qilgan, yomon ishlari ko’p bo’lsa na xursandchilik va na xafalik ko’rmaydigan arosat joy – nima deyiladi?",
+      "misvongatu",
+      "jannat",
+      "do’zax"
+    ],
+    "correct": "misvongatu"
+  },
+  {
+    "id": 126,
+    "section": 3,
+    "question": "nasx",
+    "options": [
+      "“Avesto” haqida eng muhim manba IX asrga oid qaysi asar hisoblanadi?",
+      "“Denkard” (din amallari)",
+      "“Lung- Yuy” (suhbatlar va mulohazalar)",
+      "Vedalar"
+    ],
+    "correct": "“Denkard” (din amallari)"
+  },
+  {
+    "id": 127,
+    "section": 3,
+    "question": "“Jeng” (insonparvarlik)",
+    "options": [
+      "Avestoda Axuramazda tomonidan berilgan “Barokot va najot” sohibi bo’lgan bir qator mamlakatlar zikr etilidi va ularning eng birinchisi , “dunyoda hyech bir narsa uning chiroyiga teng kela olmas ” deb, qaysi hudud tilga olingan?",
+      "Eran-vej (Xorazm)",
+      "Sogd (Sug’d)",
+      "Mouru (Marv)"
+    ],
+    "correct": "Eran-vej (Xorazm)"
+  },
+  {
+    "id": 128,
+    "section": 3,
+    "question": "Batxi (Baqtriya)",
+    "options": [
+      "“Avesto” kitobining to’rtinchi qismi qanday nomlanadi?",
+      "Yasht",
+      "Yasna",
+      "Vendidod"
+    ],
+    "correct": "Yasht"
+  },
+  {
+    "id": 129,
+    "section": 3,
+    "question": "Visparad",
+    "options": [
+      "Zardushtiylik dinida imon nimalarga asoalanadi?",
+      "fikrningsofligi, so’z sobitligi, amallarning insoniyligi",
+      "halol mehnatga, bilimga, toza-pokizalikka",
+      "aqlga, fikrning sofligiga, yolg’on so’zlamaslikka"
+    ],
+    "correct": "Zardushtiylik dinida imon nimalarga asoalanadi?"
+  },
+  {
+    "id": 130,
+    "section": 3,
+    "question": "amallarning insoniyligi, aqlga, fikrning sofligiga",
+    "options": [
+      "Zardushtiylik dinida muqaddas hisoblangan to’rt unsurga nimalar kiradi?",
+      "suv, olov, yer va havo",
+      "tuproq, suv, havo va oy",
+      "quyosh, oy, suv va havo"
+    ],
+    "correct": "suv, olov, yer va havo"
+  },
+  {
+    "id": 131,
+    "section": 3,
+    "question": "havo, tuproq, oy va quyosh",
+    "options": [
+      "“Yilnoma kitoblarda bunday deyilgan: Podshoh Doro ibn Doro xazinasida o’n ikki ming qoramol terisiga tillo bilan bitilgan bir nusxasi bor edi. Iskandar otashxonalarni vayron qilib ularda xizmat etuvchilarni o’ldirgan vaqtda uni kuydirib yubordi.Shuning uchun o’sha vaqtdan beriAvestoning beshdan uchi yo’qolib ketdi”-ushbu jumlalarning muallifi qaysi olim?",
+      "Abu Rayhon Beruniy",
+      "Abu Nasr Forobiy",
+      "Ahmad Farg’oniy"
+    ],
+    "correct": "Abu Nasr Forobiy"
+  },
+  {
+    "id": 132,
+    "section": 3,
+    "question": "Abu Ali ibn Sino",
+    "options": [
+      "“Avesto” kitolbi qismlarini to’plash dastavval qaysi sulola davrida boshlangan?",
+      "Arshakiylar davrida",
+      "Sosoniylar davridv",
+      "Eftaliylar davrida"
+    ],
+    "correct": "Arshakiylar davrida"
+  },
+  {
+    "id": 133,
+    "section": 3,
+    "question": "Tohiriylar davrida",
+    "options": [
+      "Qaysi sulola davrida “Avesto”ning astrologiya, tabobat, riyoziyot va falsafaga oid qismlari yozilib,tartibga solinadi?",
+      "Sosoniylar davri Shopur (243-273)",
+      "Eftaliylar davri Feruz II (352-370)",
+      "Sosoniylar Ardashar Papakan (227-243)"
+    ],
+    "correct": "Sosoniylar davri Shopur (243-273)"
+  },
+  {
+    "id": 134,
+    "section": 3,
+    "question": "Afrig’iylar sulolasi davrida",
+    "options": [
+      "Avestoning bizgacha yetib kelgan nusxasi qaysi tilda yozilgan?",
+      "eron- pahlaviy tilida",
+      "tibet tilida",
+      "sanskrit tilida"
+    ],
+    "correct": "eron- pahlaviy tilida"
+  },
+  {
+    "id": 135,
+    "section": 3,
+    "question": "xitoy tilida",
+    "options": [
+      "Insoniyat tarixida birinchi bo’lib, insonlarning bu dunyodagi hayotiga yarasha narigi dunyodagi taqdiri haqidagi ta’limot kim tomonidan yuzaga kelgan?",
+      "Zardusht",
+      "Muso",
+      "Konfusiy"
+    ],
+    "correct": "Zardusht"
+  },
+  {
+    "id": 136,
+    "section": 3,
+    "question": "Siddxartxa Gautama",
+    "options": [
+      "Indra, Varuna, Mitra, Dyaus, Adita, Agnyu, Vishnu, Krishna kabi xudolar qaysi dinning mashhur xudolaridir?",
+      "Vedalar",
+      "Braxmanlik",
+      "Hinduiylik"
+    ],
+    "correct": "Vedalar"
+  },
+  {
+    "id": 137,
+    "section": 3,
+    "question": "Buddaviylik",
+    "options": [
+      "Braxmanlik ta’limotiga ko’ra, kastalarning eng quyi past tabaqasi qanday nomlanadi?",
+      "Shudriylar",
+      "Vayshiylar",
+      "Braxmanlar"
+    ],
+    "correct": "Shudriylar"
+  },
+  {
+    "id": 138,
+    "section": 3,
+    "question": "Kshatriylar",
+    "options": [
+      "Avestoda «Baland ko’tarilgan bayroqlar mamlakati» - deb, qaysi hudud nomga olingan?",
+      "Baqtriya",
+      "Marv",
+      "Xorazm"
+    ],
+    "correct": "Baqtriya"
+  },
+  {
+    "id": 139,
+    "section": 3,
+    "question": "Sug’d",
+    "options": [
+      "Hinduiylik dinida koinotni halok qilish qudratiga ega bo’lgan xudo nomi.",
+      "Shiva",
+      "Braxma",
+      "Vishnu"
+    ],
+    "correct": "Shiva"
+  },
+  {
+    "id": 140,
+    "section": 3,
+    "question": "Indra",
+    "options": [
+      "Tripitakaning qismlarini ko’rsating.",
+      "Vinaya-pitaka, Sutta-pitaka, Abxidxamma-pitaka",
+      "meditasiya, axloq, donolik",
+      "to’g’ri anglash, to’g’ri harakat qilish"
+    ],
+    "correct": "Vinaya-pitaka, Sutta-pitaka, Abxidxamma-pitaka"
+  },
+  {
+    "id": 141,
+    "section": 3,
+    "question": "sutta-pitaka, maxayana, xinayana",
+    "options": [
+      "Buddaviylikning yozma manbasi bo’lgan Tripitaka (uch savat donolik) hozirgi paytda qayerda saqlanib qolgan?",
+      "Shri-Lankada",
+      "Tibetda",
+      "Xitoyda"
+    ],
+    "correct": "Shri-Lankada"
+  },
+  {
+    "id": 142,
+    "section": 3,
+    "question": "Koreyada",
+    "options": [
+      "O’rta Osiyoga buddaviylik qachon kirib keldi?",
+      "era.dan avv. 1 ming yillik oxirlarida",
+      "era.dan avv. 2 ming yillik boshlarida",
+      "era.dan avv. 4 ming yillik o’rtalarida"
+    ],
+    "correct": "era.dan avv. 1 ming yillik oxirlarida"
+  },
+  {
+    "id": 143,
+    "section": 3,
+    "question": "era.dan avv. 4 ming yillik boshlarida",
+    "options": [
+      "Buddaviylik dini qachon va qayerda vujudga keldi?",
+      "Eramizdan avv. VI asrda Hindistonda",
+      "Eramizdan avv. VI asrda Xorazmda",
+      "Eramizdan avv. IV asrda Xitoyda"
+    ],
+    "correct": "Eramizdan avv. VI asrda Hindistonda"
+  },
+  {
+    "id": 144,
+    "section": 3,
+    "question": "Eramizdan avv. IV asrda Yunonistonda",
+    "options": [
+      "Budda dini ahloqining asosiy talabi nima?",
+      "birovning mulkiga hurmat bilan qarash",
+      "mutloq itoatkorlik",
+      "xudoga muhabbat"
+    ],
+    "correct": "birovning mulkiga hurmat bilan qarash"
+  },
+  {
+    "id": 145,
+    "section": 3,
+    "question": "yovuzlikka zo’rlik bilan qarshilik qilmaslik",
+    "options": [
+      "Nima to’g’risidagi aqida buddizmning asosiy aqidasidir?",
+      "azob-uqubat",
+      "gunox",
+      "itoatkorlik"
+    ],
+    "correct": "azob-uqubat"
+  },
+  {
+    "id": 146,
+    "section": 3,
+    "question": "nirvana",
+    "options": [
+      "Buddizmda ishongan kishining asosiy maqsadi nima?",
+      "“Muqaddas qadamjo”larga sig’inish",
+      "rohiblikni qabul qilish",
+      "qayta tugilish zanjiridan utish"
+    ],
+    "correct": "“Muqaddas qadamjo”larga sig’inish"
+  },
+  {
+    "id": 147,
+    "section": 3,
+    "question": "ilohlarga sig’inish",
+    "options": [
+      "Buddizmning asosiy yo’nalishlari qaysilar?",
+      "xinayana, maxayana, lamaizm",
+      "shaktizm, shivaizm, jaynizm",
+      "sunniylik, shialik, xorijiylik"
+    ],
+    "correct": "xinayana, maxayana, lamaizm"
+  },
+  {
+    "id": 148,
+    "section": 3,
+    "question": "provaslav, katolisizm, protestantlik",
+    "options": [
+      "Buddizmning asosiy kitobi...",
+      "Tripitaka",
+      "Tavrot",
+      "Avesto"
+    ],
+    "correct": "Tripitaka"
+  },
+  {
+    "id": 149,
+    "section": 3,
+    "question": "Injil",
+    "options": [
+      "Budda ta’limoti nechta haqiqatda ifodasini topgan?",
+      "4 ta",
+      "6 ta",
+      "5 ta"
+    ],
+    "correct": "4 ta"
+  },
+  {
+    "id": 150,
+    "section": 3,
+    "question": "2 ta",
+    "options": [
+      "Buddaviylik dinining eng yirik jamoalari qaysi mamlakatlarda keng tarqalgan?",
+      "Xitoy, Tailand, Yaponiya",
+      "Hindiston, Koreya, Shrilanka",
+      "Xitoy, Hindiston, Malayziya"
+    ],
+    "correct": "Xitoy, Tailand, Yaponiya"
+  },
+  {
+    "id": 151,
+    "section": 4,
+    "question": "Tibet, Vyetnam, Turkiya",
+    "options": [
+      "“ Budddaviylik” atamasi qachondan boshlab yevropaliklar tomonidan amaliyotga kiritilgan?",
+      "XIX asrdan",
+      "XX asrdan",
+      "XVIII asrdan"
+    ],
+    "correct": "XIX asrdan"
+  },
+  {
+    "id": 152,
+    "section": 4,
+    "question": "XVII asrdan",
+    "options": [
+      "“ Budda’’- so’zining ma’nosini aniqlang?",
+      "nurlagan, yaraqlagan",
+      "buyuklik, donolik",
+      "sokinlik, saroblilik"
+    ],
+    "correct": "nurlagan, yaraqlagan"
+  },
+  {
+    "id": 153,
+    "section": 4,
+    "question": "soflik, insonparvarlik",
+    "options": [
+      "Buddaviylik Markaziy Osiyoga qachon va kimning davrida kirib kelgan?",
+      "Imperator Ashoka davrida mil.avv. 273-232 yy.",
+      "Saljuqiylar davrida mil.avv. 235- 220 yy.",
+      "Shaxzoda Taitana davrida mil.avv.V asrda"
+    ],
+    "correct": "Imperator Ashoka davrida mil.avv. 273-232 yy."
+  },
+  {
+    "id": 154,
+    "section": 4,
+    "question": "Imperator Bektan davrida mil.avv.150-100 yy.",
+    "options": [
+      "Budda ko’p yillar davomida yer yuzidagi turli mavjudotlar qiyofasida qayta tug’ilgan bo’lib, jami necha marotaba qayta tug’ilganligi haqidagi ma’lumotlar uchraydi?",
+      "550 marta",
+      "560 marta",
+      "750 marta"
+    ],
+    "correct": "550 marta"
+  },
+  {
+    "id": 155,
+    "section": 4,
+    "question": "500 marta",
+    "options": [
+      "Buddaviylik ta’limotiga ko’ra birinchi haqiqat qanday nomlanadi?",
+      "Azob – uqubatlarning mavjudligi haqida",
+      "Qiynoqlarning sabablari haqida",
+      "Qiynoqlarni tugatish haqida"
+    ],
+    "correct": "Azob – uqubatlarning mavjudligi haqida"
+  },
+  {
+    "id": 156,
+    "section": 4,
+    "question": "Qiynoqlardan qutulish yo’li haqida",
+    "options": [
+      "Buddaviylik ta’limotiga ko’ra, har qanday narsa yoki hodisa u xoh moddiy yoki ma’naviy bo’lsin Dxarma elementlaridan tuzilgan. Dxarmalar mavjudligining beshta formasiga nimalar kiradi?",
+      "tana, sezgi, his-tuyg’u, harakat, anglash",
+      "faoliyat, gumrohlik, xohish, istak, norma",
+      "his-tuyg’u, harakat, anglash, istak, norma"
+    ],
+    "correct": "tana, sezgi, his-tuyg’u, harakat, anglash"
+  },
+  {
+    "id": 157,
+    "section": 4,
+    "question": "faoliyat, gumrohlik, xohish, tana, sezgi",
+    "options": [
+      "Buddaviylik dinida «Hayot g’ildiragi»ni nimalar tashkil qiladi?",
+      "faoliyat, gumrohlik, xohish, istak, norma",
+      "his-tuyg’u, harakat, anglash, istak, norma",
+      "faoliyat, gumrohlik, xohish, tana, sezgi"
+    ],
+    "correct": "faoliyat, gumrohlik, xohish, istak, norma"
+  },
+  {
+    "id": 158,
+    "section": 4,
+    "question": "tana, sezgi, his-tuyg’u, harakat, anglash",
+    "options": [
+      "Buddaviylik dinida «Qiynoqlarning sabablari mavjudligi» haqidagi ta’limot nechanchi haqiqatda berilgan?",
+      "Ikkinchi haqiqat",
+      "Uchinchi haqiqat",
+      "Birinchi haqiqat"
+    ],
+    "correct": "Ikkinchi haqiqat"
+  },
+  {
+    "id": 159,
+    "section": 4,
+    "question": "To’rtinchi haqiqat",
+    "options": [
+      "Buddaviylik ta’limotiga ko’ri insonning qayta tug’ilishdan to’xtash holati qanday nomlanadi?",
+      "Nirvana",
+      "Dxarma",
+      "Meditasiya"
+    ],
+    "correct": "Nirvana"
+  },
+  {
+    "id": 160,
+    "section": 4,
+    "question": "Karma",
+    "options": [
+      "Buddaviylik dinida «Qiynoqlardan qutulish yo’li mavjudligi» haqidagi ta’limot nechanchi haqiqatda berilgan?",
+      "To’rtinchi haqiqat",
+      "Ikkinchi haqiqat",
+      "Uchinchi haqiqat"
+    ],
+    "correct": "To’rtinchi haqiqat"
+  },
+  {
+    "id": 161,
+    "section": 4,
+    "question": "Birinchi haqiqat",
+    "options": [
+      "Buddaviylik ta’limotiga ko’ra, «Hayot g’ildiragidan» tashqariga chiqish qaysi haqiqatda o’z aksini topgan?",
+      "Uchinchi haqiqat",
+      "To’rtinchi haqiqat",
+      "Ikkinchi haqiqat"
+    ],
+    "correct": "Uchinchi haqiqat"
+  },
+  {
+    "id": 162,
+    "section": 4,
+    "question": "Birinchi haqiqat",
+    "options": [
+      "Buddaviylikning to’rtinchi haqiqati - «Qiynoqlardan qutilish yo’li mavjudligi» haqidagi sakkiz narsaga amal qilish nima deyiladi?",
+      "Meditasiya",
+      "Axloq",
+      "Donolik"
+    ],
+    "correct": "Meditasiya"
+  },
+  {
+    "id": 163,
+    "section": 4,
+    "question": "Nirvana",
+    "options": [
+      "Budda o’z ta’limotini Hindistonning turli joylariga necha yil mobaynida yetkazadi?",
+      "40 yil davomida",
+      "30 yil davomida",
+      "49 yil davomida"
+    ],
+    "correct": "40 yil davomida"
+  },
+  {
+    "id": 164,
+    "section": 4,
+    "question": "80 yil davomida",
+    "options": [
+      "«Xinayana» oqimi buddaviylikda qanday ma’noni anglatadi?",
+      "kichik g’ildirak",
+      "katta g’ildirak",
+      "nurlangan"
+    ],
+    "correct": "kichik g’ildirak"
+  },
+  {
+    "id": 165,
+    "section": 4,
+    "question": "tantana qiluvchi",
+    "options": [
+      "«Maxayana» oqimi buddaviylikda qanday ma’noni anglatadi?",
+      "katta g’ildirak",
+      "tantana qiluvchi",
+      "kichik g’ildirak"
+    ],
+    "correct": "katta g’ildirak"
+  },
+  {
+    "id": 166,
+    "section": 4,
+    "question": "donishmand",
+    "options": [
+      "O’zbekistonda yagona Budda ibodatxonasi mavjud bo’lib, qaysi yilda ro’yxatga olingan?",
+      "2001 yil",
+      "2004 yil",
+      "2003 yil"
+    ],
+    "correct": "2001 yil"
+  },
+  {
+    "id": 167,
+    "section": 4,
+    "question": "2005 yil",
+    "options": [
+      "Politeistik dinlarda diniy topinish obyekti nima?",
+      "But",
+      "Haykalcha",
+      "Ikona"
+    ],
+    "correct": "But"
+  },
+  {
+    "id": 168,
+    "section": 4,
+    "question": "Tumor",
+    "options": [
+      "«Sekta» so’zining lug’aviy ma’nosi nima?",
+      "lotin- fikrlash, faoliyat, hayot, yo’nalish shakli",
+      "lotin – dunyoviy",
+      "lotin – sir, muqaddas"
+    ],
+    "correct": "lotin- fikrlash, faoliyat, hayot, yo’nalish shakli"
+  },
+  {
+    "id": 169,
+    "section": 4,
+    "question": "lotin – yuborish, vazifa topshirish",
+    "options": [
+      "Buddaviylik dini vujudga kelishining birinchi asridayoq nechta bo’linib ketgan?",
+      "18 ta sektaga",
+      "16 ta sektaga",
+      "15 ta sektaga"
+    ],
+    "correct": "18 ta sektaga"
+  },
+  {
+    "id": 170,
+    "section": 4,
+    "question": "20 ta sektaga",
+    "options": [
+      "Buddaviylik diniga e’tiqod qiluvchilar yer aholisining necha foizi(%)ni tashkil etadi?",
+      "7 foiz(%)ni",
+      "15 foiz(%)ni",
+      "1 foiz(%)ni"
+    ],
+    "correct": "7 foiz(%)ni"
+  },
+  {
+    "id": 171,
+    "section": 4,
+    "question": "23 foiz(%)ni",
+    "options": [
+      "“E’tiqod” so’zining ma’nosini aniqlang?",
+      "chuqur, mustahkam ishonch",
+      "dunyoqarash, ongililik",
+      "vazifa, qoida"
+    ],
+    "correct": "chuqur, mustahkam ishonch"
+  },
+  {
+    "id": 172,
+    "section": 4,
+    "question": "ongililik, ishonch",
+    "options": [
+      "Diniy ongning tuzilishini to’g’ri ko’rsating?",
+      "Diniy psixologiya, diniy ideologiya",
+      "Diniy ruhiyat, diniy harakat",
+      "Diniy mafkura, diniy g’oya"
+    ],
+    "correct": "Diniy psixologiya, diniy ideologiya"
+  },
+  {
+    "id": 173,
+    "section": 4,
+    "question": "Dindorlik, dahriylik g’oyasi",
+    "options": [
+      "Fransuz olimi E.Dyurkgeym dinlarga qanday baho bergan?",
+      "Din - bu “jamoa ongi”",
+      "Din - bu axloqiy ta’limot",
+      "Din - bu ilmiy nasihatdir"
+    ],
+    "correct": "Din - bu “jamoa ongi”"
+  },
+  {
+    "id": 174,
+    "section": 4,
+    "question": "Din - inson falsafasidir",
+    "options": [
+      "Nemis faylasufi L.Feyerbax…",
+      "dinningmohiyati inson mohiyatidan iborat",
+      "dinsizlikni inson hayotidan izlang",
+      "dindorlik komillik belgisi"
+    ],
+    "correct": "dinningmohiyati inson mohiyatidan iborat"
+  },
+  {
+    "id": 175,
+    "section": 4,
+    "question": "din insonlarning oddiy falsafasi",
+    "options": [
+      "Dinshunoslik fanining qanday ko’rinishlari mavjud?",
+      "Diniy va dunyoviy",
+      "Afsonaviy va diniy",
+      "Dunyoviy va sosiologik"
+    ],
+    "correct": "Diniy va dunyoviy"
+  },
+  {
+    "id": 176,
+    "section": 4,
+    "question": "Ruhiy va moddiy",
+    "options": [
+      "Xudolar va dinlar haqidagi fan bu…",
+      "teologiya",
+      "filosofiya",
+      "filologiya"
+    ],
+    "correct": "teologiya"
+  },
+  {
+    "id": 177,
+    "section": 4,
+    "question": "dialogiya",
+    "options": [
+      "Hadis ilmida buyuk obro’ga erishgan vatandoshlarimizni ko’rsating?",
+      "Imoi Buxoriy, at- Termiziy",
+      "Imom Sharif, Imom Koshifiy",
+      "Imom Husayn, Imom Hasan"
+    ],
+    "correct": "Imoi Buxoriy, at- Termiziy"
+  },
+  {
+    "id": 178,
+    "section": 4,
+    "question": "Imom Motrudiy, Imom Ahmadiy",
+    "options": [
+      "Yer yuzida Olloh yuborgan payg’ambarlar soni nechta?",
+      "124 ming",
+      "230 ming",
+      "250 ming"
+    ],
+    "correct": "124 ming"
+  },
+  {
+    "id": 179,
+    "section": 4,
+    "question": "260 ming",
+    "options": [
+      "“Bil ba yor, dast ba kor” – “Ko’ngil Ollohda, qo’l ishda bo’lsin” shiorining muallifi …",
+      "Bahouddin Naqshband",
+      "Sulaymon Boqirg’oniy",
+      "Xoja Ahror Valiy"
+    ],
+    "correct": "Bahouddin Naqshband"
+  },
+  {
+    "id": 180,
+    "section": 4,
+    "question": "Abu Homid G’azzoliy",
+    "options": [
+      "Avestoning bizgacha yetib kelgan nusxasi qaysi tilda yozilgan?",
+      "eron- pahlaviy tilida",
+      "tibet tilida",
+      "sanskrit tilida"
+    ],
+    "correct": "eron- pahlaviy tilida"
+  },
+  {
+    "id": 181,
+    "section": 4,
+    "question": "xitoy tilida",
+    "options": [
+      "Insoniyat tarixida birinchi bo’lib, insonlarning bu dunyodagi hayotiga yarasha narigi dunyodagi taqdiri haqidagi ta’limot kim tomonidan yuzaga kelgan?",
+      "Zardusht",
+      "Muso",
+      "Konfusiy"
+    ],
+    "correct": "Zardusht"
+  },
+  {
+    "id": 182,
+    "section": 4,
+    "question": "Siddxartxa Gautama",
+    "options": [
+      "Indra, Varuna, Mitra, Dyaus, Adita, Agnyu, Vishnu, Krishna kabi xudolar qaysi dinning mashhur xudolaridir?",
+      "Vedalar",
+      "Braxmanlik",
+      "Hinduiylik"
+    ],
+    "correct": "Vedalar"
+  },
+  {
+    "id": 183,
+    "section": 4,
+    "question": "Buddaviylik",
+    "options": [
+      "Braxmanlik ta’limotiga ko’ra, kastalarning eng quyi past tabaqasi qanday nomlanadi?",
+      "Shudriylar",
+      "Vayshiylar",
+      "Braxmanlar"
+    ],
+    "correct": "Shudriylar"
+  },
+  {
+    "id": 184,
+    "section": 4,
+    "question": "Kshatriylar",
+    "options": [
+      "Avestoda «Baland ko’tarilgan bayroqlar mamlakati» - deb, qaysi hudud nomga olingan?",
+      "Baqtriya",
+      "Marv",
+      "Xorazm"
+    ],
+    "correct": "Baqtriya"
+  },
+  {
+    "id": 185,
+    "section": 4,
+    "question": "Sug’d",
+    "options": [
+      "Hinduiylik dinida koinotni halok qilish qudratiga ega bo’lgan xudo nomi.",
+      "Shiva",
+      "Braxma",
+      "Vishnu"
+    ],
+    "correct": "Shiva"
+  },
+  {
+    "id": 186,
+    "section": 4,
+    "question": "Indra",
+    "options": [
+      "Qaysi dinda taqvodorlikning belgisi sifatida “Chorvaga, oilaga ega bo’lish va don ekishdir” deyilgan?",
+      "Zardushtiylikda",
+      "Nasroniylikda",
+      "Islomda"
+    ],
+    "correct": "Zardushtiylikda"
+  },
+  {
+    "id": 187,
+    "section": 4,
+    "question": "Buddaviylikda",
+    "options": [
+      "Qaysi xalqlarda Tangri-Xudo sifatida(ko’kga) osmonga, yerga, oyga nisbatan qo’llanilgan?",
+      "Turkiy xalqlarda",
+      "Yevropa xalqlarida",
+      "Hindlarda"
+    ],
+    "correct": "Turkiy xalqlarda"
+  },
+  {
+    "id": 188,
+    "section": 4,
+    "question": "Afrika xalqlarida",
+    "options": [
+      "Ibtidoiy dinlar ko’rinishini aniqlang?",
+      "Totemizm, fetishizm, shamanizm, animizm",
+      "Bobizm, kuminizm, lamanizm, jaynizm",
+      "Fetishizm, animizm, jaynizm, sintoizm"
+    ],
+    "correct": "Totemizm, fetishizm, shamanizm, animizm"
+  },
+  {
+    "id": 189,
+    "section": 4,
+    "question": "Hinduiylik, animizm, sikhizm",
+    "options": [
+      "Turkiy xalqlarning bosh totemlarini aniqlang?",
+      "It, bo’ri, kiyik, burgut",
+      "Eshak, tulki, bo’ri, qarg’a",
+      "Ayiq, ilon, bo’ri, toshbaqa"
+    ],
+    "correct": "It, bo’ri, kiyik, burgut"
+  },
+  {
+    "id": 190,
+    "section": 4,
+    "question": "Baliq, savsar, chumchuq, kabutar",
+    "options": [
+      "Qaysi muqaddas kitobda tuproq, suv, havo, olov muqaddaslashtirilgan?",
+      "Avesto",
+      "Qur’oni Karim",
+      "Injil"
+    ],
+    "correct": "Avesto"
+  },
+  {
+    "id": 191,
+    "section": 4,
+    "question": "Tavrot",
+    "options": [
+      "“Tanalaringizga nisbatan qalbingiz haqida ko’proq qayg’uring”, - degan fikr kimga tegishli?",
+      "Axura-Mazdaga",
+      "Muso alayhissalomga",
+      "Iso alayhissalomga"
+    ],
+    "correct": "Axura-Mazdaga"
+  },
+  {
+    "id": 192,
+    "section": 4,
+    "question": "Muhammad (a.v.s.)ga",
+    "options": [
+      "“Mehrjon” va “Navro’z” bayramlari qaysi dinga tegishla?",
+      "Zardushtiylik dini",
+      "Xristianlik dini",
+      "Islom dini"
+    ],
+    "correct": "Zardushtiylik dini"
+  },
+  {
+    "id": 193,
+    "section": 4,
+    "question": "Buddaviylik dini",
+    "options": [
+      "Shri – Lanka davlatida buddaviylarning “Jahon buddaviylari birodarligi” tashkiloti qachon tuzilgan?",
+      "1950 yilda",
+      "1956 yilda",
+      "1960 yilda"
+    ],
+    "correct": "1950 yilda"
+  },
+  {
+    "id": 194,
+    "section": 4,
+    "question": "1965 yilda",
+    "options": [
+      "1956 yilda dunyo buddaviylari o’z dinlarining necha yilligini nishonladilar?",
+      "2500 yilligi",
+      "2700 yilligi",
+      "3000 yilligi"
+    ],
+    "correct": "2500 yilligi"
+  },
+  {
+    "id": 195,
+    "section": 4,
+    "question": "2000 yilligi",
+    "options": [
+      "Hindistoning 3500 yillik tarixini yoritib beruvchi Vedalar necha bo’limdan tashkil topgan?",
+      "4 bo’limdan",
+      "5 bo’limdan",
+      "2 bo’limdan"
+    ],
+    "correct": "4 bo’limdan"
+  },
+  {
+    "id": 196,
+    "section": 4,
+    "question": "3 bo’limdan",
+    "options": [
+      "Rig Veda – “Madhiyalar vedasi” nechta qo’shiqdan tashkil topgan?",
+      "1017 ta",
+      "1810 ta",
+      "730 ta"
+    ],
+    "correct": "1017 ta"
+  },
+  {
+    "id": 197,
+    "section": 4,
+    "question": "600 ta",
+    "options": [
+      "Vedalarni kitob holiga keltirish taxminan qaysi davrdan boshlangan?",
+      "mil. avv. VIII asrlar",
+      "mil. avv.VI asrlar",
+      "mil. avv.VII asrlar"
+    ],
+    "correct": "mil. avv. VIII asrlar"
+  },
+  {
+    "id": 198,
+    "section": 4,
+    "question": "mil.avv. IX asrlar",
+    "options": [
+      "Hozirda buddaviylik qayerning davlat dini hisoblanadi?",
+      "Yaponiya",
+      "Shri Lanka",
+      "Hindiston"
+    ],
+    "correct": "Yaponiya"
+  },
+  {
+    "id": 199,
+    "section": 4,
+    "question": "Tailand",
+    "options": [
+      "Buddaviylik dinining qadimgi manzilgohlari bo’lgan Qoratepa va Fayoztepa ibodatxonalari qaysi shaharda joylashgan?",
+      "Termiz",
+      "Qarshi",
+      "Samarqand"
+    ],
+    "correct": "Termiz"
+  },
+  {
+    "id": 200,
+    "section": 4,
+    "question": "Urganch",
+    "options": [
+      "Buddaviylarning maxayana yo’nalishi ta’sirida vujudga kelgan oqimi (VII-XIV asrlar)…",
+      "lamaizm",
+      "neobuddizm",
+      "dzen buddizm"
+    ],
+    "correct": "lamaizm"
+  },
+  {
+    "id": 201,
+    "section": 5,
+    "question": "xinayana",
+    "options": [
+      "“Vaqt-abadiylik”, “subyekt-obyekt”, “hayot-o’lim”, “haqiqat va yolg’on”, “yaxshilik va yomonlik” kabi ziddiyatlarni bartaraf etishni kamolotga erishishning oliy yo’li, deb hisoblaydigan buddizm yo’nalishi…",
+      "dzen buddizm",
+      "xinayana",
+      "neobuddizm"
+    ],
+    "correct": "dzen buddizm"
+  },
+  {
+    "id": 202,
+    "section": 5,
+    "question": "lamaizm",
+    "options": [
+      "“Dzen” so’zi lotincha... ma’nolarini anglatadi.",
+      "meditasiya, fikrni jamlash, diqqat bilan mushohada qilish",
+      "najot topishning keng yo’li",
+      "najot topishning tor yo’li"
+    ],
+    "correct": "meditasiya, fikrni jamlash, diqqat bilan mushohada qilish"
+  },
+  {
+    "id": 203,
+    "section": 5,
+    "question": "dengizdek ulug’ lama, eng ulug’",
+    "options": [
+      "“Lamaizm” qaysi davlatning asosiy dini hisoblanadi?",
+      "Tibet",
+      "Buryatiya",
+      "Tuva"
+    ],
+    "correct": "Tibet"
+  },
+  {
+    "id": 204,
+    "section": 5,
+    "question": "Oltoy",
+    "options": [
+      "Hozirda dunyo bo’yicha necha million kishi daochilikka e’tiqod qiladi?",
+      "taxminan 30 million kishi",
+      "taxminan 20 million kishi",
+      "taxminan 10 million kishi"
+    ],
+    "correct": "taxminan 30 million kishi"
+  },
+  {
+    "id": 205,
+    "section": 5,
+    "question": "taxminan 35 million kishi",
+    "options": [
+      "Lamaizm yo’nalishining muqaddas diniy kitoblari...",
+      "“Kang’yur” va “Teng’yur”",
+      "“Txeri – gatxa” va “Buddxacharita”",
+      "“Tripitaka” va “Maxavosu”"
+    ],
+    "correct": "“Kang’yur” va “Teng’yur”"
+  },
+  {
+    "id": 206,
+    "section": 5,
+    "question": "“Kodziki” va “Tayxore”",
+    "options": [
+      "“Inson kim bo’lishidan qat’i nazar, tug’ilishda teng huquqlidir, biri ikkinchisidan ortiq emas”, degan g’oyani kim ilgari surgan?",
+      "Budda",
+      "Konfusiy",
+      "Lao Szi"
+    ],
+    "correct": "Budda"
+  },
+  {
+    "id": 207,
+    "section": 5,
+    "question": "Zardusht",
+    "options": [
+      "Manixeizm (Moniylik) dinining asoschisi kim?",
+      "Surayk Patik",
+      "Goraynatx",
+      "Bon-po"
+    ],
+    "correct": "Surayk Patik"
+  },
+  {
+    "id": 208,
+    "section": 5,
+    "question": "Doro",
+    "options": [
+      "Musulmonlar e’tiqodicha, xudo tomonidan Dovud payg’ambarga yuborilgan muqaddas kitob?",
+      "Zabur",
+      "Tavrot",
+      "Talmud"
+    ],
+    "correct": "Zabur"
+  },
+  {
+    "id": 209,
+    "section": 5,
+    "question": "Qur’oni Karim",
+    "options": [
+      "Yil hisobini Iso tug’ilgan kunidan boshlashni kim taklif etgan?",
+      "Pavel Ioan II",
+      "monarx Dionisiy Kichkina",
+      "Pyotr I"
+    ],
+    "correct": "Pavel Ioan II"
+  },
+  {
+    "id": 210,
+    "section": 5,
+    "question": "papa Piy XI",
+    "options": [
+      "Xristianlik dinidagi asosiy oqimlar qaysi qatorda to’g’ri belgilangan?",
+      "Pravoslav, katolik, protestantizm",
+      "Kalvinizm, baptizm, pravoslav",
+      "Baptizm, katolik, pravoslav"
+    ],
+    "correct": "Pravoslav, katolik, protestantizm"
+  },
+  {
+    "id": 211,
+    "section": 5,
+    "question": "Pravoslav, katolik, Sufizm",
+    "options": [
+      "Xristianlik diniga dunyo aholisining qanchasi e’tiqod qiladi?",
+      "2,2 mlrd.(yer aholisining 32%)",
+      "1,6 mlrd.(yer aholisining 23%)",
+      "1 mlrd. (yer aholisining15%)"
+    ],
+    "correct": "2,2 mlrd.(yer aholisining 32%)"
+  },
+  {
+    "id": 212,
+    "section": 5,
+    "question": "1,7 mlrd. (yer aholisining 24%",
+    "options": [
+      "Xristianlik Markaziy Osiyoga qachon kirib kelgan?",
+      "XI asrda oxirida",
+      "IX asrda",
+      "XII asr boshlarida"
+    ],
+    "correct": "XI asrda oxirida"
+  },
+  {
+    "id": 213,
+    "section": 5,
+    "question": "X asrda",
+    "options": [
+      "Bibliyaning tarkibiga qanday kitoblar kirgan?",
+      "“Qadimiy Axd” va “Yangi Axd”",
+      "“Injil” va “Sonlar”",
+      "“Borliq” va “Yangi Axd”"
+    ],
+    "correct": "“Qadimiy Axd” va “Yangi Axd”"
+  },
+  {
+    "id": 214,
+    "section": 5,
+    "question": "“Ibtido” va “Chiqish”",
+    "options": [
+      "“Tavrot” nechta kitoblarga bo’linadi?",
+      "5 ta",
+      "3 ta",
+      "2 ta"
+    ],
+    "correct": "5 ta"
+  },
+  {
+    "id": 215,
+    "section": 5,
+    "question": "4 ta",
+    "options": [
+      "Kalvinizm shakllanishiga sabab bo’lgan asarning nomi qaysi qatorda to’g’ri ko’rsatilgan?",
+      "“Xristian dinidagi ko’rsatmalar”",
+      "“Umumiy ibratlar kitobi”",
+      "“Injil”"
+    ],
+    "correct": "“Xristian dinidagi ko’rsatmalar”"
+  },
+  {
+    "id": 216,
+    "section": 5,
+    "question": "“Tripitaka”",
+    "options": [
+      "Iso Masih qayerda yashab o’tgan?",
+      "Falastin",
+      "Hindiston",
+      "Xitoy"
+    ],
+    "correct": "Falastin"
+  },
+  {
+    "id": 217,
+    "section": 5,
+    "question": "Suriya",
+    "options": [
+      "Xristianlik dini qachon vujudga keldi?",
+      "milodiy I asrda",
+      "milodiy II asrda",
+      "miloddan taxminan 100 yil oldin"
+    ],
+    "correct": "milodiy I asrda"
+  },
+  {
+    "id": 218,
+    "section": 5,
+    "question": "mil. avv.XI asrda",
+    "options": [
+      "Yangi axd tarkibiga kirgan Injillar qatorini belgilang.",
+      "Matvey, Luka, Marko, Ioann",
+      "Matvey, Luka, Levit, Ibtid",
+      "Matvey, Luka, Levit, Soklar"
+    ],
+    "correct": "Matvey, Luka, Marko, Ioann"
+  },
+  {
+    "id": 219,
+    "section": 5,
+    "question": "Matvey, Luka, Levit, Fetiy",
+    "options": [
+      "Xristianlikda o’g’il-xudo Iso Masihga e’tiqod qilish bilan bog’liq asosiy aqidasi qaysi?",
+      "xudoning gavdalanishi, gunohni yuvish, qayta tirilish, osmonga chiqib tushish",
+      "cho’qintirish, poklanish, miro surtish, tavba qilish",
+      "ruhning o’lmasligiga ishonch, jannat va do’zax; yer yuzida xudoga xush yokadigan ishlar qilganligi uchun samoviy takdirlanish g’oyasi"
+    ],
+    "correct": "xudoning gavdalanishi, gunohni yuvish, qayta tirilish, osmonga chiqib tushish"
+  },
+  {
+    "id": 220,
+    "section": 5,
+    "question": "bir vaqting o’zida uch yuzli; ota-xudo, o’g’il-xudo va Muqaddas ruh – xudo bo’lgan yagona xudoga ishonch",
+    "options": [
+      "Xristianlik qachon Rim imperiyasining davlat diniga aylandi?",
+      "milodning 324 yili",
+      "milodning 325 yili",
+      "milodning 451 yili"
+    ],
+    "correct": "milodning 324 yili"
+  },
+  {
+    "id": 221,
+    "section": 5,
+    "question": "milodning 1054 yili",
+    "options": [
+      "Xristianlik dinidagi bo’linish qachon sodir bo’ldi?",
+      "1054 yil",
+      "451 yil",
+      "325 yil"
+    ],
+    "correct": "1054 yil"
+  },
+  {
+    "id": 222,
+    "section": 5,
+    "question": "1526 yil",
+    "options": [
+      "Iso Masihni faqat xudo deb, atavchi nasroniylar qanday nomlanadi?",
+      "monofizitlar",
+      "katoliklar",
+      "klerikallar"
+    ],
+    "correct": "monofizitlar"
+  },
+  {
+    "id": 223,
+    "section": 5,
+    "question": "provoslavlar",
+    "options": [
+      "Protestant oqimining eng yirik yo’nalishlari.",
+      "Baptistlar,pyatidesyatniklar,anglikanlik,lyuteranlar,metodistlar,kalvinistlar,adventistlar",
+      "Baptistlar, vahobiylik, anglikanlik, sintoizm, bobizm, lamaizm",
+      "Lyuteranlik,kalvinistlar,anglikanlik, bahoiylik, bobiylik, lamaizm"
+    ],
+    "correct": "Baptistlar,pyatidesyatniklar,anglikanlik,lyuteranlar,metodistlar,kalvinistlar,adventistlar"
+  },
+  {
+    "id": 224,
+    "section": 5,
+    "question": "Pyatidesyatniklar, zorastrizm, hinduizm, Iyegova shohidlari, kalvinizm",
+    "options": [
+      "Xristianlikning bosh ta’limoti nima haqida?",
+      "Odam xudo Iso Masih haqidagi ta’limot",
+      "hayotning kelib chiqishi haqidagi ta’limot",
+      "narigi dunyodagi mukofot haqida"
+    ],
+    "correct": "Odam xudo Iso Masih haqidagi ta’limot"
+  },
+  {
+    "id": 225,
+    "section": 5,
+    "question": "oxirat haqidagi ta’limot",
+    "options": [
+      "Xochga mixlangan Iso Masihning “Mo’jizaviy tirilishi”ga bag’ishlangan xristianlikning eng asosiy bayramlaridan biri qaysi ?",
+      "pasxa",
+      "troisa",
+      "rojdestvo Xristovo"
+    ],
+    "correct": "pasxa"
+  },
+  {
+    "id": 226,
+    "section": 5,
+    "question": "pyatidesyatinisa",
+    "options": [
+      "Provoslavlikning asosiy xususiyatlari biri nima?",
+      "provoslaviye cherkovlari yagona boshqarish markaziga ega emas",
+      "bunda cherkovlar yagona boshqarish markaziga ega",
+      "bunda turli marosimlarga katta e’tibor berilishi"
+    ],
+    "correct": "provoslaviye cherkovlari yagona boshqarish markaziga ega emas"
+  },
+  {
+    "id": 227,
+    "section": 5,
+    "question": "provoslaviye bu – ko’p sonli mustaqil (avtokefal) cherkovlar yig’indisidir.",
+    "options": [
+      "Katolik oqimining markazi bo’lgan Vatikan davlati qachon tashkil topgan?",
+      "1929 yilda",
+      "1870 yilda",
+      "1054 yilda"
+    ],
+    "correct": "1929 yilda"
+  },
+  {
+    "id": 228,
+    "section": 5,
+    "question": "1526 yilda",
+    "options": [
+      "«Baptizm» so’zining lug’aviy ma’nosi.",
+      "yunoncha, suvga cho’ktirish",
+      "lotincha, kelish",
+      "yunoncha,eng eski"
+    ],
+    "correct": "yunoncha, suvga cho’ktirish"
+  },
+  {
+    "id": 229,
+    "section": 5,
+    "question": "lotincha, umumiy, dunyoviy",
+    "options": [
+      "Xristian cherkovlarida oliy iyerarx qanday ataladi?",
+      "yepiskop",
+      "kardinal",
+      "senator"
+    ],
+    "correct": "yepiskop"
+  },
+  {
+    "id": 230,
+    "section": 5,
+    "question": "oligarx",
+    "options": [
+      "Pravoslav xristianlarning jahonda nechta mustaqil cherkovlari mavjud?",
+      "15 ta",
+      "20 ta",
+      "25 ta"
+    ],
+    "correct": "15 ta"
+  },
+  {
+    "id": 231,
+    "section": 5,
+    "question": "30 ta",
+    "options": [
+      "Jahon katolik xristianlarning markazi?",
+      "Vatikan",
+      "Monako",
+      "Lyuksenburg"
+    ],
+    "correct": "Vatikan"
+  },
+  {
+    "id": 232,
+    "section": 5,
+    "question": "Lixtenshteyn",
+    "options": [
+      "XVII asr boshlarida xristianlikda vujudga kelgan yo’nalishi...",
+      "Baptizm",
+      "Katolisizm",
+      "Pravoslaviye"
+    ],
+    "correct": "Baptizm"
+  },
+  {
+    "id": 233,
+    "section": 5,
+    "question": "Protestantizm",
+    "options": [
+      "O’zbekistonda yashovchi xristian dindorlar asosan qaysi oqimga mansub?",
+      "pravoslav",
+      "katolisizm",
+      "protestantizm"
+    ],
+    "correct": "pravoslav"
+  },
+  {
+    "id": 234,
+    "section": 5,
+    "question": "lyuteranlik",
+    "options": [
+      "Butun Olam Xristian Sobori qachon bo’lib o’tgan?",
+      "325 yil",
+      "324 yil",
+      "328 yil"
+    ],
+    "correct": "325 yil"
+  },
+  {
+    "id": 235,
+    "section": 5,
+    "question": "322 yil",
+    "options": [
+      "“Nasroniy” xristianlikdan qanday kelib chiqqan?",
+      "Iso masihning tug’ilgan qishlog’i “nazaryot” nomi bilan bog’liq",
+      "yahudiy tilida “xaloskor” degani",
+      "yunon tilida “qutqaruvchi” degani"
+    ],
+    "correct": "Iso masihning tug’ilgan qishlog’i “nazaryot” nomi bilan bog’liq"
+  },
+  {
+    "id": 236,
+    "section": 5,
+    "question": "Rimda Isoning tug’ilgan qishlog’i nomi bilan bog’liq",
+    "options": [
+      "Iso Masih shogirdlari kimlar va ular xristianlikdagi qaysi kitobni yozib qoldirdilar?",
+      "ular apostollar - havoriylar bo’lib, Bibliyaning “Yangi ahd” qismini yozib qoldirgan",
+      "ular sahobalar bo’lib, Tavrotni yozganlar",
+      "ular apostollar bo’lib, Torani yozganlar"
+    ],
+    "correct": "ular apostollar - havoriylar bo’lib, Bibliyaning “Yangi ahd” qismini yozib qoldirgan"
+  },
+  {
+    "id": 237,
+    "section": 5,
+    "question": "ular monaxlar bo’lib, “Triptaka”ni yozib qoldirganlar",
+    "options": [
+      "Pravoslav cherkovida ruhoniylarning yuqori tabaqasi qanday ataladi?",
+      "Diakon",
+      "Ruhoniy",
+      "Rohib"
+    ],
+    "correct": "Diakon"
+  },
+  {
+    "id": 238,
+    "section": 5,
+    "question": "Yepiskop",
+    "options": [
+      "Pravoslav cherkovining eng oliy mansabi qanday ataladi?",
+      "Yepiskop",
+      "Mitropolit",
+      "Patriax"
+    ],
+    "correct": "Yepiskop"
+  },
+  {
+    "id": 239,
+    "section": 5,
+    "question": "Arxiyepiskop",
+    "options": [
+      "“Ikona” nimani ifodalaydi?",
+      "Xristianlikdagi avliyolar portreti tushurilgan rasmlar",
+      "Muqaddas ruhga imon keltirish",
+      "Ota – xudo, O’g’il – xudo va Muqaddas ruh (Troisa)"
+    ],
+    "correct": "Xristianlikdagi avliyolar portreti tushurilgan rasmlar"
+  },
+  {
+    "id": 240,
+    "section": 5,
+    "question": "Isoning me’roji",
+    "options": [
+      "Indulgensiya so’zining ma’nosi?",
+      "katolik cherkov tomonidan chiqarilgan farmon",
+      "pravoslavlar o’tkazadigan marosim",
+      "protestantlar ta’limoti"
+    ],
+    "correct": "katolik cherkov tomonidan chiqarilgan farmon"
+  },
+  {
+    "id": 241,
+    "section": 5,
+    "question": "katolik cherkovi tomonidan gunohlarni avf etish haqidagi guvohnoma",
+    "options": [
+      "Xristianlikning qaysi oqimi Yevropa va Lotin Amerikasida eng ko’p tarqalgan?",
+      "katolisizm",
+      "pravoslav",
+      "baptizm"
+    ],
+    "correct": "katolisizm"
+  },
+  {
+    "id": 242,
+    "section": 5,
+    "question": "protestantizm",
+    "options": [
+      "Katolik oqimining bosh ruhoniysi?",
+      "papa",
+      "monax",
+      "pop"
+    ],
+    "correct": "papa"
+  },
+  {
+    "id": 243,
+    "section": 5,
+    "question": "kardinal",
+    "options": [
+      "Xristian dinida kalvinizm sektasi asoschisi",
+      "Djon Kalvin",
+      "Artur Kalvin",
+      "Jeyms Kalvin"
+    ],
+    "correct": "Djon Kalvin"
+  },
+  {
+    "id": 244,
+    "section": 5,
+    "question": "Fridrix Kalvin",
+    "options": [
+      "«Bibliya» so’zi grekchadan qanday ma’nolarni anglatadi?",
+      "kitob, o’ram",
+      "bog’lam, kitob",
+      "to’plam, o’ram"
+    ],
+    "correct": "kitob, o’ram"
+  },
+  {
+    "id": 245,
+    "section": 5,
+    "question": "kitob, to’plam",
+    "options": [
+      "Hozirgi «Bibliya» kitobi katolik nashrlarida necha kitobdan iborat?",
+      "72 ta kitobdan",
+      "66 ta kitobdan",
+      "24 ta kitobdan"
+    ],
+    "correct": "72 ta kitobdan"
+  },
+  {
+    "id": 246,
+    "section": 5,
+    "question": "22 ta kitobdan",
+    "options": [
+      "Xristianlik dini qaysi yili Gruziya davlat diniga aylanadi?",
+      "318 yili",
+      "301 yili",
+      "310 yili"
+    ],
+    "correct": "318 yili"
+  },
+  {
+    "id": 247,
+    "section": 5,
+    "question": "334 yili",
+    "options": [
+      "Katolik cherkovi iyearxiyasida Rim Papasidan keyingi o’rinda turuvchi diniy mansab.",
+      "Kardinal",
+      "Yepiskop",
+      "Diakon"
+    ],
+    "correct": "Kardinal"
+  },
+  {
+    "id": 248,
+    "section": 5,
+    "question": "Ruhoniy",
+    "options": [
+      "A’rof haqidagi (do’zax va jannat oralig’idagi) ta’limot xristianglikning qaysi oqimida mavjud?",
+      "Katolik oqimi",
+      "Protestantlik oqimi",
+      "Provaslav oqimi"
+    ],
+    "correct": "Katolik oqimi"
+  },
+  {
+    "id": 249,
+    "section": 5,
+    "question": "Bunday ta’limot xristianlik dinida mavjud emas",
+    "options": [
+      "«Bibliya» atamasi xristian ulamolari Ioann Zlatoust va Yepifaniy Kiprskiy tomonidan ilk marotaba qachon qo’llanilgan?",
+      "IV asrda",
+      "III asrda",
+      "II asrda"
+    ],
+    "correct": "IV asrda"
+  },
+  {
+    "id": 250,
+    "section": 5,
+    "question": "V asrda",
+    "options": [
+      "«Bibliya» kitobi qachon va kim tomonidan hozirgi shaklga keltirilgan?",
+      "XIII asrda kardinal StefanLengton tomonidan",
+      "XVI asrda fransuz Robert Stefan tomonidan",
+      "1450 yili Iogann Gutenberg tomonidan"
+    ],
+    "correct": "XIII asrda kardinal StefanLengton tomonidan"
+  },
+  {
+    "id": 251,
+    "section": 6,
+    "question": "1020-1085 yillar oralig’ida selibat Papa Grigoriy VII tomonidan",
+    "options": [
+      "Germaniya bibliya jamiyatining ma’lumotlariga ko’ra, 2005 yilga qadar Bibliya nechta tilga tarjima qilingan?",
+      "422 ta tilga",
+      "450 ta tilga",
+      "322 ta tilga"
+    ],
+    "correct": "422 ta tilga"
+  },
+  {
+    "id": 252,
+    "section": 6,
+    "question": "250 ta tilga",
+    "options": [
+      "1981 yili qaysi davlatda Bibliya ilk bor o’zbek tilida nashr etilgan?",
+      "Stokgolmda",
+      "Parijda",
+      "O’zbekistonda"
+    ],
+    "correct": "Stokgolmda"
+  },
+  {
+    "id": 253,
+    "section": 6,
+    "question": "Germaniyada",
+    "options": [
+      "Dastlabki Bibliya 1450 yili kim tomonidan lotin tilida chop etilgan?",
+      "Iogann Gutenberg tomonidan",
+      "StefanLengton tomonidan",
+      "Robert Stefan tomonidan"
+    ],
+    "correct": "Iogann Gutenberg tomonidan"
+  },
+  {
+    "id": 254,
+    "section": 6,
+    "question": "Papa Grigoriy VII tomonidan",
+    "options": [
+      "Xristianlik dinining qaysi oqimida monaxlik mavjud emas?",
+      "protestantlik",
+      "pravoslav",
+      "katolik"
+    ],
+    "correct": "protestantlik"
+  },
+  {
+    "id": 255,
+    "section": 6,
+    "question": "barcha oqimlarda mavjud emas",
+    "options": [
+      "Xristianlikning qaysi oqimida cherkovlarga ikona va haykallar qo’yilmaydi?",
+      "protestant cherkovlariga",
+      "katolik cherkovlariga",
+      "pravoslav cherkovlariga"
+    ],
+    "correct": "protestant cherkovlariga"
+  },
+  {
+    "id": 256,
+    "section": 6,
+    "question": "mustaqil cherkovlarga",
+    "options": [
+      "Abu Rayhon Beruniyning yozishicha, xristianlar ilk bor Marv (hozirgi Turkmaniston hududi Mari)ga Iso Masih tavalludidin necha yil o’tib kela boshlagan?",
+      "200 yil",
+      "300 yil",
+      "100 yil"
+    ],
+    "correct": "200 yil"
+  },
+  {
+    "id": 257,
+    "section": 6,
+    "question": "400 yil",
+    "options": [
+      "2014 yil 1 oktyabr holatiga ko’ra, respublikada xristian yo’nalishiga mansub nechta diniy tashkilot rasman faoliyat ko’rsatmoqda?",
+      "158 ta diniy tashkilot",
+      "150 ta diniy tashkilot",
+      "130 ta diniy tashkilot"
+    ],
+    "correct": "158 ta diniy tashkilot"
+  },
+  {
+    "id": 258,
+    "section": 6,
+    "question": "148 ta diniy tashkilot",
+    "options": [
+      "«Pravoslavlik» atamasi grekchadan, qanday ma’noni anglatadi?",
+      "to’g’ri mulohaza qilish",
+      "umumiy, dunyoviy",
+      "chin e’tiqod"
+    ],
+    "correct": "to’g’ri mulohaza qilish"
+  },
+  {
+    "id": 259,
+    "section": 6,
+    "question": "yalpi, umumiy",
+    "options": [
+      "Pravoslav oqimi qaysi hududlarda keng tarqalgan?",
+      "Sharqiy Yevropa va Bolqon mamlakatlari",
+      "Lotin Amerikasi, Janubiy va G’arbiy Yevropa",
+      "Yevropa, Shimoliy Amerika, Afrika qit’alari"
+    ],
+    "correct": "Sharqiy Yevropa va Bolqon mamlakatlari"
+  },
+  {
+    "id": 260,
+    "section": 6,
+    "question": "Bolqon mamlakatlari, Afrika qit’alari",
+    "options": [
+      "Katolismzm xristianlikdagi eng yirik konfessiya bo’lib, qaysi hududlarda keng tarqalgan?",
+      "Lotin Amerikasi, Janubiy va G’arbiy Yevropa, Markaziy Afrika",
+      "Yevropa, Shimoliy Amerika, Afrika qit’alari",
+      "Bolqon mamlakatlari, Afrika qit’alari"
+    ],
+    "correct": "Lotin Amerikasi, Janubiy va G’arbiy Yevropa, Markaziy Afrika"
+  },
+  {
+    "id": 261,
+    "section": 6,
+    "question": "Sharqiy Yevropa va Bolqon mamlakatlari",
+    "options": [
+      "Pravoslavlik O’rta Osiyoga qaysi davrdan boshlab, chor Rossiyasi tomonidan istilo qilingandan so’ng kirib kelgan?",
+      "XIX asr o’rtalarida",
+      "XIX asr boshlarida",
+      "XX asr boshlarida"
+    ],
+    "correct": "XIX asr o’rtalarida"
+  },
+  {
+    "id": 262,
+    "section": 6,
+    "question": "XXasr o’rtalarida",
+    "options": [
+      "Respublika bo’yichi nechta pravoslav diniy tashkilot ro’yxatdan o’tgan?",
+      "38 ta",
+      "16 ta",
+      "33 ta"
+    ],
+    "correct": "38 ta"
+  },
+  {
+    "id": 263,
+    "section": 6,
+    "question": "25 ta",
+    "options": [
+      "Bugungi kunda O’zbekiston hududidagi katolik diniy tashkilotining markaziy shaharlari qayerlarda joylashgan?",
+      "Toshkent, Buxoro, Samarqand, Farg’ona va Urganch",
+      "Buxoro, Qarshi, Termiz, Urganch va Guliston",
+      "Termiz, Guliston, Namangan, Toshkent va Buxoro"
+    ],
+    "correct": "Toshkent, Buxoro, Samarqand, Farg’ona va Urganch"
+  },
+  {
+    "id": 264,
+    "section": 6,
+    "question": "Toshkent, Buxoro, Samarqand, Urganch va Guliston",
+    "options": [
+      "Protestantlik (lotincha «proiestans») - so’zining lug’aviy ma’nosi.",
+      "e’tiroz bildiruvchi",
+      "qarama-qarshi",
+      "ziddiyat"
+    ],
+    "correct": "e’tiroz bildiruvchi"
+  },
+  {
+    "id": 265,
+    "section": 6,
+    "question": "chin e’tiqod",
+    "options": [
+      "Protestantlarning eng yirik jamoalari.",
+      "Yevropa, Shimoliy Amerika, Afrika qit’alari, Osiyo-Tinch okeani mamlakatlari",
+      "Bolqon mamlakatlari, Afrika qit’alari, Shimoliy Amerika",
+      "Sharqiy Yevropa va Bolqon mamlakatlari, Afrika qit’alari"
+    ],
+    "correct": "Yevropa, Shimoliy Amerika, Afrika qit’alari, Osiyo-Tinch okeani mamlakatlari"
+  },
+  {
+    "id": 266,
+    "section": 6,
+    "question": "Afrika qit’alari, Osiyo-Tinch okeani mamlakatlari, Yevropa",
+    "options": [
+      "Bibliya jamiyati uyushmasi- Milliy Bibliya jamiyatlarini birlashtiruvchi xalqaro xristian tashkiloti 1946 yili qayerda tashkil etilgan?",
+      "Buyuk Britaniyada",
+      "Germaniyada",
+      "Fransiyada"
+    ],
+    "correct": "Buyuk Britaniyada"
+  },
+  {
+    "id": 267,
+    "section": 6,
+    "question": "Rossiyada",
+    "options": [
+      "O’zbekiston qachon Bibliya jamiyati BJUning a’zosi bo’lgan?",
+      "1994 yili",
+      "1995 yili",
+      "1996 yili"
+    ],
+    "correct": "1994 yili"
+  },
+  {
+    "id": 268,
+    "section": 6,
+    "question": "1992 yili",
+    "options": [
+      "Bibliya jamiyati uyushmasining prezidentligiga 2004 yildan boshlab, kim saylangan?",
+      "Djordj Barton (Yangi Zelandiya)",
+      "Yeji Masulevich (Polsha)",
+      "Xorxe Mario Bergolo (Argentina)"
+    ],
+    "correct": "Djordj Barton (Yangi Zelandiya)"
+  },
+  {
+    "id": 269,
+    "section": 6,
+    "question": "Sherstyukov Oleg Nikolayevich (Rossiya)",
+    "options": [
+      "Katoliklarda selibat – ( lot.caelebs – uylanmagan) atamasi kim tomonidan kiritilgan?",
+      "Papa Grigoriy VII tomonidan",
+      "knyaz Vladimir I tomonidan",
+      "Rim Papasi Pavel VI tomonidan"
+    ],
+    "correct": "Papa Grigoriy VII tomonidan"
+  },
+  {
+    "id": 270,
+    "section": 6,
+    "question": "Stefan Lengton tomonidan",
+    "options": [
+      "« Hyech kim, jumladan, ota-onalar ham kishi uchun biror dinni tanlay olmaydi. Kishi dinni ongli ravishda o’zi ixtiyor qilmog’i zarur»- degan qoida protestantlikning qaysi yo’nalishiga mansub?",
+      "Baptistlar",
+      "Lyuteranlar",
+      "Kalvinistlar"
+    ],
+    "correct": "Baptistlar"
+  },
+  {
+    "id": 271,
+    "section": 6,
+    "question": "Adventistlar",
+    "options": [
+      "Hozirgi kunda protestantlarning umumiy soni taxminan necha mln.kishini tashkil ztadi?",
+      "800 mln. kishini",
+      "700 mln. kishini",
+      "240-300 mln. kishini"
+    ],
+    "correct": "800 mln. kishini"
+  },
+  {
+    "id": 272,
+    "section": 6,
+    "question": "1,19 mlrd. kishini",
+    "options": [
+      "Rim Papasi lavozimiga 2013 yil 12-13 mart kunlari Konklavda- yashirin ovoz berish yo’li",
+      "bilan kim saylandi?",
+      "Xorxe Mario Bergolo (Argentina)",
+      "Djordj Barton (Yangi Zelandiya)"
+    ],
+    "correct": "Xorxe Mario Bergolo (Argentina)"
+  },
+  {
+    "id": 273,
+    "section": 6,
+    "question": "Yeji Masulevich (Polsha)",
+    "options": [
+      "Sherstyukov Oleg Nikolayevich (Rossiya)",
+      "Hozirgi O’zbekiston hududidagi dastlabki mustaqil katolik yeparxiyasi 1340 yil qaysi shaharda tashkil etilgan?",
+      "Urganch shahri",
+      "Buxoro shahri"
+    ],
+    "correct": "Urganch shahri"
+  },
+  {
+    "id": 274,
+    "section": 6,
+    "question": "Toshkent shahri",
+    "options": [
+      "Samarqand shahri",
+      "Toshkentdagi Rim katolik ibodatxonasi (kostel) qayta tiklanib, rasman qachondan boshlab faoliyat yurita boshladi?",
+      "2000 yildan",
+      "1997 yildan"
+    ],
+    "correct": "2000 yildan"
+  },
+  {
+    "id": 275,
+    "section": 6,
+    "question": "2005 yildan",
+    "options": [
+      "2004 yildan",
+      "O’zbekistonda faoliyat yuritayotgan katolik cherkovlaridagi ibodat qaysi tillardi olib borilmoqda?",
+      "polyak, ingliz, rus va koreys tillari",
+      "lotin, rus, koreys va ingliz tillri"
+    ],
+    "correct": "polyak, ingliz, rus va koreys tillari"
+  },
+  {
+    "id": 276,
+    "section": 6,
+    "question": "nemis, fransuz, rus va lotin tillari",
+    "options": [
+      "ingliz, polyak, lotin va rus tillari",
+      "O’rta Osiyo mitropoliya okrugining rahbari bir vaqning o’zida Toshkent va O’zbekiston mitropoliti hisoblanadi. Ushbu lavozimga 2011 yildan kim tayinlangan?",
+      "Vikentiy (Morar Viktor Aleksandrovich)",
+      "Yeji Masulevich"
+    ],
+    "correct": "Vikentiy (Morar Viktor Aleksandrovich)"
+  },
+  {
+    "id": 277,
+    "section": 6,
+    "question": "Xorxe Mario Bergolo",
+    "options": [
+      "Sherstyukov Oleg Nikolayevich",
+      "Oddiy odamlar va katolik ruhoniylarining xudo oldida barobar ekani, indulgensiya sotishni taqiqlash, cherkov yerlarini davlat va xalq manfaati yo’lida ishlatish kabi g’oyalarni ilgari surgan ilohiyotchi olim?",
+      "Yan Gus (1371 - 1415)",
+      "DjonUiklif (1320 – 13840"
+    ],
+    "correct": "Yan Gus (1371 - 1415)"
+  },
+  {
+    "id": 278,
+    "section": 6,
+    "question": "Martin Lyuter (1483-1546)",
+    "options": [
+      "Filipp Melanxton (1497- 1560)",
+      "Xalifa Usmon davrida amalga oshirilgan muhim tadbir nima edi?",
+      "Qur’on oyatlari to’planib yagona kitob holiga keltirildi",
+      "Arab xalifaligi tashkil topdi"
+    ],
+    "correct": "Qur’on oyatlari to’planib yagona kitob holiga keltirildi"
+  },
+  {
+    "id": 279,
+    "section": 6,
+    "question": "Misr bo’ysundirildi",
+    "options": [
+      "Islom dini jahon diniga aylantirildi",
+      "Islom tarixidagi birinchi muqaddas jang...",
+      "Badr g’azoti",
+      "Uhud g’azoti"
+    ],
+    "correct": "Badr g’azoti"
+  },
+  {
+    "id": 280,
+    "section": 6,
+    "question": "Tobuk g’azoti",
+    "options": [
+      "Xandaq jangi",
+      "Xijriy qaysi yildan boshlangan?",
+      "622 yil",
+      "630 yil"
+    ],
+    "correct": "622 yil"
+  },
+  {
+    "id": 281,
+    "section": 6,
+    "question": "570 yil",
+    "options": [
+      "610 yil",
+      "Jahon dinlari ichida eng yoshi qaysi din?",
+      "Islom",
+      "Buddizm"
+    ],
+    "correct": "Islom"
+  },
+  {
+    "id": 282,
+    "section": 6,
+    "question": "Xristianlik",
+    "options": [
+      "Konfusiychilik",
+      "\"Islom arkonlari\"- (islomning 5 ustuni) diniy marosimlarni o’z ichiga oladi. Bular quyidagilardan qaysilar?"
+    ],
+    "correct": "Konfusiychilik"
+  },
+  {
+    "id": 283,
+    "section": 6,
+    "question": "Kalimai shahodat. 2.Namoz o’qish. 3.Farishtalarga ishonish. 4. Muqaddas kitoblarga ishonish. 5. Ro’za tutish. 6. Zakot berish. 7.Oxiratga ishonish. 8.Haj qilish",
+    "options": [
+      "1, 2, 5, 6, 8;",
+      "1, 7, 4, 6, 8;",
+      "2,4, 6, 7, 8;",
+      "2, 3, 4, 6, 7."
+    ],
+    "correct": "1, 2, 5, 6, 8;"
+  },
+  {
+    "id": 284,
+    "section": 6,
+    "question": "Islom qaysi dinlar qatoriga kiradi?",
+    "options": [
+      "yakka xudolik",
+      "ko’p xudolik",
+      "xudolarsiz din",
+      "millat dinlari"
+    ],
+    "correct": "yakka xudolik"
+  },
+  {
+    "id": 285,
+    "section": 6,
+    "question": "Qur’oni Karimning 651 yili mufassal kitob holidagi nusxasi yaratildi. Bu kim tomonidan amalga oshirildi?",
+    "options": [
+      "Zayd ibn Sobit",
+      "Ubayd ibn Ka’b",
+      "Maoz ibn Jabal",
+      "Abu Sufyon ibn Muoviya"
+    ],
+    "correct": "Zayd ibn Sobit"
+  },
+  {
+    "id": 286,
+    "section": 6,
+    "question": "Qaysi mamlakatlarda islom - rasmiy din deb, e’lon qilingan?",
+    "options": [
+      "Saudiya Arabistoni, Liviya, Birlashgan Arab Amirliklari, Iordaniya, Pokiston, Eron;",
+      "Saudiya Arabistoni, Liviya, Iordaniya, Pokiston;",
+      "Iordaniya, Xitoy, Koreya, Yaponiya, Hindiston;",
+      "Saudiya Arabistoni, Italiya, Pokiston, Eron, Yaponiya."
+    ],
+    "correct": "Saudiya Arabistoni, Liviya, Birlashgan Arab Amirliklari, Iordaniya, Pokiston, Eron;"
+  },
+  {
+    "id": 287,
+    "section": 6,
+    "question": "Yer yuzida islom diniga e’tiqod qiluvchilar qancha?",
+    "options": [
+      "1,6 mlrd.",
+      "1,4 mlrd.",
+      "1 mlrd.",
+      "1,7 mlrd."
+    ],
+    "correct": "1,6 mlrd."
+  },
+  {
+    "id": 288,
+    "section": 6,
+    "question": "Qur’oni Karimni arabcha asl nusxasidan rus tiliga kim tomonidan tarjima qilingan?",
+    "options": [
+      "XIX asr o’rtalarida G. S. Sablukov",
+      "XX asr boshlarida I.Yu. Krachkovskiy",
+      "XIX asr boshlarida I.G. Smirnov",
+      "XVIII asr oxirida V.I. Vernadskiy"
+    ],
+    "correct": "XIX asr o’rtalarida G. S. Sablukov"
+  },
+  {
+    "id": 289,
+    "section": 6,
+    "question": "Qur’oni Karimning ilmiy izohlari bilan rus tilidagi adekvat (so’zma-so’z) tarjimasi qaysi olim tomonidan amalga oshirilgan?",
+    "options": [
+      "I.Yu. Krachkovskiy 1962 va1986 yillar nashr qilingan",
+      "G. S. Sablukov 1878 va 1894 yillar nashr qilingan",
+      "I.G. Smirnov 1962 va1986 yillar nashr qilingan",
+      "I.G. Smirnov 1958 va1980 yillar nashr qilingan"
+    ],
+    "correct": "I.Yu. Krachkovskiy 1962 va1986 yillar nashr qilingan"
+  },
+  {
+    "id": 290,
+    "section": 6,
+    "question": "Qur’oni Karim kim tomonidan o’zbek tiliga tarjima qilindi?",
+    "options": [
+      "Alouddin Mansur tomonidan, 1992 yil “Cho’lpon” nashriyotida nashr etilgan",
+      "Jamol Kamol tomonidan, 1995 yil “Meros” nashriyotida nashr etilgan",
+      "Jurjoniy tomonidan, 1991 yil “Cho’lpon” nashriyotida nashr etilgan",
+      "Ibrohim Haqkul, 1992 yil “Cho’lpon” nashriyotida nashr etilgan"
+    ],
+    "correct": "Alouddin Mansur tomonidan, 1992 yil “Cho’lpon” nashriyotida nashr etilgan"
+  },
+  {
+    "id": 291,
+    "section": 6,
+    "question": "Islom tarixida birinchi ko’chish “hijrat”davri qayerda yuz bergan?",
+    "options": [
+      "Makkadan Madinaga",
+      "Makkadan Toifga",
+      "Makkadan Xabashistonga",
+      "Makkadan Shomga"
+    ],
+    "correct": "Makkadan Madinaga"
+  },
+  {
+    "id": 292,
+    "section": 6,
+    "question": "Islom dinining muqaddas kitoblari...",
+    "options": [
+      "Qur’oni Karim, Hadislar",
+      "Hadislar, Ijmo’",
+      "Hadislar, Sunnat",
+      "Ijmo’, Qiyos"
+    ],
+    "correct": "Qur’oni Karim, Hadislar"
+  },
+  {
+    "id": 293,
+    "section": 6,
+    "question": "Islom dinida “fiqh” nimani ifoda qiladi?",
+    "options": [
+      "huquqshunoslik",
+      "tariqat",
+      "ma’rifat",
+      "haqiqat"
+    ],
+    "correct": "huquqshunoslik"
+  },
+  {
+    "id": 294,
+    "section": 6,
+    "question": "Arab qabilalarida yakka xudo g’oyasini kimlar targ’ib qilganlar?",
+    "options": [
+      "Xalifalar",
+      "Imomlar",
+      "Paygambarlar",
+      "Xaniflar"
+    ],
+    "correct": "Xalifalar"
+  },
+  {
+    "id": 295,
+    "section": 6,
+    "question": "Musulmon diniy boshqarmasi rahbarlari qanday nom bilan atalgan?",
+    "options": [
+      "Muftiy",
+      "Sufi",
+      "Muxtasir",
+      "Mutavaali"
+    ],
+    "correct": "Muftiy"
+  },
+  {
+    "id": 296,
+    "section": 6,
+    "question": "Muhammad s.a.v. qachon o’zini Allohning rasuli (elchisi) deb e’lon qildi?",
+    "options": [
+      "610 yil",
+      "622 yil",
+      "570 yil",
+      "632 yil"
+    ],
+    "correct": "610 yil"
+  },
+  {
+    "id": 297,
+    "section": 6,
+    "question": "Islomda kimlar to’g’ri xalifalar deb hisoblanadi?",
+    "options": [
+      "Abu Bakr, Umar, Usmon, Ali",
+      "Muhammad, Ali, Xasan, Xusan",
+      "Abu Xurayro, Ibn Hanbal, Ibn Xoshim",
+      "Ibrohim, Muso, Iso, Dovud"
+    ],
+    "correct": "Abu Bakr, Umar, Usmon, Ali"
+  },
+  {
+    "id": 298,
+    "section": 6,
+    "question": "Qurbon hayiti qachon bayram qilinadi?",
+    "options": [
+      "ro’za tugagandan boshlab, 70 kundan so’ng",
+      "ro’zadan 70 kun oldin",
+      "ro’zadan 3 kun oldin",
+      "ro’za tugagandan boshlab 100 kundan so’n"
+    ],
+    "correct": "ro’za tugagandan boshlab, 70 kundan so’ng"
+  },
+  {
+    "id": 299,
+    "section": 6,
+    "question": "Shialiklarda muqaddas hadislar nima deb ataladi?",
+    "options": [
+      "axbor",
+      "kalom",
+      "fiqh",
+      "ijtihod"
+    ],
+    "correct": "axbor"
+  },
+  {
+    "id": 300,
+    "section": 6,
+    "question": "Islomshunoslik va Qur’onshunoslik xulosalari asosida suralarning xronologik tartibi qanday davrlarga bo’linadi?",
+    "options": [
+      "Makka va Madina davrlariga",
+      "katta va kichik suralarga",
+      "dastlabki va yangi qismlarga",
+      "qadimiy va yangi qismlarga"
+    ],
+    "correct": "Makka va Madina davrlariga"
+  },
+  {
+    "id": 301,
+    "section": 7,
+    "question": "Muhammad payg’ambar tug’ilgan kuniga bag’ishlangan bayramning nomi qanday ataladi?",
+    "options": [
+      "Mavlud",
+      "Xatna",
+      "Qurbon hayit",
+      "Ramazon hayit"
+    ],
+    "correct": "Mavlud"
+  },
+  {
+    "id": 302,
+    "section": 7,
+    "question": "Islom dinining Muqaddas kitobi nima deb ataladi?",
+    "options": [
+      "Qur’oni Karim",
+      "Avesto",
+      "Tripitaka",
+      "Bibliya"
+    ],
+    "correct": "Qur’oni Karim"
+  },
+  {
+    "id": 303,
+    "section": 7,
+    "question": "Islom konfederasiyasi tashkiloti qaysi yilda tuzilgan?",
+    "options": [
+      "1969 yilda",
+      "1926 yilda",
+      "1962 yilda",
+      "1973 yilda"
+    ],
+    "correct": "1969 yilda"
+  },
+  {
+    "id": 304,
+    "section": 7,
+    "question": "Qur’oni Karim sahifalarini yakka kitob shakliga keltirish qaysi xalifa davrida boshlangan?",
+    "options": [
+      "Xalifa Abu Bakr davrida",
+      "Xalifa Usmon davrida",
+      "Xalifa Umar davrida",
+      "Xalifa Ali davrida"
+    ],
+    "correct": "Xalifa Abu Bakr davrida"
+  },
+  {
+    "id": 305,
+    "section": 7,
+    "question": "Barcha musulmonlar uchun amal qilish lozim bo’lgan axloqiy va huquqiy amallar tizimi...",
+    "options": [
+      "shariat",
+      "mandub",
+      "mubox",
+      "vojib"
+    ],
+    "correct": "shariat"
+  },
+  {
+    "id": 306,
+    "section": 7,
+    "question": "Islomdagi asosiy mazhablar",
+    "options": [
+      "Hanafiya, Xanbaliya,Shofeiya,Molikiya",
+      "Hanafiya, Jafariya, Ismoiliya, Imomiya",
+      "Shofeiya, Kaysoniya, Vaxdoniya, Chishtiya",
+      "Hanbaliya, Xainshoshiya, Jafariya, Ibodiya"
+    ],
+    "correct": "Hanafiya, Xanbaliya,Shofeiya,Molikiya"
+  },
+  {
+    "id": 307,
+    "section": 7,
+    "question": "O’zbekistonda masjid va madrasalar faoliyatini kim boshqaradi?",
+    "options": [
+      "Movorounnahr musulmonlari diniy boshqarmasi",
+      "O’zbekiston Vazirlar Mahkamasi",
+      "Oliy Majlis",
+      "Mir -Arab madrasasi"
+    ],
+    "correct": "Movorounnahr musulmonlari diniy boshqarmasi"
+  },
+  {
+    "id": 308,
+    "section": 7,
+    "question": "Movarounnahr musulmonlari diniy boshkarmasining qarorgohi qayerda joylashgan?",
+    "options": [
+      "Toshkentdagi Baroqxon madrasasi",
+      "Buxorodagi Mir-arab madrasasi",
+      "Samarqanddagi Sherdor madrasasi",
+      "Xivadagi Bayon- Kulixon madrasasi"
+    ],
+    "correct": "Toshkentdagi Baroqxon madrasasi"
+  },
+  {
+    "id": 309,
+    "section": 7,
+    "question": "Islomning asosiy ruknlari qaysilar?",
+    "options": [
+      "Imon, namoz, ro’za, zakot, haj",
+      "Qurbonlik,ro’za, haj,zakot,mavlud",
+      "Mavlud,xatna,ro’za,zakot va haj",
+      "Kalimai shaxodat,xatna,ro’za,zakot va mavlud"
+    ],
+    "correct": "Imon, namoz, ro’za, zakot, haj"
+  },
+  {
+    "id": 310,
+    "section": 7,
+    "question": "Qur’oni Karimda nechta sura va oyat bor?",
+    "options": [
+      "114 sura 6236 oyat",
+      "110 sura 6232 oyat",
+      "112 sura 6600 oyat",
+      "113 sura 6336 oyat"
+    ],
+    "correct": "114 sura 6236 oyat"
+  },
+  {
+    "id": 311,
+    "section": 7,
+    "question": "Musulmon diniy boshqarmasi rahbari qanday nom bilan ataladi?",
+    "options": [
+      "Muftiy",
+      "Mutakallim",
+      "Mujtaxid",
+      "Mutavalli"
+    ],
+    "correct": "Muftiy"
+  },
+  {
+    "id": 312,
+    "section": 7,
+    "question": "Muhammad payg’ambarni chaqoloqlik davrida o’z tarbiyasiga olgan ayol kim edi?",
+    "options": [
+      "Xalima",
+      "Xadicha",
+      "Fotima",
+      "Maryam"
+    ],
+    "correct": "Xalima"
+  },
+  {
+    "id": 313,
+    "section": 7,
+    "question": "Muhammad payg’ambarni Makkaliklar ulug’lab qaysi nom bilan atashgan?",
+    "options": [
+      "Al-Amin",
+      "Al-Ulug’",
+      "Al-Asil",
+      "Al-A’lo"
+    ],
+    "correct": "Al-Amin"
+  },
+  {
+    "id": 314,
+    "section": 7,
+    "question": "Shia musulmonlari e’zozlaydigan va e’tirof etadigan xalifa",
+    "options": [
+      "Ali",
+      "Abu Bakr",
+      "Umar",
+      "Usmon"
+    ],
+    "correct": "Ali"
+  },
+  {
+    "id": 315,
+    "section": 7,
+    "question": "Qur’oni Karimning yaratilishida bevosita ishtirok etgan shaxs.",
+    "options": [
+      "Zayd ibn Sobit",
+      "Zayd ibn Xorris",
+      "Zayd ibn Xishom",
+      "Zayd ibn Xanbal"
+    ],
+    "correct": "Zayd ibn Sobit"
+  },
+  {
+    "id": 316,
+    "section": 7,
+    "question": "“Afrika Osiyo islom tashkiloti” qachon qayerda tuzilgan?",
+    "options": [
+      "1964 yil Jakartada",
+      "1070 yil Kalkuttada",
+      "1975 yil Istambulda",
+      "1980 yil Shanxayda"
+    ],
+    "correct": "1964 yil Jakartada"
+  },
+  {
+    "id": 317,
+    "section": 7,
+    "question": "Makka va Madinaliklar o’rtasidagi Badr jangi qaysi yili bo’lgan edi?",
+    "options": [
+      "624 yilda",
+      "604 yilda",
+      "614 yilda",
+      "634 yilda"
+    ],
+    "correct": "624 yilda"
+  },
+  {
+    "id": 318,
+    "section": 7,
+    "question": "Qur’oni Karimdagi eng katta suraning nomi...",
+    "options": [
+      "Baqara",
+      "A’rof",
+      "Naxl",
+      "Lukmon"
+    ],
+    "correct": "Baqara"
+  },
+  {
+    "id": 319,
+    "section": 7,
+    "question": "Muhammad (s.a.v.)ning Yasribga qilgan hijratlari qachon bo’lgan?",
+    "options": [
+      "622 yil, 20 sentyabr",
+      "620 yil, 22 oktyabr",
+      "632 yil, 21 iyun",
+      "621 yil, 23 avgust"
+    ],
+    "correct": "622 yil, 20 sentyabr"
+  },
+  {
+    "id": 320,
+    "section": 7,
+    "question": "Payg’ambarning “vidolashuv haji” qachon bo’lgan?",
+    "options": [
+      "632 y",
+      "629 y",
+      "630 y",
+      "628 y"
+    ],
+    "correct": "632 y"
+  },
+  {
+    "id": 321,
+    "section": 7,
+    "question": "Islom dinini birinchilar qatori qabul qilgan Muhammad payg’ambar yaqinlari.",
+    "options": [
+      "Xadicha, Ali, Xorisa, Abu Bakr",
+      "Umar, Usmon, Xamza",
+      "Abu Bakr, Abu Laxab, Abu Jazl",
+      "Ali, Oysha, Xabiba"
+    ],
+    "correct": "Xadicha, Ali, Xorisa, Abu Bakr"
+  },
+  {
+    "id": 322,
+    "section": 7,
+    "question": "Islom an’anasi bo’yicha jon oluvchi farishtaning nomi...",
+    "options": [
+      "Azroil",
+      "Jabroil",
+      "Isrofil",
+      "Mikoil"
+    ],
+    "correct": "Azroil"
+  },
+  {
+    "id": 323,
+    "section": 7,
+    "question": "Movorounnahrni uzil kesil islom diniga bo’ysundirgan arab lashkarboshisi.",
+    "options": [
+      "Qutayba ibn Muslim",
+      "Muqanna",
+      "Bobek",
+      "Muoviya"
+    ],
+    "correct": "Qutayba ibn Muslim"
+  },
+  {
+    "id": 324,
+    "section": 7,
+    "question": "Islom dini eng ko’p tarqalgan hududlarga qaysilar kiradi?",
+    "options": [
+      "O’rta Osiyo, Yaqin Sharq, Shimoliy va Shimoli- G’arbiy Afrika, Arabiston yarim oroli, Osiyo va Tinch okeani mintaqasi",
+      "Lotin Amerikasi, Janubiy va G’arbiy Yevropa, Markaziy Afrika",
+      "Yevropa, Shimoliy Amerika, Afrika qit’alari",
+      "Bolqon mamlakatlari, Afrika qit’alari"
+    ],
+    "correct": "O’rta Osiyo, Yaqin Sharq, Shimoliy va Shimoli- G’arbiy Afrika, Arabiston yarim oroli, Osiyo va Tinch okeani mintaqasi"
+  },
+  {
+    "id": 325,
+    "section": 7,
+    "question": "Ta’lim, fan va madaniyat masalalari bo’yicha islom tashkiloti ( ISESCO) ning qarorgohi.",
+    "options": [
+      "Marokash",
+      "Damashq",
+      "Suriya",
+      "Eron"
+    ],
+    "correct": "Marokash"
+  },
+  {
+    "id": 326,
+    "section": 7,
+    "question": "Ta’lim, fan va madaniyat masalalari bo’yicha islom tashkiloti ( ISESCO) – IHT huzuridagi mustaqil tashkilot qaysi yilda tashkil topgan?",
+    "options": [
+      "1979 yil",
+      "1982 yil",
+      "1986 yil",
+      "1991 yil"
+    ],
+    "correct": "1979 yil"
+  },
+  {
+    "id": 327,
+    "section": 7,
+    "question": "«Butunjahon Musulmon Yoshlari Assambleyasi» - xalqaro islom yoshlari tashkiloti, Saudiya Arabistoni Podsholigi tashabbusi bilan qachon tashkil topgan?",
+    "options": [
+      "1972 yil",
+      "1979 yil",
+      "1982 yil",
+      "1986 yil"
+    ],
+    "correct": "1972 yil"
+  },
+  {
+    "id": 328,
+    "section": 7,
+    "question": "Musulmon huquqshunosligida shariat manbalariga nimalar kiradi?",
+    "options": [
+      "Qur’on, Sunnat, Ijmo’, Qiyos",
+      "Farz, vojib, sunnat, mandub",
+      "Hadis, Sunnat, Ijmo’,qiyos",
+      "Qur’on, Hadis, Ijmo’, Qiyos"
+    ],
+    "correct": "Qur’on, Sunnat, Ijmo’, Qiyos"
+  },
+  {
+    "id": 329,
+    "section": 7,
+    "question": "Shariatda bajarilishi lozim bo’lgan amallardan biri bo’lgan Vojib - nima?",
+    "options": [
+      "farzdan keyin turadigan zarur amallar",
+      "nihoyatda majburiy hisoblangan xatti-harakatlar",
+      "bajarilishi lozim va savobli amallar",
+      "taqiqlanmagan, ma’qullanmagan xatti-harakatlardir"
+    ],
+    "correct": "farzdan keyin turadigan zarur amallar"
+  },
+  {
+    "id": 330,
+    "section": 7,
+    "question": "«Omonatga xiyonat qilmoqlik, yolg’on so’zlash, so’zda turmaslik, kek saqlashlik,",
+    "options": [
+      "munofiqlikning alomatlaridir», - ushbu hadisi sharif kimga tegishli?",
+      "Imom al- Buxoriyga",
+      "at- Termiziyga",
+      "Ibn Mojjaga"
+    ],
+    "correct": "Imom al- Buxoriyga"
+  },
+  {
+    "id": 331,
+    "section": 7,
+    "question": "Abu Mansur al-Motrudiyga",
+    "options": [
+      "Hadis ilmining sultoni – Imom al- Buxoriy tavalludining 1225 yilligi qachon mamlakatimizda keng nishonlandi?",
+      "1998 yil",
+      "1993 yil",
+      "1996 yil"
+    ],
+    "correct": "1998 yil"
+  },
+  {
+    "id": 332,
+    "section": 7,
+    "question": "1994 yil",
+    "options": [
+      "Islom tarixida «Laylat ul-qadr» (Qadr kechasi) deb nimaga aytiladi?",
+      "Muhammad (s. a. v.)ga vahiy kela boshlagan birinchi kunga",
+      "Muhammad (s. a. v.)ning Ka’ba toshini o’z joyiga qo’ygan kunga",
+      "Muhammad (s. a. v.)ni farishtalar tomonidan qalblaridan shayton nasibasini olgan kunga"
+    ],
+    "correct": "Muhammad (s. a. v.)ga vahiy kela boshlagan birinchi kunga"
+  },
+  {
+    "id": 333,
+    "section": 7,
+    "question": "Qur’oni Karim nozil bo’lishining so’nggi kuniga",
+    "options": [
+      "Muhammad (s. a. v.)ga dastlabki vahiy kela boshlaganida ular necha yoshda edi?",
+      "40 yosh",
+      "35 yosh",
+      "25 yosh"
+    ],
+    "correct": "40 yosh"
+  },
+  {
+    "id": 334,
+    "section": 7,
+    "question": "63 yosh",
+    "options": [
+      "Arabiston yagona davlatga (xalifalikka) birlashtirilib, islom qachondan yagona hukmron dinga aylangan?",
+      "630 yilda",
+      "610 yilda",
+      "622 yilda"
+    ],
+    "correct": "630 yilda"
+  },
+  {
+    "id": 335,
+    "section": 7,
+    "question": "632 yilda",
+    "options": [
+      "Shariat – so’zining lug’aviy ma’nosi…",
+      "arabcha, to’g’ri yo’l",
+      "arabcha, guvoh",
+      "arabcha, guruh, tarafdorlar"
+    ],
+    "correct": "arabcha, to’g’ri yo’l"
+  },
+  {
+    "id": 336,
+    "section": 7,
+    "question": "arabcha, ajrash",
+    "options": [
+      "Islom ta’limotida musulmonlar uchun ibrat hisoblangan Muhammad payg’ambarning so’zlari, qilgan ishlari va xatti-harakatlari nima deyiladi?",
+      "Sunna",
+      "Hadis",
+      "Tariqat"
+    ],
+    "correct": "Sunna"
+  },
+  {
+    "id": 337,
+    "section": 7,
+    "question": "Ibodat",
+    "options": [
+      "Qur’oni Karimning eng kichik surasi...",
+      "Kavsar (jannat bulog’i) surasi",
+      "Baqara (sigir) surasi",
+      "An’om surasi"
+    ],
+    "correct": "Kavsar (jannat bulog’i) surasi"
+  },
+  {
+    "id": 338,
+    "section": 7,
+    "question": "Niso surasi",
+    "options": [
+      "Islom dini ilohiyotda qaysi elemetlardan iborat.",
+      "Iymon, Islom, Ehson.",
+      "Iymon, Ibodat, Ehson.",
+      "qur’on, Hadis, Hidoya"
+    ],
+    "correct": "Iymon, Islom, Ehson."
+  },
+  {
+    "id": 339,
+    "section": 7,
+    "question": "Xalifalik, Shialik, Sunniylik.",
+    "options": [
+      "Qadimgi O’rta Osiyo xalqlari ma’naviyatining takomil bosqichlari nechta yirik davrga bo’lib o’rganiladi? *Uch davrga To’rt davrga Bir davrga Beshta davrga",
+      "Qaysi qatorda xronologik xatoga yo’l qo’yilgan? *Tasavvuf ta’limoti X asrda shakllangan 1999 - yilda Toshkentda Islom Universiteti ochilgan 622 yilda Muhammad payg’ambar Makkadan Madinaga hijrat qilgan XII asrda Markaziy Osiyoda Yassaviy tariqati shakllangan",
+      "Tasavvuf …",
+      "Barcha javoblar to’g’ri"
+    ],
+    "correct": "Barcha javoblar to’g’ri"
+  },
+  {
+    "id": 340,
+    "section": 7,
+    "question": "Islomdagi - diniy falsafiy oqim Insoniy kamolot erishuvi haqidagi g’oyalar aks etgan ta’limot Unda shariat, tariqat, ta’rifat haqiqatga eltuvchi yo’llar hisoblanadi",
+    "options": [
+      "Qaysi qatorda mantiqan noto’g’ri fikr berilgan? *Dunyoviy imon - Ollohga, uning borligi, birligiga ishonish demakdir",
+      "Hadislar - payg’ambarning so’zlari, qilgan amallari, bergan pandu - nasihatlari majmui Qur’oni Karim xalifa Usmon davrida kitob holiga keltirilgan Sahih - ishonarli hadis to’plamiga aytiladi",
+      "\"Islom dini-ota-bobolarimizning muqaddas e’tiqodi. U tufayli xalqimiz ming yillar mobaynida ma’naviyati, boy merosi va o’zligini omon saqlab qolgan\". Bu ibora kimga tegishli?",
+      "Islom Karimov"
+    ],
+    "correct": "Islom Karimov"
+  },
+  {
+    "id": 341,
+    "section": 7,
+    "question": "Ozod Sharofiddinov",
+    "options": [
+      "Abdulla Oripov",
+      "Munavvar Qori Abdurashidxonov",
+      "“Imomlik Qurayshdan, qozilik ansordan va azon chaqirish esa...” hadisini davom ettiring.",
+      "habashdandir"
+    ],
+    "correct": "habashdandir"
+  },
+  {
+    "id": 342,
+    "section": 7,
+    "question": "arablardandir",
+    "options": [
+      "yahudiylardandir",
+      "sahobalardandir",
+      "Al-Ixvon al-muslimum (Musulmon birodarlar) qachon tashkil topgan.",
+      "1928 yilda Misrda"
+    ],
+    "correct": "1928 yilda Misrda"
+  },
+  {
+    "id": 343,
+    "section": 7,
+    "question": "1839 yilda Parijda",
+    "options": [
+      "1936 yilda Iroqda",
+      "1992 yilda O’zbekistonda",
+      "Sufiylik ta’limotining ilk namoyandalari kimlar?",
+      "Abu-d-Dardo, Abu Zarr, Huzayfa"
+    ],
+    "correct": "Abu-d-Dardo, Abu Zarr, Huzayfa"
+  },
+  {
+    "id": 344,
+    "section": 7,
+    "question": "Abdullox ibn Abduraxmon ad-Dorimiy, as-Samarqandiy, Ibn-Mojja",
+    "options": [
+      "Ahmad Yassaviy, Bahouddin Naqshband",
+      "Abu Hoshim Shomiy, Zunnuni Misriy, Junayd Bag’dodiy",
+      "“Hadis” so’zining lug’aviy ma’nosi nima?",
+      "yangi, xabar, xikoya"
+    ],
+    "correct": "yangi, xabar, xikoya"
+  },
+  {
+    "id": 345,
+    "section": 7,
+    "question": "kitob, mutolaa",
+    "options": [
+      "eski, so’z, xabar",
+      "yangi, mutolaa, xabar",
+      "“Al-hadis al-qudsiy” qanday xadis?",
+      "bunda ma’no Ollohdan, lafz Payg’ambarnikm bo’ladi"
+    ],
+    "correct": "bunda ma’no Ollohdan, lafz Payg’ambarnikm bo’ladi"
+  },
+  {
+    "id": 346,
+    "section": 7,
+    "question": "bunda ma’no ham, lafz ham Payg’ambarniki bo’ladi",
+    "options": [
+      "bunda ma’no Payg’ambardan, lafz xalqdan bo’ladi",
+      "bunda ma’no ham, lafz ham donishmandlardan bo’ladi",
+      "Dinshunos allomalarni aniqlang?",
+      "Iso Termiziy, Yusuf Hamadoniy, Bahoviddin Naqshband"
+    ],
+    "correct": "Iso Termiziy, Yusuf Hamadoniy, Bahoviddin Naqshband"
+  },
+  {
+    "id": 347,
+    "section": 7,
+    "question": "Ismoil Buxoriy, Bahoviddin Naqshbandiy, IsoTermiziy",
+    "options": [
+      "Ismoil Buxoriy, Iso Termiziy, Muborak Marvaziy",
+      "Najmiddin Kubro, Ismoil Buxoriy, Iso Termiziy",
+      "Movarounnahrlik mashhur fiqxshunos olimlardan kimlarni bilasiz?",
+      "Burhoniddin Marg’iloniy, Hakim Termiziy"
+    ],
+    "correct": "Burhoniddin Marg’iloniy, Hakim Termiziy"
+  },
+  {
+    "id": 348,
+    "section": 7,
+    "question": "Abu Xafs Buxoriy, Burhoniddin Marg’iloniy",
+    "options": [
+      "Abu Hamid Gazzoliy, Abu Ja’bar Tabariy",
+      "Ismoil Buxoriy, Yusuf Hamodoniy",
+      "Markaziy osiyoda o’z tariqatini, ya’ni yo’lini ishlab chiqqan va targ’ib etgan tasavvuf tariqatchilarini aniqlang?",
+      "Xoja Ahmad Yassaviy, Shayx Najmiddin Kubro, Sayyid Baxouddin Naqshband"
+    ],
+    "correct": "Xoja Ahmad Yassaviy, Shayx Najmiddin Kubro, Sayyid Baxouddin Naqshband"
+  },
+  {
+    "id": 349,
+    "section": 7,
+    "question": "Xoja Ahmad Yassaviy, Xoja Abduxoliq G’ijduvoniy, Xoja Ubaydulloh Ahror",
+    "options": [
+      "Abdurahmon Jomiy, Alisher Navoiy, Zahiriddin Muhammad Bobur",
+      "Ismoil al- Buxoriy, Imom at-Termiziy",
+      "Hadis ilmida \"Amir al-mo’miniyn\" degan sharafli nomga sazovor bo’lgan, hayoti va ijodi alohida e’tiborga molik buyuk muhaddis olim?",
+      "Imom al-Buxoriy"
+    ],
+    "correct": "Imom al-Buxoriy"
+  },
+  {
+    "id": 350,
+    "section": 7,
+    "question": "Imom at-Teriiziy",
+    "options": [
+      "Abduxoliq G’ijduvoniy",
+      "Abu - Mansur Motrudiy",
+      "O’rta Osiyolik buyuk muhaddis allomalarni ko’rsating.?",
+      "Imom al -Buxoriy, Imom at-Termiziy"
+    ],
+    "correct": "Imom al -Buxoriy, Imom at-Termiziy"
+  },
+  {
+    "id": 351,
+    "section": 8,
+    "question": "Xoja Ahror Valiy, Maxmud az-Zamaxshariy",
+    "options": [
+      "Ibn Mojja, Nishopuriy",
+      "Imom A’zam, Imom G’azzoliy;",
+      "Mashhur “Al-Jome’ as-sahih” asarini muallifi kim?",
+      "Imom al-Buxoriy"
+    ],
+    "correct": "Imom al-Buxoriy"
+  },
+  {
+    "id": 352,
+    "section": 8,
+    "question": "Ahmad Yassaviy",
+    "options": [
+      "Najmiddin Kubro",
+      "Imom at-Termiziy",
+      "“Aqida” so’zining ma’nosi qaysi javobda to’g’ri keltirilgan?",
+      "Dindorlar uchun majburiy bo’lgan, ular shak keltirmasdan, muhokama qilmasdan bajarish, e’tiqod qilish lozim, deb hisoblaydigan diniy talablar;"
+    ],
+    "correct": "Dindorlar uchun majburiy bo’lgan, ular shak keltirmasdan, muhokama qilmasdan bajarish, e’tiqod qilish lozim, deb hisoblaydigan diniy talablar;"
+  },
+  {
+    "id": 353,
+    "section": 8,
+    "question": "Muayyan sharoitda, biron-bir g’oya yoki tamoyilga qat’iy ishonch va uni mutlaqlashtirish asosida shakllangan qoida va tartiblarni, boshqa sharoit, holat, vaziyatni hisobga olmagan holda, ko’r-ko’rona qo’llashga urinish;",
+    "options": [
+      "Har qanday hokimiyat va davlatni inkor etish, har kim o’ziga-o’zi xo’jayin, degan qarashni asos qilib oluvchi g’oyalar asosida shakllangan ijtimoiy-siyosiy tushuncha;",
+      "Dinni, umuman, ilohiy kuchlarga e’tiqod qilishni inkor etish;",
+      "Al-Ixvon al-muslimum (Musulmon birodarlar) qachon tashkil topgan.",
+      "1928 yilda Misrda"
+    ],
+    "correct": "1928 yilda Misrda"
+  },
+  {
+    "id": 354,
+    "section": 8,
+    "question": "1839 yilda Parijda",
+    "options": [
+      "1936 yilda Iroqda",
+      "1992 yilda O’zbekistonda",
+      "XII asrda Xorazmda tasavvuf ilmining asoschisi kim?",
+      "Najmiddin Kubro"
+    ],
+    "correct": "Najmiddin Kubro"
+  },
+  {
+    "id": 355,
+    "section": 8,
+    "question": "Ahmad Yassaviy",
+    "options": [
+      "Bahouddin Naqshband",
+      "Muhammad Muso al -Xorazmiy",
+      "“Inson hayotining ma’nosi odamlarga yaxshilik qilishda” degan fikr qaysi allomaga tegishli?",
+      "Abdurahmon Jomiy"
+    ],
+    "correct": "Abdurahmon Jomiy"
+  },
+  {
+    "id": 356,
+    "section": 8,
+    "question": "Alisher Navoiy",
+    "options": [
+      "Imom al- Buxoriy",
+      "Yusuf Xos Xojib",
+      "Imom al- Buxoriy o’z kitoblarida keltirgan hadislarda: “Agar sen bu dunyoda yaxshi yashashni xohlasang - savdogor bo’l, agar sen u dunyoda yaxshi yashashni xohlasang taqvodor bo’l, agar sen ikki dunyo saodatiga erishaman desang, ya’ni ham savob, ham ro’zg’or tebrataman desang”- kim bo’l deganlar?",
+      "ilmli"
+    ],
+    "correct": "ilmli"
+  },
+  {
+    "id": 357,
+    "section": 8,
+    "question": "mehru oqibatli",
+    "options": [
+      "to’g’ri so’zli",
+      "toat- ibodatli",
+      "Quyidagi hadisni oxiriga yetkazing? \"Uch toifa kishilarning duosi, hyech shubhasiz Olloh Taolo qoshida maqbuldir, mazlum kishining duosi, musofirning duosi va … \"",
+      "ota-onaning duosi"
+    ],
+    "correct": "ota-onaning duosi"
+  },
+  {
+    "id": 358,
+    "section": 8,
+    "question": "darvish duosi",
+    "options": [
+      "qariyalar duosi",
+      "mahkum duosi",
+      "Hadislar nima?",
+      "Muhammad payg’ambarning hayoti, faoliyati, diniy va axloqiy ko’rsatmalarini"
+    ],
+    "correct": "Muhammad payg’ambarning hayoti, faoliyati, diniy va axloqiy ko’rsatmalarini"
+  },
+  {
+    "id": 359,
+    "section": 8,
+    "question": "mujassamlashtirgan ta’limot;",
+    "options": [
+      "shariat qonunlari va olimu-ulomalar fatvolari jamlangan diniy kitob;",
+      "Qur’oni Karimga yozilgan sharxlar;",
+      "jahon musulmon ulomalari uyushmasi chiqargan qonun-qoidalar.",
+      "Shariat nima?",
+      "barcha musulmonlar uchun bajarilishi majbur bo’lgan qonunlar, huquqiy-axloqiy ko’rsatmalar tizimi;"
+    ],
+    "correct": "barcha musulmonlar uchun bajarilishi majbur bo’lgan qonunlar, huquqiy-axloqiy ko’rsatmalar tizimi;"
+  },
+  {
+    "id": 360,
+    "section": 8,
+    "question": "islom dini qoidalarini o’rgatuvchi ta’limot;",
+    "options": [
+      "hadislar asosida tuzilgan to’plam;",
+      "oilaviy munosabatlarni tartibga soluvchi qonun.",
+      "Islomning asosiy yo’nalishlari qaysi yo’nalishlar?",
+      "sunniylar va shialar"
+    ],
+    "correct": "sunniylar va shialar"
+  },
+  {
+    "id": 361,
+    "section": 8,
+    "question": "so’fiylik, shialar, ismoiliylar",
+    "options": [
+      "hanafiya va xanbaliya",
+      "sunniylar va sufiylar",
+      "Qur’oni Karimda \"ilm\" so’zi necha marta takrorlangan?",
+      "750 martadan ortiq"
+    ],
+    "correct": "750 martadan ortiq"
+  },
+  {
+    "id": 362,
+    "section": 8,
+    "question": "700 martadan ortiq",
+    "options": [
+      "650 marta",
+      "850 marta",
+      "Shariat qonun-qoidalarini o’rganuvchi fan...",
+      "fiqh"
+    ],
+    "correct": "fiqh"
+  },
+  {
+    "id": 363,
+    "section": 8,
+    "question": "shariat",
+    "options": [
+      "tasavvuf",
+      "dinshunoslik",
+      "Islomning nechta aqidasi mavjud?",
+      "7 ta"
+    ],
+    "correct": "7 ta"
+  },
+  {
+    "id": 364,
+    "section": 8,
+    "question": "4 ta",
+    "options": [
+      "5 ta",
+      "6 ta",
+      "Imom A’zam yoki Abu Hanifa kim?",
+      "Hanafiya mazhabi asoschisi"
+    ],
+    "correct": "Hanafiya mazhabi asoschisi"
+  },
+  {
+    "id": 365,
+    "section": 8,
+    "question": "Imomiya mazhabi asoschisi",
+    "options": [
+      "Xanbaliya mazhabi asoschisi",
+      "Shofeiya mazhabi asoschisi",
+      "Islomni zamonaga moslashtirish lozimligini e’tirof etuvchi oqim",
+      "Islom modernizmi"
+    ],
+    "correct": "Islom modernizmi"
+  },
+  {
+    "id": 366,
+    "section": 8,
+    "question": "Islom fundamentalizmi",
+    "options": [
+      "Islom tradisionalizmi",
+      "Islom fanatizmi",
+      "Islom Karimov “Yuksak ma’naviyat – yengilmas kuch” asarida “Muhaddislar sultoni” deb qaysi allomani ta’kidlab o’tganlar.",
+      "Imom al - Buxoriy"
+    ],
+    "correct": "Imom al - Buxoriy"
+  },
+  {
+    "id": 367,
+    "section": 8,
+    "question": "At - Termiziy",
+    "options": [
+      "Abu Mansur al-Moturidiy",
+      "Al - Xorazmiy",
+      "Prezident I.A.Karimovning \"Olloh qalbimizda, yuragimizda\" asari qachon yozilgan?",
+      "1999 yil"
+    ],
+    "correct": "1999 yil"
+  },
+  {
+    "id": 368,
+    "section": 8,
+    "question": "1996 yil",
+    "options": [
+      "1997 yil",
+      "1998 yil",
+      "“Al jome’ -as sahih”, “al Adab - al Mufrad” qaysi allomaning asari hisoblanadi?",
+      "Imom al - Buxoriy"
+    ],
+    "correct": "Imom al - Buxoriy"
+  },
+  {
+    "id": 369,
+    "section": 8,
+    "question": "Al - Xorazmiy",
+    "options": [
+      "At - Termiziy",
+      "Abu Ali Ibn Sino",
+      "“Ota bobolarimizning ulug’ avliyo Bahouddin Naqshbandga chin dildan ixlos qo’yib, uni “Bahouddin Balogardon” deb ta’riflab kelishida teran ma’no bor” degan so’zlar I. Karimovning qaysi asarida o’z aksini topgan.",
+      "“Yuksak ma’naviyat – yengilmas kuch” asari"
+    ],
+    "correct": "“Yuksak ma’naviyat – yengilmas kuch” asari"
+  },
+  {
+    "id": 370,
+    "section": 8,
+    "question": "“O’zbekiston XXI asrda intilmoqda” asari",
+    "options": [
+      "“Olloh qalbimizda, yuragimizda” asari",
+      "“O’zbekiston kelajagi buyuk davlat” asari",
+      "1993 yil qaysi buyuk mutasavvuf yili deb e’lon qilingan edi?",
+      "Axmad Yassaviy"
+    ],
+    "correct": "Axmad Yassaviy"
+  },
+  {
+    "id": 371,
+    "section": 8,
+    "question": "JaloliddinRumiy",
+    "options": [
+      "Yusuf Hamadoniy",
+      "Abduxoliq G’ijduvoniy",
+      "Bilimdonlar qishlog’i qasri Orifonda qaysi buyuk mutasavvuf tavallud topgan?",
+      "Xo’ja Baxouddin Naqshband"
+    ],
+    "correct": "Xo’ja Baxouddin Naqshband"
+  },
+  {
+    "id": 372,
+    "section": 8,
+    "question": "Abduxoliq G’ijduvoniy",
+    "options": [
+      "Ahmad Yassaviy",
+      "Xo’ja Axror Valiy",
+      "“Panislomizm” oqimining asoschisi.",
+      "Jamoliddin al- Afg’oniy"
+    ],
+    "correct": "Jamoliddin al- Afg’oniy"
+  },
+  {
+    "id": 373,
+    "section": 8,
+    "question": "Jurjoniy",
+    "options": [
+      "Tabriziy",
+      "Najmiddin Kavkabiy",
+      "1145-1221 yillarda yashab ijod etgan xorazmlik buyuk mutasavvuf.",
+      "Najmiddin Kubro"
+    ],
+    "correct": "Najmiddin Kubro"
+  },
+  {
+    "id": 374,
+    "section": 8,
+    "question": "Pahlavon Mahmud",
+    "options": [
+      "JaloliddinManguberdi",
+      "Zamaxshariy",
+      "Imom al -Buxoriy tavalludining 1225 qachon qayerda nishonlandi?",
+      "1998 yil Samarqandda"
+    ],
+    "correct": "1998 yil Samarqandda"
+  },
+  {
+    "id": 375,
+    "section": 8,
+    "question": "1995 yil Xorazmda",
+    "options": [
+      "1995 yil Xorazmda",
+      "1994 yil Buxoroda",
+      "“Din va millatning hujjati” degan yuksak unvonga sazovor bo’lgan buyuk alloma kim?",
+      "Burhoniddin Marg’inoniy"
+    ],
+    "correct": "Burhoniddin Marg’inoniy"
+  },
+  {
+    "id": 376,
+    "section": 8,
+    "question": "Imom al - Buxoriy",
+    "options": [
+      "Iso at - Termiziy",
+      "Bahouddin Naqshband",
+      "“Imom al - Buxoriy” xalqaro jamg’armasi qachon ta’sis etildi?",
+      "1998 yil"
+    ],
+    "correct": "1998 yil"
+  },
+  {
+    "id": 377,
+    "section": 8,
+    "question": "1995 yil",
+    "options": [
+      "1996 yil",
+      "2001 yil",
+      "Abduxoliq G’ijduvoniy va Ahmad Yassaviyning ustozlaridan biri.",
+      "Hamadoniy"
+    ],
+    "correct": "Hamadoniy"
+  },
+  {
+    "id": 378,
+    "section": 8,
+    "question": "Ansoriy",
+    "options": [
+      "Jurjoniy",
+      "Samarqandiy",
+      "2000 yilda Islom ta’limotining buyuk namoyandalaridan kimning 1130 yilligi nishonlanadi?",
+      "Imom Motrudiy"
+    ],
+    "correct": "Imom Motrudiy"
+  },
+  {
+    "id": 379,
+    "section": 8,
+    "question": "Imom Termiziy",
+    "options": [
+      "Imom Buxoriy",
+      "Imom Samarqandiy",
+      "Marg’inoniyning qaysi asari sakkiz asrdan buyon mukammal huquqiy manba sifatida o’z ahamiyatini yo’qotmagan?",
+      "“Hidoya”"
+    ],
+    "correct": "“Hidoya”"
+  },
+  {
+    "id": 380,
+    "section": 8,
+    "question": "“Sabbai sayyor”",
+    "options": [
+      "“Volidiya”",
+      "“Boburnoma”",
+      "“Musulmon birodarlari” ekstremistik tashkilotining asoschisi kim bo’lgan?",
+      "Hasan al - Banno"
+    ],
+    "correct": "Hasan al - Banno"
+  },
+  {
+    "id": 381,
+    "section": 8,
+    "question": "Taqiyiddin Nabahoniy",
+    "options": [
+      "Sayyid Qutb",
+      "Abul A’lo Mavdudiy",
+      "Islom mamlakatlarida astrologiya qanday nom bilan yuritiladi?",
+      "ilmi nujum"
+    ],
+    "correct": "ilmi nujum"
+  },
+  {
+    "id": 382,
+    "section": 8,
+    "question": "ilmi axliyun",
+    "options": [
+      "ilmi muminun",
+      "ilmi majusiyun",
+      "Islom dinida Muhammad payg’ambarning osmonga Olloh huzuriga chiqqan kunining nomlanishi...",
+      "me’roj"
+    ],
+    "correct": "me’roj"
+  },
+  {
+    "id": 383,
+    "section": 8,
+    "question": "maxshar",
+    "options": [
+      "arshi a’lo",
+      "lomakon",
+      "“Bilgilki komil inson deb shariat, tariqat va haqiqatga yetishib bo’lgan odamga aytiladi”- ushbu fikrning muallifi kim?",
+      "Aziziddin Nasafiy"
+    ],
+    "correct": "Aziziddin Nasafiy"
+  },
+  {
+    "id": 384,
+    "section": 8,
+    "question": "at-Termiziy",
+    "options": [
+      "Bahouddin Naqshbandiy",
+      "Alisher Navoiy",
+      "Toshkent- Islom madaniyatining poytaxti deb qaysi yilda e’lon qilingan?",
+      "2007 yil"
+    ],
+    "correct": "2007 yil"
+  },
+  {
+    "id": 385,
+    "section": 8,
+    "question": "2006 yil",
+    "options": [
+      "2005 yil",
+      "2008 yil",
+      "Ushbu misralar muallifi kim: «Dunyo uchun g’am yema, xaqdin o’zgani dema. Kishi molini yema, sirot uzra tutaro».",
+      "Baxoviddin Naqshband"
+    ],
+    "correct": "Baxoviddin Naqshband"
+  },
+  {
+    "id": 386,
+    "section": 8,
+    "question": "Axmad Yassaviy",
+    "options": [
+      "Najmiddin Kubro",
+      "Al-Gazzoliy",
+      "2007 yili Toshkent shahriga qaysi tashkilot tomonidan “Islom madaniyati poytaxti” nomi berildi?",
+      "AYSESKO"
+    ],
+    "correct": "AYSESKO"
+  },
+  {
+    "id": 387,
+    "section": 8,
+    "question": "BMT",
+    "options": [
+      "YuNESKO",
+      "NATO",
+      "Toshkentda Xalqaro Islom tadqiqot markazi qachon ta’sis etildi?",
+      "1995 yil"
+    ],
+    "correct": "1995 yil"
+  },
+  {
+    "id": 388,
+    "section": 8,
+    "question": "1996 yil",
+    "options": [
+      "1993 yil",
+      "1992 yil",
+      "“Ma’mun akademiyasi” ning 1000 yilligi qachon nishonlandi?",
+      "2007 yil"
+    ],
+    "correct": "2007 yil"
+  },
+  {
+    "id": 389,
+    "section": 8,
+    "question": "2006 yil",
+    "options": [
+      "2005 yil",
+      "2004 yil",
+      "Qur’oni Karimning birinchi rasmiy nusxasini yakunlash qachon tugallandi?",
+      "651 yil"
+    ],
+    "correct": "651 yil"
+  },
+  {
+    "id": 390,
+    "section": 8,
+    "question": "644 yil",
+    "options": [
+      "661 yil",
+      "634 yil",
+      "Qur’oni Karim qaysi davrdan boshlab, Yevropa xalqlari tillariga, jumladan, lotin tiliga tarjima qilindi?",
+      "XII asrdan"
+    ],
+    "correct": "XII asrdan"
+  },
+  {
+    "id": 391,
+    "section": 8,
+    "question": "XVIII asrdan XIX asrdan XVI asrdan",
+    "options": [
+      "Islomda birinchi va oxirgi payg’ambarning nomi...",
+      "Odam Ato va Muhammad (s.a.v.)",
+      "Momo Havo va Iso alayhissalom",
+      "Nuh alayhissalom va Muso alayhissalom"
+    ],
+    "correct": "Odam Ato va Muhammad (s.a.v.)"
+  },
+  {
+    "id": 392,
+    "section": 8,
+    "question": "Ibrohim alayhissalom va Muhammad (s.a.v.)",
+    "options": [
+      "Iymonning markazida qanday g’oya yotadi?",
+      "Ollohdan boshqa Xudo yo’qligi, Muhammad (s.a.v.) ning payg’ambarligi",
+      "Ollohning barhamligi, abadiyligi, ijodkorligi",
+      "Xudoning savob va nasibalarini paydo qiluvchi"
+    ],
+    "correct": "Ollohdan boshqa Xudo yo’qligi, Muhammad (s.a.v.) ning payg’ambarligi"
+  },
+  {
+    "id": 393,
+    "section": 8,
+    "question": "Tangrining butun borliqni va insonni yaratganligi",
+    "options": [
+      "Mavlid an-nabi qanday marosim?",
+      "Muhammad (s.a.v.) tug’ilgan kunini nishonlash",
+      "Olloh yuborgan elchilarni eslash",
+      "Payg’ambarni e’zozlab xatm qilish"
+    ],
+    "correct": "Muhammad (s.a.v.) tug’ilgan kunini nishonlash"
+  },
+  {
+    "id": 394,
+    "section": 8,
+    "question": "Hayit bayrami",
+    "options": [
+      "Sufiylikda kamolotga erishuv yo’lini aniqlang?",
+      "Shariat, tariqat, ma’rifat, haqiqat",
+      "Hikmat, axbor, xizir, halim",
+      "Iqror, ma’rifat, sharoat, rizq"
+    ],
+    "correct": "Shariat, tariqat, ma’rifat, haqiqat"
+  },
+  {
+    "id": 395,
+    "section": 8,
+    "question": "Islom, sunnat, adl, ikrom",
+    "options": [
+      "Qur’oni Karimning birinchi va oxirgi suralari...",
+      "Fotixa surasi, nos surasi",
+      "Baqara surasi, falak surasi",
+      "Alaq surasi, Oli imron surasi"
+    ],
+    "correct": "Fotixa surasi, nos surasi"
+  },
+  {
+    "id": 396,
+    "section": 8,
+    "question": "Kavsar surasi, baqara surasi",
+    "options": [
+      "Qur’oni Karimda Ollohning go’zal 100 ta ismidan nechtasi keltirilgan?",
+      "99 tasi",
+      "98 tasi",
+      "97 tasi"
+    ],
+    "correct": "99 tasi"
+  },
+  {
+    "id": 397,
+    "section": 8,
+    "question": "96 tasi",
+    "options": [
+      "Mazhab so’zining lug’aviy ma’nosi...",
+      "Oqim, yo’l, ta’limot",
+      "G’ayrat, poklik, yo’nalish",
+      "Komillik, kamtarlik, baho"
+    ],
+    "correct": "Oqim, yo’l, ta’limot"
+  },
+  {
+    "id": 398,
+    "section": 8,
+    "question": "Qism, bo’lak, yo’nalish",
+    "options": [
+      "Islomda nechta siyosiy-diniy oqimlar mavjud?",
+      "Uchta: ahli sunna, shialik, xorijiylik",
+      "Ikkita: xorijiylar, shialar",
+      "To’rta: bobiylar, azrakiylar, ahli sunna, qadariylar"
+    ],
+    "correct": "Uchta: ahli sunna, shialik, xorijiylik"
+  },
+  {
+    "id": 399,
+    "section": 8,
+    "question": "Bitta: ahli sunna val jamoa",
+    "options": [
+      "Shariatda bajarilishi lozim bo’lgan amallardan biri bo’lgan Vojib - nima?",
+      "farzdan keyin turadigan zarur amallar",
+      "nihoyatda majburiy hisoblangan xatti-harakatlar",
+      "bajarilishi lozim va savobli amallar"
+    ],
+    "correct": "farzdan keyin turadigan zarur amallar"
+  },
+  {
+    "id": 400,
+    "section": 8,
+    "question": "taqiqlanmagan, ma’qullanmagan xatti-harakatlardir",
+    "options": [
+      "Barcha musulmonlar uchun amal qilish lozim bo’lgan axloqiy va huquqiy amallar tizimi...",
+      "shariat",
+      "mandub",
+      "mubox"
+    ],
+    "correct": "shariat"
+  },
+  {
+    "id": 401,
+    "section": 9,
+    "question": "vojib",
+    "options": [
+      "Islomdagi asosiy mazhablar",
+      "Hanafiya, Xanbaliya,Shofeiya,Molikiya",
+      "Hanafiya, Jafariya, Ismoiliya, Imomiya",
+      "Shofeiya, Kaysoniya, Vaxdoniya, Chishtiya"
+    ],
+    "correct": "Hanafiya, Xanbaliya,Shofeiya,Molikiya"
+  },
+  {
+    "id": 402,
+    "section": 9,
+    "question": "Hanbaliya, Xainshoshiya, Jafariya, Ibodi",
+    "options": [
+      "Tasavvuf ilmining sultoni, islom dini sofligi yo’lida xizmat qilgan buyuk bobokalonimiz Bahouddin Naqshbandning 675 yillik yubileyi qachon nishonlandi?",
+      "1993 yil 16-18 sentyabr kunlari",
+      "1993 yil 23-24 oktyabr kunlari",
+      "2000 yil 16 noyabr kuni"
+    ],
+    "correct": "1993 yil 16-18 sentyabr kunlari"
+  },
+  {
+    "id": 403,
+    "section": 9,
+    "question": "1992 yil oktyabr oyi",
+    "options": [
+      "Islom huquqshunosligining ulkan namoyandasi, Burhonuddin Marg’inoniy tavalludining 910 yilligi mamlakatimizda qachon keng nishonlandi?",
+      "2000 yil",
+      "2001 yil",
+      "1999 yil"
+    ],
+    "correct": "2000 yil"
+  },
+  {
+    "id": 404,
+    "section": 9,
+    "question": "2002 yil",
+    "options": [
+      "1221 yilda mo’g’ul bosqinchilariga qarshi kurashda vafot etgan tasavvuf ilmining sultoni...",
+      "Najmiddin Kubro",
+      "Ahmad Yassaviy",
+      "Yusuf Hamadoniy"
+    ],
+    "correct": "Najmiddin Kubro"
+  },
+  {
+    "id": 405,
+    "section": 9,
+    "question": "Sayf ad-Din Boxarziy",
+    "options": [
+      "Zikrning ovoz chiqarmasdan “hufiya” ijro qilish usulini keng qo’llagan tasavvuf namoyandasi...",
+      "Najmiddin Kubro",
+      "Sayf ad-Din Boxarziy",
+      "Ahmad Yassaviy"
+    ],
+    "correct": "Najmiddin Kubro"
+  },
+  {
+    "id": 406,
+    "section": 9,
+    "question": "Yusuf Hamadoniy",
+    "options": [
+      "“Ahli sunna val-jamoa” tarkibiga kiruvchi fikhiy mazhablardan qaysi biri O’zbekiston hududida keng tarqalgan?",
+      "Hanafiy mazhabi",
+      "Molikiy mazhabi",
+      "Shofe’iy mazhabi"
+    ],
+    "correct": "Hanafiy mazhabi"
+  },
+  {
+    "id": 407,
+    "section": 9,
+    "question": "Hanbaliy mazhabi",
+    "options": [
+      "Mistisizm, mistika so’zlarining lug’aviy ma’nosi…",
+      "yunon tilida yashirin, sirli",
+      "arabcha – bog’, bo’ston",
+      "yunon tilida yonidan o’tish"
+    ],
+    "correct": "yunon tilida yashirin, sirli"
+  },
+  {
+    "id": 408,
+    "section": 9,
+    "question": "yunoncha yakka, yagona, tabiat",
+    "options": [
+      "“Al jome’ -as sahih”, “al Adab - al Mufrad” qaysi allomaning asari hisoblanadi?",
+      "Imom al - Buxoriy",
+      "Al - Xorazmiy",
+      "At - Termiziy"
+    ],
+    "correct": "Imom al - Buxoriy"
+  },
+  {
+    "id": 409,
+    "section": 9,
+    "question": "Abu Ali Ibn Sino",
+    "options": [
+      "Movarounnahrlik mashhur fiqxshunos olimlardan kimlarni bilasiz?",
+      "Burhoniddin Marg’iloniy, Hakim Termiziy",
+      "Abu Xafs Buxoriy, Burhoniddin Marg’iloniy",
+      "Abu Hamid Gazzoliy, Abu Ja’bar Tabariy"
+    ],
+    "correct": "Burhoniddin Marg’iloniy, Hakim Termiziy"
+  },
+  {
+    "id": 410,
+    "section": 9,
+    "question": "Ismoil Buxoriy, Yusuf Hamodoniy",
+    "options": [
+      "«Omonatga xiyonat qilmoqlik, yolg’on so’zlash, so’zda turmaslik, kek saqlashlik,",
+      "munofiqlikning alomatlaridir», - ushbu hadisi sharif kimga tegishli?",
+      "Imom al- Buxoriyga",
+      "at- Termiziyga"
+    ],
+    "correct": "Imom al- Buxoriyga"
+  },
+  {
+    "id": 411,
+    "section": 9,
+    "question": "Ibn Mojjaga",
+    "options": [
+      "Abu Mansur al-Motrudiyga",
+      "Markaziy Osiyoda aqidaparastlarning keskin xurujlari qaysi asrda yuz berdi?",
+      "XX asr boshlarida XX asr oxirida",
+      "XIX asr boshlarida"
+    ],
+    "correct": "XX asr boshlarida XX asr oxirida"
+  },
+  {
+    "id": 412,
+    "section": 9,
+    "question": "XVIII asr o’rtalarida",
+    "options": [
+      "XVII asr oxirlarida",
+      "Akromiylar guruhi qachon va qayerda tashkil topgan?",
+      "Andijon 1996-1997 yillarda",
+      "Namangan 1991-1992 yillarda"
+    ],
+    "correct": "Andijon 1996-1997 yillarda"
+  },
+  {
+    "id": 413,
+    "section": 9,
+    "question": "Toshkent 2000-2001 yillarda",
+    "options": [
+      "Andijon 2002-2005 yillarda",
+      "Vahhobiylikning jihod nazariyasi…",
+      "urush e’lon qilish",
+      "oxirat haqida qayg’urish"
+    ],
+    "correct": "urush e’lon qilish"
+  },
+  {
+    "id": 414,
+    "section": 9,
+    "question": "sulh masalasi",
+    "options": [
+      "iymonga yo’l",
+      "Fundamentalizm tushunchasining mazmuni…",
+      "ma’lum din vujudga kelgan ilk davrga qaytish",
+      "ashaddiy mutaassiblik"
+    ],
+    "correct": "ma’lum din vujudga kelgan ilk davrga qaytish"
+  },
+  {
+    "id": 415,
+    "section": 9,
+    "question": "konstitusiyaviy tuzum barqarorligi",
+    "options": [
+      "etnik jihatdan nasl-nasabni izlashga intilish",
+      "Konfessiyalar o’rtasida nizo chiqmasligi uchun davlat qanday tadbirlarni qo’llaydi?",
+      "Ular konstitusiya oldida huquq va majburiyat yuzasidan ekanligiga amal qiladi.",
+      "Konfessiyalarni bir-biridan ustun qo’yadi"
+    ],
+    "correct": "Ular konstitusiya oldida huquq va majburiyat yuzasidan ekanligiga amal qiladi."
+  },
+  {
+    "id": 416,
+    "section": 9,
+    "question": "Dinning tarbiyaviy rolidan foydalanadi",
+    "options": [
+      "Diniy tashkilotlar mulklariga aralashmaydi",
+      "“Hizbut-tahrir” dasturining asosiy maqsadi.",
+      "Islom davlatini tuzish",
+      "Millatni qo’lga olish"
+    ],
+    "correct": "Islom davlatini tuzish"
+  },
+  {
+    "id": 417,
+    "section": 9,
+    "question": "Iymonga yo’l tutish",
+    "options": [
+      "Yoshlarni tanlash",
+      "Akromiylar siyosiy hokimyatga erishuvni necha bosqichda belgilaydi?",
+      "5 bosqich",
+      "2 bosqich"
+    ],
+    "correct": "5 bosqich"
+  },
+  {
+    "id": 418,
+    "section": 9,
+    "question": "7 bosqich",
+    "options": [
+      "4 bosqich",
+      "Quyidagi qaysi davlatda hozirgi kunda diniy fundamentalizm keng tarqalgan?",
+      "Afg’oniston",
+      "Turkiya"
+    ],
+    "correct": "Afg’oniston"
+  },
+  {
+    "id": 419,
+    "section": 9,
+    "question": "Hindiston",
+    "options": [
+      "Pokiston",
+      "Vijdon erkinligi mohiyati nima?",
+      "Insonning o’z dunyoqarash mavqyeini, shu jumladan dinga munosabatini ham erkin tanlashi.",
+      "Aqlning diniy qoidalarni erkin tanqidiy kirib chiqishi va atrof olamni dinga bog’liq bo’lmagan holda o’rganish."
+    ],
+    "correct": "Insonning o’z dunyoqarash mavqyeini, shu jumladan dinga munosabatini ham erkin tanlashi."
+  },
+  {
+    "id": 420,
+    "section": 9,
+    "question": "Diniy normalarga muvofiq diniy talablarni amalga oshiruvchi individ yoki go’ruhning birgalikdagi harakati.",
+    "options": [
+      "Tinchlikni passiv targ’ib qilishga va urushlarni qoralashga asoslangan burjua liberal siyosiy oqimining diniy turi.",
+      "Qaysi asrda vahhobiylik oqimi vujudga kelgan?",
+      "XVIII asrda",
+      "XVII asrda"
+    ],
+    "correct": "XVIII asrda"
+  },
+  {
+    "id": 421,
+    "section": 9,
+    "question": "XIX asrda",
+    "options": [
+      "XX asrda",
+      "Vahhobiylik mafkurasi asosidagi “Musulmon birodarlari” tashkiloti qayerda shakllandi?",
+      "“Alloh - bizning idealizmiz, payg’ambar - yo’lboshchimiz, jihod -maqsadimizga erishish vositasi, Alloh yo’lida shohid bo’lish muqaddas tilagimiz”- shiori bilan Misrda;",
+      "“Abxosh” nomi bilan Livanda;"
+    ],
+    "correct": "“Alloh - bizning idealizmiz, payg’ambar - yo’lboshchimiz, jihod -maqsadimizga erishish vositasi, Alloh yo’lida shohid bo’lish muqaddas tilagimiz”- shiori bilan Misrda;"
+  },
+  {
+    "id": 422,
+    "section": 9,
+    "question": "“Dorul Arkam” nomi bilan Malayziyada;",
+    "options": [
+      "“Har bir yangilik zalolatdir” shiori bilan BAAda.",
+      "Jahondagi qaysi davlatlar ekstremizm va terrorizmdan yaxshi himoyalangan ?",
+      "Jahondagi hyech bir davlat himoyalanmagan",
+      "Yevropa davlatlari"
+    ],
+    "correct": "Jahondagi hyech bir davlat himoyalanmagan"
+  },
+  {
+    "id": 423,
+    "section": 9,
+    "question": "Amerika va Angliya davlatlari",
+    "options": [
+      "Markaziy Osiyodagi davlatlari",
+      "Missionerlik harakati nima?",
+      "hamma javoblar to’g’ri",
+      "o’zga din vakillarini o’z diniga og’dirish harakati"
+    ],
+    "correct": "hamma javoblar to’g’ri"
+  },
+  {
+    "id": 424,
+    "section": 9,
+    "question": "dinsizlikni targ’ib qilish",
+    "options": [
+      "kosmopolitizm va vatansizlikni targ’ib qilish",
+      "Xalqimizning tarixiy, ma’naviy va madaniy boyliklarini asrash Konstitusiyamizning qaysi moddasida ko’rsatilgan?",
+      "49 - modda",
+      "18 - modda"
+    ],
+    "correct": "49 - modda"
+  },
+  {
+    "id": 425,
+    "section": 9,
+    "question": "38 - modda",
+    "options": [
+      "50 - modda",
+      "Diniy ekstremizm va fundamentalizmga qarshi kurashda tuzilgan uchlik Ittifoqni aniqlang?",
+      "O’zbekiston, Rossiya, Tojikiston.",
+      "O’zbekiston, Tojikiston, Qirg’iziston."
+    ],
+    "correct": "O’zbekiston, Rossiya, Tojikiston."
+  },
+  {
+    "id": 426,
+    "section": 9,
+    "question": "O’zbekiston, Qozog’iston, Qirg’iziston.",
+    "options": [
+      "O’zbekiston, Qirg’iziston, Rossiya",
+      "“Vijdon erkinligi va diniy tashkilotlar to’g’risidagi” qonunning yangi tahriri necha moddadan iborat va qachondan e’tiboran amalga kiritilgan?",
+      "23 moddadan, e’lon qilingan kundan boshlab",
+      "33 moddadan, 1998yil 1 sentyabrdan"
+    ],
+    "correct": "23 moddadan, e’lon qilingan kundan boshlab"
+  },
+  {
+    "id": 427,
+    "section": 9,
+    "question": "44 moddadan, 1998 yil 30 apreldan",
+    "options": [
+      "25 moddadan, e’lon qilingan kundan",
+      "Vijdon erkinligi nima?",
+      "fuqarolarning dinga e’tiqod qilish yoki e’tiqod qilmaslikni o’zlari mustaqil hal qilish huquqi;",
+      "fuqarolarning albatta biron bir jahon diniga e’tiqod qilish zarurligi;"
+    ],
+    "correct": "fuqarolarning dinga e’tiqod qilish yoki e’tiqod qilmaslikni o’zlari mustaqil hal qilish huquqi;"
+  },
+  {
+    "id": 428,
+    "section": 9,
+    "question": "kishilarning o’z milliy diniga etiqod qilish huquqi;",
+    "options": [
+      "fuqarolarning dinga ishonmasligi va unga qarshi tashviqot olib borish huquqi.",
+      "O’zbekistondagi terroristik guruhlar xuruji qachon qachon sodir bo’ldi?",
+      "1999 yil fevral 2000 yil yoz oylarda",
+      "1998 yil fevral 2002 yil sentyabr"
+    ],
+    "correct": "1999 yil fevral 2000 yil yoz oylarda"
+  },
+  {
+    "id": 429,
+    "section": 9,
+    "question": "2000 yil fevral 2001 yil yoz oylarida",
+    "options": [
+      "2001 yil dekabr 2002 yil yoz oylarida",
+      "“Missionerlik” so’zining ma’nosini nimani anglatadi?",
+      "bir dinga e’tiqod qiluvchi halqlar orasida boshqa bir dinni targ’ib qilish",
+      "boshqa dinga bo’ysunish, taslim bo’lish"
+    ],
+    "correct": "bir dinga e’tiqod qiluvchi halqlar orasida boshqa bir dinni targ’ib qilish"
+  },
+  {
+    "id": 430,
+    "section": 9,
+    "question": "bir din vakilini boshqa dinga kiritish",
+    "options": [
+      "o’z diniy e’tiqodini boshqa dindan ustun qo’yish",
+      "“Prozelitizm” so’zining ma’nosi?",
+      "bir din vakilini boshqa dinga olib kirish",
+      "boshqa diniy e’tiqodni targ’ib qilish"
+    ],
+    "correct": "bir din vakilini boshqa dinga olib kirish"
+  },
+  {
+    "id": 431,
+    "section": 9,
+    "question": "dinlar aro targ’ibot olib borish",
+    "options": [
+      "jamiyatda beqarorlikni keltirib chiqarish",
+      "Vijdon erkinligining kafolatlari nimalardan iborat?",
+      "Barcha javoblar to’g’ri",
+      "Dinlarning va diniy tashkilotlarning davlatdan ajratilganligi"
+    ],
+    "correct": "Barcha javoblar to’g’ri"
+  },
+  {
+    "id": 432,
+    "section": 9,
+    "question": "Ta’lim tizimi o’quv dasturlarida diniy fanlar kiritilishiga yo’l qo’yilmasligi",
+    "options": [
+      "Dinlarning diniy ehtiyojlarini qondirish uchun zarur bo’lgan muayyan sharoitlarning yaratib berilganligi",
+      "“Vijdon erkinligi” qoidalarini buzganda qanday jazo beriladi.",
+      "Jinoyat Kodeksining 145 moddasiga ko’ra, eng kam ish haqining 75-100 baravarigacha jarima solinadi yoxud 6 oygacha qamoq, 3 yildan 5 yilgacha ozodlikdan mahrum etiladi",
+      "jarima solinadi"
+    ],
+    "correct": "Jinoyat Kodeksining 145 moddasiga ko’ra, eng kam ish haqining 75-100 baravarigacha jarima solinadi yoxud 6 oygacha qamoq, 3 yildan 5 yilgacha ozodlikdan mahrum etiladi"
+  },
+  {
+    "id": 433,
+    "section": 9,
+    "question": "egallab turgan lavozimidan chetlashtirish",
+    "options": [
+      "O’zbekiston Respublikasi fuqaroligidan vaqtinchalik mahrum etiladi",
+      "Dinni davlatdan ajratilganligi qaysi hujjatlarda qayd etilgan?",
+      "O’zbekiston Respublikasining Konstitusiyasi, “Vijdon erkinligi va diniy tashkilotlar to’g’risida”gi qonunda",
+      "Jinoyat huquqi, Jamoat Tashkilotlari haqidagi qonunlarda"
+    ],
+    "correct": "O’zbekiston Respublikasining Konstitusiyasi, “Vijdon erkinligi va diniy tashkilotlar to’g’risida”gi qonunda"
+  },
+  {
+    "id": 434,
+    "section": 9,
+    "question": "O’zbekiston Respublikasining Konstitusiyasi, Inson huquqlari bo’yicha Xalqaro Paktda",
+    "options": [
+      "Barchasi noto’g’ri",
+      "Ateizm nima?",
+      "xudoga va dinga ishonishni inkor etuvchi ilmiy qarashlar tizimi",
+      "xudoga ishonmaslik"
+    ],
+    "correct": "xudoga va dinga ishonishni inkor etuvchi ilmiy qarashlar tizimi"
+  },
+  {
+    "id": 435,
+    "section": 9,
+    "question": "xudoni inkor etish",
+    "options": [
+      "dinni ta’qib qilish",
+      "O’zbekiston Respublikasining fuqarosi necha yoshda diniy jamiyatga a’zo bo’lishi mumkin?",
+      "18 yosh",
+      "16 yosh"
+    ],
+    "correct": "18 yosh"
+  },
+  {
+    "id": 436,
+    "section": 9,
+    "question": "14 yosh",
+    "options": [
+      "25 yosh",
+      "Ma’naviy tahdid nima?",
+      "insonning o’zligi va kelajagiga tahdid",
+      "ijtimoiy - siyosiy xuruj"
+    ],
+    "correct": "insonning o’zligi va kelajagiga tahdid"
+  },
+  {
+    "id": 437,
+    "section": 9,
+    "question": "iqtisodiy va diniy xuruj",
+    "options": [
+      "xalqaro miqyosdagi xuruj",
+      "YuNESKOning “Bag’rikenglik tamoyillari Deklarasiya”ni qachon qabul qilingan?",
+      "1995 y 16 noyabr",
+      "1948 y 10 dekabr"
+    ],
+    "correct": "1995 y 16 noyabr"
+  },
+  {
+    "id": 438,
+    "section": 9,
+    "question": "1966 y 16 dekabr",
+    "options": [
+      "2000 y 13 - 15 sentyabr",
+      "Sharqda islom dunyosida fanatizmning nomlanishi",
+      "mutaassiblik",
+      "mushrikiylik"
+    ],
+    "correct": "mutaassiblik"
+  },
+  {
+    "id": 439,
+    "section": 9,
+    "question": "mutazilliylik",
+    "options": [
+      "mutakallimlik",
+      "Mamlakatimizning qaysi qonuniy hujjatida Ro’za va Qurbon hayitlari dam olish kunlari ekanligi belgilab qo’yilgan?",
+      "O’zbekiston Respublikasi Prezidentining farmonlari",
+      "O’zbekiston Respublikasi ning Konstitusiyasi"
+    ],
+    "correct": "O’zbekiston Respublikasi Prezidentining farmonlari"
+  },
+  {
+    "id": 440,
+    "section": 9,
+    "question": "O’zbekiston Respublikasining “Vijdon erkinligi va diniy tashkilotlar to’g’risida”gi",
+    "options": [
+      "qonunida",
+      "O’zbekiston Respublikasining “Mehnat kodeksi”da",
+      "Diniy tashkilotlar qaysi idoralar tomonidan ro’yxatga olinadi?",
+      "Adliya Vazirligi"
+    ],
+    "correct": "Adliya Vazirligi"
+  },
+  {
+    "id": 441,
+    "section": 9,
+    "question": "O’zbekiston musulmonlari idorasi",
+    "options": [
+      "Vazirlar Mahkamasi",
+      "diniy ishlar idorasi",
+      "“Terror” so’zining lug’aviy ma’nosi?",
+      "Qo’rqitish va dahshatga solish"
+    ],
+    "correct": "Qo’rqitish va dahshatga solish"
+  },
+  {
+    "id": 442,
+    "section": 9,
+    "question": "Qo’poruvchilik va qotillik",
+    "options": [
+      "Kuch ishlatish yo’li bilan odam o’ldirish, jismoniy yo’q qilish",
+      "Yo’ldan ozdirish",
+      "G’oyaviy bo’shliq nima?",
+      "Eski mafkura inkor etilib, kelajakka daxldor qadriyatlar, tushuncha va tasavvurlarni to’liq anglab yetmaslik oqibatida odamlarning qalbi va ongida vujudga keladigan bo’shliq"
+    ],
+    "correct": "Eski mafkura inkor etilib, kelajakka daxldor qadriyatlar, tushuncha va tasavvurlarni to’liq anglab yetmaslik oqibatida odamlarning qalbi va ongida vujudga keladigan bo’shliq"
+  },
+  {
+    "id": 443,
+    "section": 9,
+    "question": "Yangi tuzumga tegishli g’oyaning yo’qligi",
+    "options": [
+      "Eski hukmron mafkura halokatga uchrab, u bilan bog’liq tushunchalarning qadrsizlanishi",
+      "Boshqa mafkurani tan olmaslik, yakka hokimlik, “yo’lboshchi sinf” mafkurasining hukmronligi",
+      "Tasavvuf ilmining yirik namoyondasi bo’lgan Xoja Ahmad Yassaviy yili deb, qachon e’lon qilindi?",
+      "1993 yil"
+    ],
+    "correct": "1993 yil"
+  },
+  {
+    "id": 444,
+    "section": 9,
+    "question": "1994 yil",
+    "options": [
+      "1992 yil",
+      "1995 yil",
+      "O’zbekiston Respublikasi Prezidenti farmoni bilan Toshkent isloi universiteti qaysi yilda ochildi?",
+      "1999 yil"
+    ],
+    "correct": "1999 yil"
+  },
+  {
+    "id": 445,
+    "section": 9,
+    "question": "1998 yil",
+    "options": [
+      "2000 yil",
+      "1997 yil",
+      "Zardushtiylik dinida imon nimalarga asoalanadi?",
+      "fikrningsofligi, so’z sobitligi, amallarning insoniyligi"
+    ],
+    "correct": "fikrningsofligi, so’z sobitligi, amallarning insoniyligi"
+  },
+  {
+    "id": 446,
+    "section": 9,
+    "question": "halol mehnatga, bilimga, toza-pokizalikka",
+    "options": [
+      "aqlga, fikrning sofligiga, yolg’on so’zlamaslikka",
+      "amallarning insoniyligi, aqlga, fikrning sofligiga",
+      "Dinni o’rganishning ilmiy asoslarini ko’rsating?",
+      "Obyektivlik, tarixiylik, mantiqiylik, dialetik uslubda"
+    ],
+    "correct": "Obyektivlik, tarixiylik, mantiqiylik, dialetik uslubda"
+  },
+  {
+    "id": 447,
+    "section": 9,
+    "question": "To’g’rilik, haqqoniylik, rostlik, tarixiylik uslubida",
+    "options": [
+      "Bog’liklik, zamonaviylik, dialetik uslubda",
+      "Zamonaviylik, mantiqiylik, haqqoniylik uslubida",
+      "Dinga Abu Nasr Forobiyning bahosi bu...",
+      "din voqyelikni tasvir va ramziy tasavvurlarda o’rganadi"
+    ],
+    "correct": "din voqyelikni tasvir va ramziy tasavvurlarda o’rganadi"
+  },
+  {
+    "id": 448,
+    "section": 9,
+    "question": "din odamlarni to’g’ri yo’ldan borishga o’rgatadi",
+    "options": [
+      "din axloqiy progressiv asoslashni o’rganadi",
+      "dinni inson tarixi sifatida olib o’rganadi",
+      "Abu Rayhon Beruniyning fikricha...",
+      "diniy bilim isbotsiz e’tiqodga asoslanadi"
+    ],
+    "correct": "diniy bilim isbotsiz e’tiqodga asoslanadi"
+  },
+  {
+    "id": 449,
+    "section": 9,
+    "question": "iniy bilim isbotli e’tiqodga suyanadi",
+    "options": [
+      "diniy bilim iymon ilmiga bog’langan",
+      "diniy bilim ruhiy axloqqa asoslanadi",
+      "Diniy birlikning asosiy belgilarini ko’rsating?",
+      "Diniy e’tiqod, diniy marosim, diniy mansublik, vazifalar birligi"
+    ],
+    "correct": "Diniy e’tiqod, diniy marosim, diniy mansublik, vazifalar birligi"
+  },
+  {
+    "id": 450,
+    "section": 9,
+    "question": "Diniy kayfiyat, ezgu-niyat,ezgu so’z, tashkilotlar birligi",
+    "options": [
+      "Diniy soflik, harakatlar, ibodatlar, mansublik birligi",
+      "Diniy qoida, diniy axloq, diniy fikr, harakat birligi",
+      "Dinshunoslikda sinkretizm bu...",
+      "Biror narsa, hodisaning dastlabki, bir-biridan ajralmagan holati"
+    ],
+    "correct": "Biror narsa, hodisaning dastlabki, bir-biridan ajralmagan holati"
+  },
+  {
+    "id": 451,
+    "section": 10,
+    "question": "Voqyelikni anglashda afsonaviylikni birinchi o’ringa qo’yish",
+    "options": [
+      "Devlar va farishtalar orasida abadiy kurash",
+      "Manbalarning umumiyligi, asosligi, qadimiyligi",
+      "Sharq dinlariga xos xususiyatlarni aniqlang?",
+      "Davlat rahbarlarini ulug’lab, xudo darajasiga ko’tarish"
+    ],
+    "correct": "Davlat rahbarlarini ulug’lab, xudo darajasiga ko’tarish"
+  },
+  {
+    "id": 452,
+    "section": 10,
+    "question": "Haqiqatni noziklik bilan aholiga tushuntirish",
+    "options": [
+      "Birlashtiruvchilik va turg’unlik holatini himoya qilish",
+      "Savdo-sotiq ishlarini diniy qoidalarga kiritish",
+      "Imom al-Buxoriy (810-870) to’plagan sahiyh hadislarining soni nechta?",
+      "7275 ta"
+    ],
+    "correct": "7275 ta"
+  },
+  {
+    "id": 453,
+    "section": 10,
+    "question": "7200 ta",
+    "options": [
+      "7280 ta",
+      "7285 ta",
+      "Diniy bag’rikenglik bu…",
+      "Barcha dinlarga sabr-toqat, hurmat bilan munosabatda bo’lish"
+    ],
+    "correct": "Barcha dinlarga sabr-toqat, hurmat bilan munosabatda bo’lish"
+  },
+  {
+    "id": 454,
+    "section": 10,
+    "question": "Diniy hamkorlik barcha muammoni yechadi",
+    "options": [
+      "Hamma diniy qoidalar asosli degani",
+      "Dunyoviy haqiqatlarga amal qilish",
+      "O’zbekiston Respublikasi Prezidentining 1991 yil 20 iyunda qaysi farmoni e’lonqilindi?",
+      "Diniy bayram - Qurbon hayitini dam olish kuni deb, e’lon qilish to’g’risida"
+    ],
+    "correct": "Diniy bayram - Qurbon hayitini dam olish kuni deb, e’lon qilish to’g’risida"
+  },
+  {
+    "id": 455,
+    "section": 10,
+    "question": "Ro’za hayitini dam olish kuni deb, e’lon qilish to’g’risida",
+    "options": [
+      "Navro’z bayramini ommaviy ravishda nishonlash to’g’risida",
+      "To’ylarni tartibga solish to’g’risida",
+      "O’zbekiston Respublikasi Prezidentining 1992 yil 27 martda qaysi farmoni e’lon qilindi?",
+      "Ro’za hayitini dam olish kuni deb, e’lon qilish to’g’risida",
+      "Navro’z bayramini ommaviy ravishda nishonlash to’g’risida"
+    ],
+    "correct": "Navro’z bayramini ommaviy ravishda nishonlash to’g’risida"
+  },
+  {
+    "id": 456,
+    "section": 10,
+    "question": "To’ylarni tartibga solish to’g’risida",
+    "options": [
+      "Diniy bayram - Qurbon hayitini dam olish kuni deb, e’lon qilish to’g’risida",
+      "“Vijdon erkinligi va diniy tashkilotlar to’g’risida”gi qonunining (yangi tahriri) qachon qabul qilindi?",
+      "1998 yil 1 may",
+      "1997 yil 10 sentyabr"
+    ],
+    "correct": "1998 yil 1 may"
+  },
+  {
+    "id": 457,
+    "section": 10,
+    "question": "1996 yil 8 mart",
+    "options": [
+      "1999 yil 9 aprel",
+      "2001 yil 11 sentyabrda...",
+      "AQShda terroristik harakatlar ro’y berdi",
+      "Toshkentda terroristik harakatlar ro’y berdi"
+    ],
+    "correct": "AQShda terroristik harakatlar ro’y berdi"
+  },
+  {
+    "id": 458,
+    "section": 10,
+    "question": "Namanganda terroristik harakatlar ro’y berdi",
+    "options": [
+      "Surxondaryoda terroristik harakatlar ro’y berdi",
+      "Diniy ekstremistik tashkilotlarning asosiy maqsadi...",
+      "Hokiyatni egallab olish, xalifalikni tiklash",
+      "Osoyishta davlatni murakkab inqirozga olib borish"
+    ],
+    "correct": "Hokiyatni egallab olish, xalifalikni tiklash"
+  },
+  {
+    "id": 459,
+    "section": 10,
+    "question": "Jamiyat tabiatdagi qiyinchiliklardan o’z maqsadida foydalanish",
+    "options": [
+      "Yoshlarni vatanparvarlik ruhida tarbiyalash",
+      "Islom ekstremizmi nima?",
+      "Islom g’oyalaridan bosqinchilik yo’lida foydalanish",
+      "Haqiqat uchun o’zini qurbon qilish"
+    ],
+    "correct": "Islom g’oyalaridan bosqinchilik yo’lida foydalanish"
+  },
+  {
+    "id": 460,
+    "section": 10,
+    "question": "Farovon turmush uchun jang olib borishga chaqirish",
+    "options": [
+      "Vatanparvarlikni targ’ib qilish",
+      "Islom fundamentalizmi nima?",
+      "“Islomiy taraqqiyot” yo’lini joriy etish va “Sof islom” prinsiplariga asoslanish",
+      "To’g’ri fikrlashni talab qilish"
+    ],
+    "correct": "“Islomiy taraqqiyot” yo’lini joriy etish va “Sof islom” prinsiplariga asoslanish"
+  },
+  {
+    "id": 461,
+    "section": 10,
+    "question": "Taraqqiyot uchun kurash",
+    "options": [
+      "Diniy ruhdagi siyosiy partiyalarni tuzish",
+      "“Mendan keyin xalifalik o’ttiz yil davom etsin” – degan so’zlar kimga tegishli?",
+      "Muhammad (a.v.s.)",
+      "Iso payg’ambarga"
+    ],
+    "correct": "Muhammad (a.v.s.)"
+  },
+  {
+    "id": 462,
+    "section": 10,
+    "question": "Muso alayhissaloga",
+    "options": [
+      "Xalifa aliga",
+      "Xinduiylik va konfusiychilik ta’limotiga ko’ra qaysi dinga kiradi.",
+      "Politeistik",
+      "Monoteistik."
+    ],
+    "correct": "Politeistik"
+  },
+  {
+    "id": 463,
+    "section": 10,
+    "question": "Animistik.",
+    "options": [
+      "Urug’-qabilachilik.",
+      "Buddaviylikning asosiy qoidalari nimada bayon etilgan?",
+      "“To’rt oliy haqiqat”da",
+      "“Sharq nazariyasi”da."
+    ],
+    "correct": "“To’rt oliy haqiqat”da"
+  },
+  {
+    "id": 464,
+    "section": 10,
+    "question": "“Bundaxishin” da",
+    "options": [
+      "“Tansar xatlari”da",
+      "Iso nomiga qo’shiluvchi Masih so’zining ma’nosi nima?",
+      "Iloxiy, muqaddas.",
+      "Silangan, siylangan."
+    ],
+    "correct": "“Tansar xatlari”da"
+  },
+  {
+    "id": 465,
+    "section": 10,
+    "question": "Muqaddas xudo.",
+    "options": [
+      "Xoloskor, ilohiy.",
+      "Protestantizm oqimi qayerda vujudga keldi?",
+      "Germaniyada.",
+      "Angliyada."
+    ],
+    "correct": "Xoloskor, ilohiy."
+  },
+  {
+    "id": 466,
+    "section": 10,
+    "question": "Rimda.",
+    "options": [
+      "Daniyada.",
+      "Shariat qonun-qoidalarini o’rganuvchi fan nima deb ataladi?",
+      "Fatx.",
+      "Fatvo.",
+      "Fiqh."
+    ],
+    "correct": "Fiqh."
+  },
+  {
+    "id": 467,
+    "section": 10,
+    "question": "Huquqshunoslik.",
+    "options": [
+      "Bugungi kunda dunyoning nechta mamlakat aholisi islom diniga e’tiqod qiladi?",
+      "170 ta.",
+      "180 ta.",
+      "165ta.",
+      "172 ta."
+    ],
+    "correct": "172 ta."
+  },
+  {
+    "id": 468,
+    "section": 10,
+    "question": "Qur’onda nechta Payg’ambarning ismlari zikr etilgan?",
+    "options": [
+      "5ta.",
+      "28ta.",
+      "mingdan ortiq.",
+      "35ta"
+    ],
+    "correct": "28ta."
+  },
+  {
+    "id": 469,
+    "section": 10,
+    "question": "“Beshak biling, bu dunyo barcha xalqdan o’taro, Ishonmagil molingga, bir kun qo’ldan ketaro” misralarining muallifini toping.",
+    "options": [
+      "Najmiddin Kubro.",
+      "Boxouddin Naqshband.",
+      "Axmad Yassaviy.",
+      "Ubaydullox Axror."
+    ],
+    "correct": "Axmad Yassaviy."
+  },
+  {
+    "id": 470,
+    "section": 10,
+    "question": "“Ilm olish har bir mo’min va muslima uchun farzdir” so’zlari qayerdagi madrasa peshtoqiga yozdirilgan?",
+    "options": [
+      "Samarqanddagi.",
+      "Buxorodagi.",
+      "Toshkentdagi.",
+      "G’ijduvondagi."
+    ],
+    "correct": "Buxorodagi."
+  },
+  {
+    "id": 471,
+    "section": 10,
+    "question": "Tasavvuf ta’limoti inson uchun eng katta yov deb nimani tushunadi.",
+    "options": [
+      "Hur fikrlilikni",
+      "Faqirona hayot kechirishni",
+      "Boy – badavlat bo’lishni",
+      "Nafs balosini"
+    ],
+    "correct": "Nafs balosini"
+  },
+  {
+    "id": 472,
+    "section": 10,
+    "question": "Din jamiyatning ijtimoiy va madaniy hayotida qanday rol o’ynaydi?",
+    "options": [
+      "reaksion rol o’ynaydi",
+      "ijobiy rol o’ynaydi",
+      "oddiy halqni itoatda saqlab turishda asosiy vosita.",
+      "a,b,c javoblar to’g’ri."
+    ],
+    "correct": "ijobiy rol o’ynaydi"
+  },
+  {
+    "id": 473,
+    "section": 10,
+    "question": "Missionerlik nima?",
+    "options": [
+      "boshqa dindagilarni o’z diniga targ’ib qilish faoliyati",
+      "xudoning vakili bo’lish",
+      "Payg’ambar sahobalari bo’lish",
+      "xudosizlik"
+    ],
+    "correct": "boshqa dindagilarni o’z diniga targ’ib qilish faoliyati"
+  },
+  {
+    "id": 474,
+    "section": 10,
+    "question": "Andijonda Naqshbandiylik tariqatiga pirlikka kimlar da’vo qilib chiqqanlar?",
+    "options": [
+      "Ibroxim Mamatqulov va Dukchi eshon",
+      "Zuxriddin eshon va Odilxon Salomov",
+      "Isoqjon Umarov va Zuxriddin eshon",
+      "Do’smuxammad Tursunov va Odilxon Salomov"
+    ],
+    "correct": "Zuxriddin eshon va Odilxon Salomov"
+  },
+  {
+    "id": 475,
+    "section": 10,
+    "question": "Surxondaryodagi tariqatchilikka kim boshchilik qilgan?",
+    "options": [
+      "Do’smuxammad Tursunov",
+      "Isoqjon Umarov",
+      "Ibroxim Mamatqulov",
+      "barcha javoblar to’g’ri"
+    ],
+    "correct": "Do’smuxammad Tursunov"
+  },
+  {
+    "id": 476,
+    "section": 10,
+    "question": "Jizzax viloyatida tarikatchilikning kanday ko’rinish turi kolgan?",
+    "options": [
+      "putraviya",
+      "kodiriya",
+      "nur safariya",
+      "nakishbandiya"
+    ],
+    "correct": "nur safariya"
+  },
+  {
+    "id": 477,
+    "section": 10,
+    "question": "Qoplama tish qo’ygan kishining taxorati mukammal bo’lmaydi deb qaysi “norasmiy imom” fatvo bergan?",
+    "options": [
+      "Ibroxim Mamatqulov",
+      "Isoqjon Umarov",
+      "Dusmuxammad Tursunov",
+      "Safar Kusharov"
+    ],
+    "correct": "Isoqjon Umarov"
+  },
+  {
+    "id": 478,
+    "section": 10,
+    "question": "Pirning tahoratidan qolgan suvni tabarruk deb iste’mol qilishi.",
+    "options": [
+      "Ibroxim eshon muridlari",
+      "Isoqjon eshon muridlari",
+      "Odilxon Qori muridlari",
+      "Zuxriddin eshon muridlari"
+    ],
+    "correct": "Ibroxim eshon muridlari"
+  },
+  {
+    "id": 479,
+    "section": 10,
+    "question": "“Birovga hasad qilishdan saqlaning, chunki olov o’tinni qanday kuydirib tugatsa, hasad ham qilgan savob ishlaringizni xuddi shunday kuydirib tugatadi” degan so’zlar qaysi manbadan olingan?",
+    "options": [
+      "Hadis",
+      "Quroni Karim",
+      "Fozil odamlar shahri",
+      "Siyosatnoma"
+    ],
+    "correct": "Hadis"
+  },
+  {
+    "id": 480,
+    "section": 10,
+    "question": "Ma’lumki, Markaziy Osiyo va Hozirgi O’zbekiston Hududida yashagan xalqlar sunniylikdagi Hanafiya Mazhabiga e’tiqod qilib, bu mazhabning asoschisi “Imomi A’zam” deb nomlangan “Imomi A’zam” so’zi qanday ma’noni anglatadi?",
+    "options": [
+      "Ilmli kishi",
+      "Ulug’ imom",
+      "E’tiqod tayanchi",
+      "Imomlarning afzali"
+    ],
+    "correct": "Ulug’ imom"
+  },
+  {
+    "id": 481,
+    "section": 10,
+    "question": "Bugungi kunda tinchlik – barqarorlikka tahdid solayotgan “fundamentalizm” so’zining lug’aviy ma’nosi qanday ma’noni anglatadi?",
+    "options": [
+      "tayanch",
+      "mohiyat",
+      "asos, poydevor",
+      "tahdid, aqida"
+    ],
+    "correct": "asos, poydevor"
+  },
+  {
+    "id": 482,
+    "section": 10,
+    "question": "Ma’lumki, dunyoda islom aqidaparastligining qator diniy – siyosiy oqimlari mavjud bo’lib, mustaqillikdan so’ng O’zbekistondagi tinchlik barqarorlikka ularning qaysilari tahdid solishga harakat qilishdi?",
+    "options": [
+      "Al – Qoida va Al – Jihad al - Islomiy",
+      "at – Takfir val – Hijra va Abu sayyoor",
+      "Xizbulloh va Lashkari jihod",
+      "Vahhobiylik va Hizbut tahrir"
+    ],
+    "correct": "Vahhobiylik va Hizbut tahrir"
+  },
+  {
+    "id": 483,
+    "section": 10,
+    "question": "Mustaqillikdan so’ng O’zbekistondagi tinchlik – barqarorlikka tahdid solgan, 1953 yilda shayx Taqiyiddin Nabahoniy tomonidan asos solingan diniy – siyosiy partiyani aniqlang?",
+    "options": [
+      "vahhobiylik",
+      "xizbulloh",
+      "Hizbut tahrir",
+      "Al – Qoida"
+    ],
+    "correct": "Hizbut tahrir"
+  },
+  {
+    "id": 484,
+    "section": 10,
+    "question": "Hizbut-tahrir o’zining faoliyat tariqatini necha bosqichda belgilaydi?",
+    "options": [
+      "Besh",
+      "Uch",
+      "Ikki",
+      "bir"
+    ],
+    "correct": "Besh"
+  },
+  {
+    "id": 485,
+    "section": 10,
+    "question": "«Hijob» so’zining ma’nolarini aniqlang.",
+    "options": [
+      "«parda», «satr» va «yopinchiq»",
+      "«parda», «libos»",
+      "«satr» va «yopinchiq»",
+      "«parda» va «yopinchiq»"
+    ],
+    "correct": "«parda», «satr» va «yopinchiq»"
+  },
+  {
+    "id": 486,
+    "section": 10,
+    "question": "Islom Karimov yovuzlik illatiga chalingan odamni qanday baholaydi?",
+    "options": [
+      "Terrorchi",
+      "Millatchi",
+      "Sotqin",
+      "Loqayd"
+    ],
+    "correct": "Sotqin"
+  },
+  {
+    "id": 487,
+    "section": 10,
+    "question": "Loqayd va beparvo odam kimga o’xshatiladi?",
+    "options": [
+      "Hamkasbga",
+      "Do’stga",
+      "Ustozga",
+      "Dushmanga"
+    ],
+    "correct": "Dushmanga"
+  },
+  {
+    "id": 488,
+    "section": 10,
+    "question": "Isoqjon Umarov diniy guruxi qanday nomlanadi?",
+    "options": [
+      "oq sallalilar",
+      "oq kiyimlilar",
+      "qora sallalilar",
+      "barcha javoblar to’g’ri"
+    ],
+    "correct": "qora sallalilar"
+  },
+  {
+    "id": 489,
+    "section": 10,
+    "question": "Missionerlik, prozeltizm faoliyatining oldini olish chora-tadbirlarini olib borishda qanday tamoyilga asoslanish kerak?",
+    "options": [
+      "Keskinlik;",
+      "Bag’rikenlik;",
+      "Fikrga qarshi fikr, g’oyaga qarshi g’oya;",
+      "Murosasizlik."
+    ],
+    "correct": "Fikrga qarshi fikr, g’oyaga qarshi g’oya;"
+  },
+  {
+    "id": 490,
+    "section": 10,
+    "question": ". “Musulmonlarning e’tiqodini tuzatuvchi” degan yuksak sharafga sazavor bo’lgan alloma kim?",
+    "options": [
+      "Imom Moturidiy",
+      "Imom Buxoriy",
+      "Imom Termiziy",
+      "Imom Nasafiy"
+    ],
+    "correct": "Imom Moturidiy"
+  },
+  {
+    "id": 491,
+    "section": 10,
+    "question": "Axmad Yassaviy uyat va or-nomusini yo’qotgan odamni nimaga o’xshatadi?",
+    "options": [
+      "Qushga",
+      "Hayvonga",
+      "Daraxtga",
+      "Texnikaga"
+    ],
+    "correct": "Hayvonga"
+  },
+  {
+    "id": 492,
+    "section": 10,
+    "question": "Islom olamida eng obro’li hisoblangan hadis to’plamlari nomini aniqlang?",
+    "options": [
+      "Al-Jomiy As-Sahih, Sahihi Muslim, Sunnaiy Termiziy, Sunnaiy Mashk, Sunnaiy Abu Dovud, Sunnaiy Nasoniy, Sunnaiy Ibn Majoh",
+      "Sunnaiy Buhoriy, Sunnaiy Mandub, Sunnaiy Muboh",
+      "Sunnaiy Farz. Sunnaiy Muboh, Sunnaiy Ibn Majoh, Sunnaiy Mujam, Sunnaiy SHariat, Sunnaiy Al-Jomiy",
+      "Faqat A va V javoblar to’gri"
+    ],
+    "correct": "Al-Jomiy As-Sahih, Sahihi Muslim, Sunnaiy Termiziy, Sunnaiy Mashk, Sunnaiy Abu Dovud, Sunnaiy Nasoniy, Sunnaiy Ibn Majoh"
+  },
+  {
+    "id": 493,
+    "section": 10,
+    "question": "So’fizm ta`limoti qachon paydo bo’lgan?",
+    "options": [
+      "VIII- IX asrlarda",
+      "VIII asr o’rtalarida",
+      "II asr II yarmida",
+      "X-XI asrlarda"
+    ],
+    "correct": "VIII- IX asrlarda"
+  },
+  {
+    "id": 494,
+    "section": 10,
+    "question": "Tasaffuf ta`limoti qaysi shaharlarda dastlab yoyilgan",
+    "options": [
+      "Domashq, Kufa, Basra, Bog’dod",
+      "Toif, Kufa, Mazokdaron, Bog’dod",
+      "Damashq, Arabiston yarim oroli, Makka",
+      "Saudiya Arabistoni, Madina, Makka, Kufa"
+    ],
+    "correct": "Domashq, Kufa, Basra, Bog’dod"
+  },
+  {
+    "id": 495,
+    "section": 10,
+    "question": "Islom dini qachon paydo bo’lgan?",
+    "options": [
+      "VI asrning ohiri VII asrning boshlarida",
+      "II asrning ohiri VI asrning boshlarida",
+      "VII asrning ohiri VI asrning II yarmida",
+      "VI asrning ohiri VII asrning II yarmida"
+    ],
+    "correct": "VI asrning ohiri VII asrning boshlarida"
+  },
+  {
+    "id": 496,
+    "section": 10,
+    "question": "Alloh tomonidan alohida kitob va shariat berilgan payg’ambarlar, rasullar darajasiga erishganlar bu…",
+    "options": [
+      "Ibrohim, Muso, Iso, Muhammad",
+      "Iso, Muso, Ibrohim",
+      "Iso, Yakub, Muhammad",
+      "Dovud, Ibrohim, Iso"
+    ],
+    "correct": "Ibrohim, Muso, Iso, Muhammad"
+  },
+  {
+    "id": 497,
+    "section": 10,
+    "question": "inning funksiyasi?",
+    "options": [
+      "To’ldiruvchilik, birlashtiruvchilik, o’zaro aloqadorlik, tartibga soluvchilik.",
+      "Ahloqiy, tarbiyaviy, mafkuraviy.",
+      "Tinchlik, do’stlik, tenglik, tabiatni muhofaza qilish.",
+      "Gnosologik, antropologik, teologik, psixologik."
+    ],
+    "correct": "To’ldiruvchilik, birlashtiruvchilik, o’zaro aloqadorlik, tartibga soluvchilik."
+  },
+  {
+    "id": 498,
+    "section": 10,
+    "question": "Musulmonlarning hijriy yil hisobi qachondan boshlangan?",
+    "options": [
+      "Dastlabki musulmonlarning Yasrib (madinaga) ko’chib borishidan",
+      "Muhammad payg’ambarning tug’ilishidan",
+      "Muhammad payg’ambarning payg’ambarlik faoliyati boshlanishidan",
+      "Qur’onning paydo bo’lishidan"
+    ],
+    "correct": "Dastlabki musulmonlarning Yasrib (madinaga) ko’chib borishidan"
+  },
+  {
+    "id": 499,
+    "section": 10,
+    "question": "Xristianlikning asosiy oqimlari qaysi oqimlar?",
+    "options": [
+      "Katolizm, provoslaviya, protestantizm.",
+      "Baptizm, provoslaviya, fetishizm.",
+      "Lyuteranlik, provoslaviya, katolisizm.",
+      "Iudizm, sintoizm, shamanizm."
+    ],
+    "correct": "Katolizm, provoslaviya, protestantizm."
+  },
+  {
+    "id": 500,
+    "section": 10,
+    "question": "“Avesto” – yozuvi va matnini o’qib, tahlil qilgan olimlar?",
+    "options": [
+      "Dyuperon va M. Boys",
+      "Grotefond va Roulinson",
+      "Bertels va V.Struve",
+      "V. Livshis va A. Stoblin – kamenskiy"
+    ],
+    "correct": "Dyuperon va M. Boys"
+  },
+  {
+    "id": 501,
+    "section": 11,
+    "question": "Yahudiylarning gunohlardan poklanish bayrami bu..?",
+    "options": [
+      "gyum-kipur",
+      "rosh-ashona",
+      "purim(Qur’a)",
+      "pasxa"
+    ],
+    "correct": "gyum-kipur"
+  },
+  {
+    "id": 502,
+    "section": 11,
+    "question": "Hadis necha xil?",
+    "options": [
+      "Al-hadis Al-qudsiy, al-xadis an - Nabaviy",
+      "Al-hadis as-Sahiy al-hadid an-Muhammadiy",
+      "As-Sahih as-Sihta, Sahihiy Buhoriy",
+      "sahihi Muslim,Al-Jomiy"
+    ],
+    "correct": "Al-hadis Al-qudsiy, al-xadis an - Nabaviy"
+  },
+  {
+    "id": 503,
+    "section": 11,
+    "question": "Konfutsiychilik manbasi bu..?",
+    "options": [
+      "Lung yuy",
+      "Jeng yuy",
+      "Tjyu yuy",
+      "Lao szu"
+    ],
+    "correct": "Lung yuy"
+  },
+  {
+    "id": 504,
+    "section": 11,
+    "question": "«Hidoya» («To’gri yo’l») asari kimning qalamiga mansub?",
+    "options": [
+      "Bahouddin Marg’inoniy;",
+      "Muso Xorazmiy;",
+      "Usmon Nosir;",
+      "Ishoqxon Ibrat."
+    ],
+    "correct": "Bahouddin Marg’inoniy;"
+  },
+  {
+    "id": 505,
+    "section": 11,
+    "question": "Ta'lim tarbiya, axloq-odobga oid hadislar majmuasi bo’lmish «Sunnan» kitobining muallifi kim?",
+    "options": [
+      "Az Zamaxshariy;",
+      "Al Farg’oniy;",
+      "Al Buxoriy;",
+      "At Tyermiziy."
+    ],
+    "correct": "At Tyermiziy."
+  },
+  {
+    "id": 506,
+    "section": 11,
+    "question": "Jaholatga qarshi kurashning quroli nima?",
+    "options": [
+      "Jaholat;",
+      "Ma'rifat;",
+      "Saxovat;",
+      "Iqtisod."
+    ],
+    "correct": "Ma'rifat;"
+  },
+  {
+    "id": 507,
+    "section": 11,
+    "question": "Din qachon paydo bo’lgan?",
+    "options": [
+      "eradan 1 ming yil ilgari",
+      "eradan 2 ming yil ilgari",
+      "eradan 500.000 dan 10.000 yil ilgari",
+      "VI-VII asrda"
+    ],
+    "correct": "eradan 500.000 dan 10.000 yil ilgari"
+  },
+  {
+    "id": 508,
+    "section": 11,
+    "question": "Animizm nima?",
+    "options": [
+      "sanamlarga sig’inish",
+      "tabiy voqyealarga sig’inish",
+      "hayvonlarga sig’inish",
+      "jism ruhlariga sig’inish"
+    ],
+    "correct": "jism ruhlariga sig’inish"
+  },
+  {
+    "id": 509,
+    "section": 11,
+    "question": "Braxmanizm qachon paydo bo’lgan?",
+    "options": [
+      "eradan avvalgi 1 ming yillikda",
+      "eramizning boshida",
+      "eradan 2-3 ming yillikda",
+      "10 asrda"
+    ],
+    "correct": "eradan avvalgi 1 ming yillikda"
+  },
+  {
+    "id": 510,
+    "section": 11,
+    "question": "Davlat va din orasidagi munosabatlar qanday?",
+    "options": [
+      "diniy tashkilotlar davlat tashkilotlari hisoblanadi.",
+      "din davlatdan ajratilgan",
+      "diniy marosimlar davlat tomonidan olib boriladi",
+      "davlat diniy tashkilotlarga rahbarlik qiladi."
+    ],
+    "correct": "din davlatdan ajratilgan"
+  },
+  {
+    "id": 511,
+    "section": 11,
+    "question": "Dinning vazifalari nimada?",
+    "options": [
+      "Tinchlik, vijdoniylik, to’g’rilik, insoflilikni saqlashda",
+      "ahloq-odobni singdirish, insonni to’g’ri yo’lga solishda.",
+      "to’ldiruvchilik, aloqadorlik, birlashtiruvchilik, tartibga solishlik.",
+      "osoyishtalikni saqlashda."
+    ],
+    "correct": "to’ldiruvchilik, aloqadorlik, birlashtiruvchilik, tartibga solishlik."
+  },
+  {
+    "id": 512,
+    "section": 11,
+    "question": "Xinduizm qachon paydo bo’lgan?",
+    "options": [
+      "Eradan oldingi 4 asrda",
+      "eramiz boshida",
+      "2 asr boshida",
+      "to’g’ri javob yo’q."
+    ],
+    "correct": "to’g’ri javob yo’q."
+  },
+  {
+    "id": 513,
+    "section": 11,
+    "question": "Missionyerlik nima?",
+    "options": [
+      "boshqa dindagilarni o’z diniga targ’ib qilish faoliyati",
+      "xudoning vakili bo’lish",
+      "Payg’ambar sahobalari bo’lish",
+      "xudosizlik"
+    ],
+    "correct": "boshqa dindagilarni o’z diniga targ’ib qilish faoliyati"
+  },
+  {
+    "id": 514,
+    "section": 11,
+    "question": "Milliy dinlarning asosiy xususiyatlari.",
+    "options": [
+      "milliy davlat diniga aylanishga intilishda",
+      "bir millatga mansublikda",
+      "o’ziga xos urf-odatlarida",
+      "millatlarni birlashtirishda"
+    ],
+    "correct": "bir millatga mansublikda"
+  },
+  {
+    "id": 515,
+    "section": 11,
+    "question": "Monotyeistik dinlarning asosi-bu",
+    "options": [
+      "tabiat hodisalariga sig’inish.",
+      "sanamlarga sig’inish.",
+      "yakka xudoga sig’inish",
+      "ajdodlar ruhiga sig’inish"
+    ],
+    "correct": "yakka xudoga sig’inish"
+  },
+  {
+    "id": 516,
+    "section": 11,
+    "question": "Xristianlik qachon paydo bo’lgan?",
+    "options": [
+      "Eramizdan avvalgi 5 asrda",
+      "Eramizning 7 asrida",
+      "Eramizning 1 asrida",
+      "Eramizdan oldingi1 ming yillikda"
+    ],
+    "correct": "Eramizning 1 asrida"
+  },
+  {
+    "id": 517,
+    "section": 11,
+    "question": "Qaysi din eng qadimgi?",
+    "options": [
+      "katolitsizm",
+      "buddizm",
+      "iudaizm",
+      "protyestantizm"
+    ],
+    "correct": "iudaizm"
+  },
+  {
+    "id": 518,
+    "section": 11,
+    "question": "Yil xisobini Iso tug’ilgan kunidan boshlashni kim taklif etgan?",
+    "options": [
+      "monarx Dionisiy Kichkina",
+      "Pyotr I",
+      "S) papa Piy XI",
+      "Pavyel Ioan II"
+    ],
+    "correct": "Pavyel Ioan II"
+  },
+  {
+    "id": 519,
+    "section": 11,
+    "question": "Xristian dinining asosiy yo’nalishlarini ko’rsating.",
+    "options": [
+      "1.Katolitsizm 2.Iudizm 3.Pravoslaviye",
+      "4.Sintoizm 5.Protyestaitizm",
+      "1,2,4",
+      "2,4"
+    ],
+    "correct": "1.Katolitsizm 2.Iudizm 3.Pravoslaviye"
+  },
+  {
+    "id": 520,
+    "section": 11,
+    "question": "Hindiston milliy dini qaysi din?",
+    "options": [
+      "buddizm",
+      "xinduizm",
+      "braxmanizm",
+      "islom"
+    ],
+    "correct": "xinduizm"
+  },
+  {
+    "id": 521,
+    "section": 11,
+    "question": "Xristianlikning muqaddas kitobi?",
+    "options": [
+      "Qur’on",
+      "Injil",
+      "Zabur",
+      "Tripitaka"
+    ],
+    "correct": "Injil"
+  },
+  {
+    "id": 522,
+    "section": 11,
+    "question": "Yahudiy dinning asosiy kitoblari?",
+    "options": [
+      "Div'yavadana, lalitavistra, ganjur, danjur",
+      "Qur'on, Hadis, Tripitaka, vyedalar",
+      "Tavrot, Talmud",
+      "a,b,v,"
+    ],
+    "correct": "Tavrot, Talmud"
+  },
+  {
+    "id": 523,
+    "section": 11,
+    "question": "Dinlarning o’xshashligi nimada?",
+    "options": [
+      "dinga e'tiqod qilishda",
+      "jamoa bo’lib ibodat qilishda",
+      "kyetma-kyet paydo bo’lishda",
+      "ilohiy kuchlarga ishonishda"
+    ],
+    "correct": "ilohiy kuchlarga ishonishda"
+  },
+  {
+    "id": 524,
+    "section": 11,
+    "question": "«Avyesto» kitobi qaysi dinga mansub?",
+    "options": [
+      "islomga",
+      "xristianlikka",
+      "zardo’shtiylikka",
+      "buddizmga"
+    ],
+    "correct": "zardo’shtiylikka"
+  },
+  {
+    "id": 525,
+    "section": 11,
+    "question": "Iudaizmnig o’ziga xosligi?",
+    "options": [
+      "Jahon dinligi",
+      "milliy dinligi",
+      "urug’- qabila dinligi",
+      "Jahon dinlariga o’xshashligida"
+    ],
+    "correct": "milliy dinligi"
+  },
+  {
+    "id": 526,
+    "section": 11,
+    "question": "Xitoy milliy dinlari qaysilar?",
+    "options": [
+      "xristianlik",
+      "daosizm, konfutsiychilik",
+      "Hinduizm",
+      "shomanizm"
+    ],
+    "correct": "daosizm, konfutsiychilik"
+  },
+  {
+    "id": 527,
+    "section": 11,
+    "question": "Buddizmning asosiy oqimlari",
+    "options": [
+      "maxayana, xinayana",
+      "maxayana, lyutyerantlik, daosizm",
+      "xinayana, sintoizm",
+      "maxayana, txyeravyeda"
+    ],
+    "correct": "maxayana, xinayana"
+  },
+  {
+    "id": 528,
+    "section": 11,
+    "question": ". Qur'onni birinchi bo’lib kitob shakliga kyeltirgan shaxs",
+    "options": [
+      "Umar ibn Xattob",
+      "Usmon ibn Affon",
+      "Ali ibn Abu Tolib",
+      "a,b."
+    ],
+    "correct": "Usmon ibn Affon"
+  },
+  {
+    "id": 529,
+    "section": 11,
+    "question": "Islom tarixida birinchi ko’chish «hijrat»",
+    "options": [
+      "Makkadan Toifga",
+      "Makkadan Madinaga",
+      "Makkadan Xabashistonga",
+      "Makkadan Shomga"
+    ],
+    "correct": "Makkadan Madinaga"
+  },
+  {
+    "id": 530,
+    "section": 11,
+    "question": "Totyemizm nima?",
+    "options": [
+      "ruhlarga sig’inish",
+      "tabiat jismlariga sig’inish",
+      "bir hayvonni o’z ajdodi dyeb bilish",
+      "hyech narsaga e'tiqod qilmaslik"
+    ],
+    "correct": "bir hayvonni o’z ajdodi dyeb bilish"
+  },
+  {
+    "id": 531,
+    "section": 11,
+    "question": "O’rta Osiyoda kyeng tarqalgan suniylik oqimi",
+    "options": [
+      "imomiya",
+      "shofi'iya",
+      "xanafiya",
+      "alaviyiya"
+    ],
+    "correct": "xanafiya"
+  },
+  {
+    "id": 532,
+    "section": 11,
+    "question": "E'tiqod erkinligi nima bilan kafolatlangan?",
+    "options": [
+      "O’zbyekiston Ryespublikasi Vazirlar Maxkamasining qarori bilan",
+      "O’zbyekiston Ryespublikasi Konstitutsiyasi bilan",
+      "Movarounahr musulmonlari idorasi qaror qoidalari bilan",
+      "Adliya vazirligi qarorlari bilan"
+    ],
+    "correct": "O’zbyekiston Ryespublikasi Konstitutsiyasi bilan"
+  },
+  {
+    "id": 533,
+    "section": 11,
+    "question": "Islom so’zining ma'nosi?",
+    "options": [
+      "Allohga bo’ysinmoq, itoat qilmoq",
+      "Birlashmoq",
+      "Muhammad payg’ambarga ergashmoq",
+      "Xudoni tanimoq"
+    ],
+    "correct": "Allohga bo’ysinmoq, itoat qilmoq"
+  },
+  {
+    "id": 534,
+    "section": 11,
+    "question": "Qur'ondagi eng kichik sura ?",
+    "options": [
+      "«Kavsar»",
+      "«Ixlos»",
+      "«Baqara»",
+      "«Oli Imron»"
+    ],
+    "correct": "«Kavsar»"
+  },
+  {
+    "id": 535,
+    "section": 11,
+    "question": "Qur'ondagi birinchi sura?",
+    "options": [
+      "«Ixlos»",
+      "«Baqara»",
+      "«Fotixa»",
+      "«Oli Imron»"
+    ],
+    "correct": "«Fotixa»"
+  },
+  {
+    "id": 536,
+    "section": 11,
+    "question": "Hazrati Muhammad (SAV) qachon tavallud topganlar?",
+    "options": [
+      "570",
+      "592",
+      "622",
+      "575"
+    ],
+    "correct": "570"
+  },
+  {
+    "id": 537,
+    "section": 11,
+    "question": "Qaysi marosimni diniy marosim dyeya olamiz?",
+    "options": [
+      "to’y",
+      "oila shartnomasi",
+      "nikoh",
+      "beshik to’y"
+    ],
+    "correct": "nikoh"
+  },
+  {
+    "id": 538,
+    "section": 11,
+    "question": "Islomdagi sunniylik oqimining asosiy mazxab-yo’nalishlari",
+    "options": [
+      "xanafiya, shofi'iylik, imomiya, moliykiylik",
+      "Xanafiy, vaxxobiylik, shofi'iy, xorijiylik",
+      "xanafiy, molikiya, shofi'iylik, xanbaliya",
+      "shofi'iy, molikiya, imomiya, xanbaliya"
+    ],
+    "correct": "xanafiy, molikiya, shofi'iylik, xanbaliya"
+  },
+  {
+    "id": 539,
+    "section": 11,
+    "question": "Diniy xodim dyeganda kimni tushuniladi?",
+    "options": [
+      "imom, monax, namozxon",
+      "mutavalli, da'vatchi, pastor",
+      "da'vatchi, namozxon, pastr",
+      "imom, pastr, yepiskop"
+    ],
+    "correct": "imom, pastr, yepiskop"
+  },
+  {
+    "id": 540,
+    "section": 11,
+    "question": "Markaziy Osiyolik mashhur islom allomalari",
+    "options": [
+      "Rumiy, Attor, Navoiy",
+      "Buxoriy, Moturudiy, Marg’inoniy, Tyermiziy",
+      "Ibn Rushd, G`azzoliy, Ash'ariy",
+      "Xorazmiy, Sakkokiy, Vasliy, Samarqandiy, Buxoriy"
+    ],
+    "correct": "Buxoriy, Moturudiy, Marg’inoniy, Tyermiziy"
+  },
+  {
+    "id": 541,
+    "section": 11,
+    "question": "Tafsir",
+    "options": [
+      "Hadis sirini ochadi",
+      "Qur'on oyatlariga sharx byeradi",
+      "Payg’ambar hayotini tasvirlaydi",
+      "to’g’ri javob yo’q"
+    ],
+    "correct": "Qur'on oyatlariga sharx byeradi"
+  },
+  {
+    "id": 542,
+    "section": 11,
+    "question": "O’zbyekiston musulmonlari asosan qaysi mazhabda?",
+    "options": [
+      "Nisoniy mazxabida",
+      "Abu Xanifa mazxabida",
+      "Abu Bakr mazxabida",
+      "Xanbaliya mazxabida"
+    ],
+    "correct": "Abu Xanifa mazxabida"
+  },
+  {
+    "id": 543,
+    "section": 11,
+    "question": "Tyeologiya nima?",
+    "options": [
+      "dinni komplyeks o’rganuvchi fan",
+      "ko’pxudolilik haqida fan",
+      "ilohiyot, xudo to’g’risidagi ta'limot",
+      "yakkaxudolik targ’iboti."
+    ],
+    "correct": "dinni komplyeks o’rganuvchi fan"
+  },
+  {
+    "id": 544,
+    "section": 11,
+    "question": "Fundamyentalizm nima?",
+    "options": [
+      "diniy aqidalarni o’zgarmas dyeb e'tiqod qilish",
+      "zo’rlab dinga kiritish",
+      "muqaddas urushga da'vat qilish",
+      "g’ayridinlarga qarshi urushish"
+    ],
+    "correct": "diniy aqidalarni o’zgarmas dyeb e'tiqod qilish"
+  },
+  {
+    "id": 545,
+    "section": 11,
+    "question": "Quyidagilardan qaysi din monotyeistik dinlar qatoriga kirmaydi?",
+    "options": [
+      "yahudiylik",
+      "xristianlik",
+      "islom",
+      "xinduizm"
+    ],
+    "correct": "xinduizm"
+  }
+]
