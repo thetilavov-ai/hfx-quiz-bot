@@ -446,9 +446,19 @@ def start_health_server() -> None:
     port = int(os.environ.get("PORT", "10000"))
     server = ThreadingHTTPServer(("0.0.0.0", port), HealthHandler)
     threading.Thread(target=server.serve_forever, daemon=True).start()
+
+
+def main() -> None:
+    start_health_server()
+    app = ApplicationBuilder().token(BOT_TOKEN).build()
+    app.add_handler(CommandHandler("start", start_cmd))
+    app.add_handler(CommandHandler("stop", stop_cmd))
+    app.add_handler(CommandHandler("stats", stats_cmd))
+    app.add_handler(CallbackQueryHandler(start_chunk_callback, pattern=r"^start_chunk:"))
+    app.add_handler(CallbackQueryHandler(stop_callback, pattern=r"^stop_quiz$"))
+    app.add_handler(PollAnswerHandler(poll_answer_handler))
+
     print("Quiz Poll bot ishga tushdi...")
     app.run_polling()
-
-
 if __name__ == "__main__":
     main()
